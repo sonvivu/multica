@@ -92,6 +92,7 @@
     "./locales/es": "./locales/es.ts",
     "./locales/ru": "./locales/ru.ts",
     "./locales/vi": "./locales/vi.ts",
+    "./locales/pt-BR": "./locales/pt-BR.ts",
     "./locales/*": "./locales/*",
     "./docs": "./docs/index.ts"
   },

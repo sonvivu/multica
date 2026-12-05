@@ -19,7 +19,7 @@ const CONTENT_LANG_BY_LOCALE: Record<SupportedLocale, ContentLang> = {
   "zh-Hant": "zh",
   ko: "ko",
   ja: "ja",
-  // Mika's onboarding content has no French, Spanish or Russian variant yet.
+  // Mika's onboarding content has no French, Spanish, Russian or Portuguese variant yet.
   // Those users read the English copy rather than an untranslated placeholder.
   fr: "en",
   es: "en",
@@ -28,6 +28,7 @@ const CONTENT_LANG_BY_LOCALE: Record<SupportedLocale, ContentLang> = {
   // Vietnamese users read the English copy rather than an untranslated
   // placeholder.
   vi: "en",
+  "pt-BR": "en",
 };
 
 /**

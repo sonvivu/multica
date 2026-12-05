@@ -101,5 +101,14 @@ export const useCaseText: Record<SupportedLocale, UseCaseText> = {
       "Xem cách các đội nhóm đưa con người và agent vào làm việc cùng nhau với Multica.",
     cardReadMore: "Đọc tiếp →",
     tableOfContents: "Trong trang này",
+  "pt-BR": {
+    indexTitle: "Casos de uso",
+    indexSubtitle:
+      "Veja como equipes organizam pessoas e agentes juntos no Multica.",
+    indexMetadataTitle: "Casos de uso",
+    indexMetadataDescription:
+      "Veja como equipes colocam pessoas e agentes para trabalhar juntos no Multica.",
+    cardReadMore: "Ler →",
+    tableOfContents: "Nesta página",
   },
 };

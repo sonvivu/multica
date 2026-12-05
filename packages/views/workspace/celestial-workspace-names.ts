@@ -18,6 +18,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Alpha du Centaure",
       es: "Alfa Centauri",
       vi: "Alpha Centauri",
+      "pt-BR": "Alfa Centauri",
     },
   },
   {
@@ -32,6 +33,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Andromède",
       es: "Andrómeda",
       vi: "Thiên hà Tiên Nữ",
+      "pt-BR": "Andrômeda",
     },
   },
   {
@@ -46,6 +48,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Antarès",
       es: "Antares",
       vi: "Antares",
+      "pt-BR": "Antares",
     },
   },
   {
@@ -60,6 +63,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Ariel",
       es: "Ariel",
       vi: "Ariel",
+      "pt-BR": "Ariel",
     },
   },
   {
@@ -74,6 +78,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Bételgeuse",
       es: "Betelgeuse",
       vi: "Betelgeuse",
+      "pt-BR": "Betelgeuse",
     },
   },
   {
@@ -88,6 +93,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Callisto",
       es: "Callisto",
       vi: "Callisto",
+      "pt-BR": "Calisto",
     },
   },
   {
@@ -102,6 +108,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Capella",
       es: "Capella",
       vi: "Capella",
+      "pt-BR": "Capela",
     },
   },
   {
@@ -116,6 +123,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Cérès",
       es: "Ceres",
       vi: "Ceres",
+      "pt-BR": "Ceres",
     },
   },
   {
@@ -130,6 +138,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Déimos",
       es: "Deimos",
       vi: "Deimos",
+      "pt-BR": "Deimos",
     },
   },
   {
@@ -144,6 +153,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Deneb",
       es: "Deneb",
       vi: "Deneb",
+      "pt-BR": "Deneb",
     },
   },
   {
@@ -158,6 +168,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Dioné",
       es: "Dione",
       vi: "Dione",
+      "pt-BR": "Dione",
     },
   },
   {
@@ -172,6 +183,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Encelade",
       es: "Enceladus",
       vi: "Enceladus",
+      "pt-BR": "Encélado",
     },
   },
   {
@@ -186,6 +198,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Éris",
       es: "Eris",
       vi: "Eris",
+      "pt-BR": "Éris",
     },
   },
   {
@@ -200,6 +213,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Europe",
       es: "Europa",
       vi: "Europa",
+      "pt-BR": "Europa",
     },
   },
   {
@@ -214,6 +228,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Ganymède",
       es: "Ganymede",
       vi: "Ganymede",
+      "pt-BR": "Ganimedes",
     },
   },
   {
@@ -228,6 +243,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Halley",
       es: "Halley",
       vi: "Sao chổi Halley",
+      "pt-BR": "Halley",
     },
   },
   {
@@ -242,6 +258,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Hypérion",
       es: "Hyperion",
       vi: "Hyperion",
+      "pt-BR": "Hipérion",
     },
   },
   {
@@ -256,6 +273,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Io",
       es: "Io",
       vi: "Io",
+      "pt-BR": "Io",
     },
   },
   {
@@ -270,6 +288,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Mars",
       es: "Marte",
       vi: "Sao Hỏa",
+      "pt-BR": "Marte",
     },
   },
   {
@@ -284,6 +303,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Mercure",
       es: "Mercurio",
       vi: "Sao Thủy",
+      "pt-BR": "Mercúrio",
     },
   },
   {
@@ -298,6 +318,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Mimas",
       es: "Mimas",
       vi: "Mimas",
+      "pt-BR": "Mimas",
     },
   },
   {
@@ -312,6 +333,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Miranda",
       es: "Miranda",
       vi: "Miranda",
+      "pt-BR": "Miranda",
     },
   },
   {
@@ -326,6 +348,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Neptune",
       es: "Neptuno",
       vi: "Sao Hải Vương",
+      "pt-BR": "Netuno",
     },
   },
   {
@@ -340,6 +363,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Obéron",
       es: "Oberon",
       vi: "Oberon",
+      "pt-BR": "Oberon",
     },
   },
   {
@@ -354,6 +378,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Nébuleuse d'Orion",
       es: "Nebulosa de Orión",
       vi: "Tinh vân Orion",
+      "pt-BR": "Nebulosa de Órion",
     },
   },
   {
@@ -368,6 +393,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Phobos",
       es: "Phobos",
       vi: "Phobos",
+      "pt-BR": "Fobos",
     },
   },
   {
@@ -382,6 +408,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Pluton",
       es: "Plutón",
       vi: "Sao Diêm Vương",
+      "pt-BR": "Plutão",
     },
   },
   {
@@ -396,6 +423,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Polaris",
       es: "Polaris",
       vi: "Sao Bắc Cực",
+      "pt-BR": "Polaris",
     },
   },
   {
@@ -410,6 +438,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Proxima du Centaure",
       es: "Próxima Centauri",
       vi: "Proxima Centauri",
+      "pt-BR": "Próxima Centauri",
     },
   },
   {
@@ -424,6 +453,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Rhéa",
       es: "Rhea",
       vi: "Rhea",
+      "pt-BR": "Reia",
     },
   },
   {
@@ -438,6 +468,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Rigel",
       es: "Rigel",
       vi: "Rigel",
+      "pt-BR": "Rigel",
     },
   },
   {
@@ -452,6 +483,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Saturne",
       es: "Saturno",
       vi: "Sao Thổ",
+      "pt-BR": "Saturno",
     },
   },
   {
@@ -466,6 +498,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Sirius",
       es: "Sirio",
       vi: "Sao Thiên Lang",
+      "pt-BR": "Sírius",
     },
   },
   {
@@ -480,6 +513,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Galaxie du Sombrero",
       es: "Galaxia del Sombrero",
       vi: "Thiên hà Sombrero",
+      "pt-BR": "Galáxia do Sombreiro",
     },
   },
   {
@@ -494,6 +528,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Titan",
       es: "Titan",
       vi: "Titan",
+      "pt-BR": "Titã",
     },
   },
   {
@@ -508,6 +543,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Titania",
       es: "Titania",
       vi: "Titania",
+      "pt-BR": "Titânia",
     },
   },
   {
@@ -522,6 +558,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Triton",
       es: "Triton",
       vi: "Triton",
+      "pt-BR": "Tritão",
     },
   },
   {
@@ -536,6 +573,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Véga",
       es: "Vega",
       vi: "Sao Chức Nữ",
+      "pt-BR": "Vega",
     },
   },
   {
@@ -550,6 +588,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Vénus",
       es: "Venus",
       vi: "Sao Kim",
+      "pt-BR": "Vênus",
     },
   },
   {
@@ -564,6 +603,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Vesta",
       es: "Vesta",
       vi: "Vesta",
+      "pt-BR": "Vesta",
     },
   },
   {
@@ -578,6 +618,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Achernar",
       es: "Achernar",
       vi: "Achernar",
+      "pt-BR": "Achernar",
     },
   },
   {
@@ -592,6 +633,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Acrux",
       es: "Acrux",
       vi: "Acrux",
+      "pt-BR": "Acrux",
     },
   },
   {
@@ -606,6 +648,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Adhara",
       es: "Adhara",
       vi: "Adhara",
+      "pt-BR": "Adhara",
     },
   },
   {
@@ -620,6 +663,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Adrastée",
       es: "Adrastea",
       vi: "Adrastea",
+      "pt-BR": "Adrasteia",
     },
   },
   {
@@ -634,6 +678,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Alcyone",
       es: "Alcyone",
       vi: "Alcyone",
+      "pt-BR": "Alcíone",
     },
   },
   {
@@ -648,6 +693,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Aldébaran",
       es: "Aldebaran",
       vi: "Aldebaran",
+      "pt-BR": "Aldebarã",
     },
   },
   {
@@ -662,6 +708,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Algol",
       es: "Algol",
       vi: "Algol",
+      "pt-BR": "Algol",
     },
   },
   {
@@ -676,6 +723,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Alhena",
       es: "Alhena",
       vi: "Alhena",
+      "pt-BR": "Alhena",
     },
   },
   {
@@ -690,6 +738,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Alnair",
       es: "Alnair",
       vi: "Alnair",
+      "pt-BR": "Alnair",
     },
   },
   {
@@ -704,6 +753,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Alnilam",
       es: "Alnilam",
       vi: "Alnilam",
+      "pt-BR": "Alnilam",
     },
   },
   {
@@ -718,6 +768,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Alnitak",
       es: "Alnitak",
       vi: "Alnitak",
+      "pt-BR": "Alnitak",
     },
   },
   {
@@ -732,6 +783,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Altaïr",
       es: "Altair",
       vi: "Sao Ngưu Lang",
+      "pt-BR": "Altair",
     },
   },
   {
@@ -746,6 +798,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Amalthée",
       es: "Amalthea",
       vi: "Amalthea",
+      "pt-BR": "Amalteia",
     },
   },
   {
@@ -760,6 +813,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Ananké",
       es: "Ananke",
       vi: "Ananke",
+      "pt-BR": "Ananke",
     },
   },
   {
@@ -774,6 +828,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Arcturus",
       es: "Arcturus",
       vi: "Sao Đại Giác",
+      "pt-BR": "Arcturo",
     },
   },
   {
@@ -788,6 +843,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Bellatrix",
       es: "Bellatrix",
       vi: "Bellatrix",
+      "pt-BR": "Bellatrix",
     },
   },
   {
@@ -802,6 +858,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Bianca",
       es: "Bianca",
       vi: "Bianca",
+      "pt-BR": "Bianca",
     },
   },
   {
@@ -816,6 +873,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Canopus",
       es: "Canopus",
       vi: "Canopus",
+      "pt-BR": "Canopus",
     },
   },
   {
@@ -830,6 +888,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Carmé",
       es: "Carme",
       vi: "Carme",
+      "pt-BR": "Carme",
     },
   },
   {
@@ -844,6 +903,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Galaxie de la Roue de chariot",
       es: "Galaxia de la Rueda",
       vi: "Thiên hà Bánh Xe",
+      "pt-BR": "Galáxia da Roda de Carroça",
     },
   },
   {
@@ -858,6 +918,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Castor",
       es: "Castor",
       vi: "Castor",
+      "pt-BR": "Castor",
     },
   },
   {
@@ -872,6 +933,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Charon",
       es: "Charon",
       vi: "Charon",
+      "pt-BR": "Caronte",
     },
   },
   {
@@ -886,6 +948,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Cordélia",
       es: "Cordelia",
       vi: "Cordelia",
+      "pt-BR": "Cordélia",
     },
   },
   {
@@ -900,6 +963,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Nébuleuse du Crabe",
       es: "Nebulosa del Cangrejo",
       vi: "Tinh vân Con Cua",
+      "pt-BR": "Nebulosa do Caranguejo",
     },
   },
   {
@@ -914,6 +978,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Cygnus X-1",
       es: "Cygnus X-1",
       vi: "Cygnus X-1",
+      "pt-BR": "Cygnus X-1",
     },
   },
   {
@@ -928,6 +993,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Despina",
       es: "Despina",
       vi: "Despina",
+      "pt-BR": "Despina",
     },
   },
   {
@@ -942,6 +1008,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Élara",
       es: "Elara",
       vi: "Elara",
+      "pt-BR": "Elara",
     },
   },
   {
@@ -956,6 +1023,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Électre",
       es: "Electra",
       vi: "Electra",
+      "pt-BR": "Electra",
     },
   },
   {
@@ -970,6 +1038,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Fomalhaut",
       es: "Fomalhaut",
       vi: "Fomalhaut",
+      "pt-BR": "Fomalhaut",
     },
   },
   {
@@ -984,6 +1053,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Hauméa",
       es: "Haumea",
       vi: "Haumea",
+      "pt-BR": "Haumea",
     },
   },
   {
@@ -998,6 +1068,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Hélène",
       es: "Helene",
       vi: "Helene",
+      "pt-BR": "Helena",
     },
   },
   {
@@ -1012,6 +1083,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Japet",
       es: "Iapetus",
       vi: "Iapetus",
+      "pt-BR": "Jápeto",
     },
   },
   {
@@ -1026,6 +1098,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Janus",
       es: "Janus",
       vi: "Janus",
+      "pt-BR": "Jano",
     },
   },
   {
@@ -1040,6 +1113,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Juliette",
       es: "Juliet",
       vi: "Juliet",
+      "pt-BR": "Julieta",
     },
   },
   {
@@ -1054,6 +1128,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Larissa",
       es: "Larissa",
       vi: "Larissa",
+      "pt-BR": "Larissa",
     },
   },
   {
@@ -1068,6 +1143,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Léda",
       es: "Leda",
       vi: "Leda",
+      "pt-BR": "Leda",
     },
   },
   {
@@ -1082,6 +1158,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Makémaké",
       es: "Makemake",
       vi: "Makemake",
+      "pt-BR": "Makemake",
     },
   },
   {
@@ -1096,6 +1173,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Mérope",
       es: "Merope",
       vi: "Merope",
+      "pt-BR": "Mérope",
     },
   },
   {
@@ -1110,6 +1188,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Métis",
       es: "Metis",
       vi: "Metis",
+      "pt-BR": "Métis",
     },
   },
   {
@@ -1124,6 +1203,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Mintaka",
       es: "Mintaka",
       vi: "Mintaka",
+      "pt-BR": "Mintaka",
     },
   },
   {
@@ -1138,6 +1218,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Naïade",
       es: "Naiad",
       vi: "Naiad",
+      "pt-BR": "Náiade",
     },
   },
   {
@@ -1152,6 +1233,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Néréide",
       es: "Nereid",
       vi: "Nereid",
+      "pt-BR": "Nereida",
     },
   },
   {
@@ -1166,6 +1248,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Ophélie",
       es: "Ophelia",
       vi: "Ophelia",
+      "pt-BR": "Ofélia",
     },
   },
   {
@@ -1180,6 +1263,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Pan",
       es: "Pan",
       vi: "Pan",
+      "pt-BR": "Pã",
     },
   },
   {
@@ -1194,6 +1278,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Pandore",
       es: "Pandora",
       vi: "Pandora",
+      "pt-BR": "Pandora",
     },
   },
   {
@@ -1208,6 +1293,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Pasiphaé",
       es: "Pasiphae",
       vi: "Pasiphae",
+      "pt-BR": "Pasífae",
     },
   },
   {
@@ -1222,6 +1308,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Phœbé",
       es: "Phoebe",
       vi: "Phoebe",
+      "pt-BR": "Febe",
     },
   },
   {
@@ -1236,6 +1323,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Galaxie du Moulinet",
       es: "Galaxia del Molinete",
       vi: "Thiên hà Chong Chóng",
+      "pt-BR": "Galáxia do Cata-Vento",
     },
   },
   {
@@ -1250,6 +1338,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Pollux",
       es: "Pollux",
       vi: "Pollux",
+      "pt-BR": "Pólux",
     },
   },
   {
@@ -1264,6 +1353,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Portia",
       es: "Portia",
       vi: "Portia",
+      "pt-BR": "Pórcia",
     },
   },
   {
@@ -1278,6 +1368,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Protée",
       es: "Proteus",
       vi: "Proteus",
+      "pt-BR": "Proteu",
     },
   },
   {
@@ -1292,6 +1383,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Puck",
       es: "Puck",
       vi: "Puck",
+      "pt-BR": "Puck",
     },
   },
   {
@@ -1306,6 +1398,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Régulus",
       es: "Regulus",
       vi: "Regulus",
+      "pt-BR": "Régulo",
     },
   },
   {
@@ -1320,6 +1413,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Rosalinde",
       es: "Rosalind",
       vi: "Rosalind",
+      "pt-BR": "Rosalinda",
     },
   },
   {
@@ -1334,6 +1428,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Spica",
       es: "Spica",
       vi: "Spica",
+      "pt-BR": "Spica",
     },
   },
   {
@@ -1348,6 +1443,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Sycorax",
       es: "Sycorax",
       vi: "Sycorax",
+      "pt-BR": "Sycorax",
     },
   },
   {
@@ -1362,6 +1458,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Télesto",
       es: "Telesto",
       vi: "Telesto",
+      "pt-BR": "Telesto",
     },
   },
   {
@@ -1376,6 +1473,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Thébé",
       es: "Thebe",
       vi: "Thebe",
+      "pt-BR": "Tebe",
     },
   },
   {
@@ -1390,6 +1488,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Umbriel",
       es: "Umbriel",
       vi: "Umbriel",
+      "pt-BR": "Umbriel",
     },
   },
   {
@@ -1404,6 +1503,7 @@ export const CELESTIAL_WORKSPACE_NAMES = [
       fr: "Galaxie du Tourbillon",
       es: "Galaxia del Remolino",
       vi: "Thiên hà Xoáy Nước",
+      "pt-BR": "Galáxia do Redemoinho",
     },
   },
 ] as const satisfies readonly CelestialWorkspaceName[];
