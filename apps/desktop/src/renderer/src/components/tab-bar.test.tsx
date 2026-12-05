@@ -819,6 +819,7 @@ describe("TabBar locale", () => {
       openWindow: "Mở thành cửa sổ mới",
       newTab: "Tab mới",
       pinned: "Issues (đã ghim)",
+    },
     "pt-BR": {
       pin: "Fixar aba",
       unpin: "Desafixar aba",

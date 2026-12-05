@@ -119,6 +119,7 @@ const EMERGENCY_COPY = {
     title: "Đã xảy ra sự cố",
     description: "Trang gặp lỗi không mong muốn. Hãy thử tải lại.",
     reload: "Tải lại",
+  },
   "pt-BR": {
     title: "Algo deu errado",
     description:

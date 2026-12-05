@@ -34,7 +34,6 @@
     "placeholder_named": "Nhắn tin cho {{name}}…",
     "placeholder_default": "Bắt đầu tin nhắn…",
     "send_tooltip": "Gửi",
-    "queue_send_tooltip": "Xếp hàng tin nhắn",
     "stop_tooltip": "Dừng",
     "send_failed_toast": "Không gửi được tin nhắn",
     "send_blocked_toast": "Không gửi tin nhắn — bạn không còn quyền sử dụng agent này",
@@ -83,6 +82,7 @@
       "runtime_cli_timeout": "OpenClaw CLI trên máy đã quá thời gian chờ trước khi trả lời. Hãy kiểm tra thiết lập OpenClaw CLI trên máy của bạn hoặc tăng MULTICA_OPENCLAW_CLI_TIMEOUT trước khi thử lại.",
       "environment_prepare_failed": "Máy chạy agent không thể thiết lập lần chạy này nên nó chưa bao giờ bắt đầu. Lỗi bên dưới cho biết điều gì đã thất bại tại đó — thường là dung lượng đĩa, quyền truy cập, một thư mục đang được sử dụng, hoặc một cấu hình cục bộ không đọc được. Đây không phải lỗi của agent hay nhà cung cấp model.",
       "provider_network": "Kết nối tới nhà cung cấp model đã bị ngắt trước khi câu trả lời hoàn thành. Hãy kiểm tra mạng của bạn và thử lại.",
+      "provider_content_filter": "Bộ lọc nội dung của nhà cung cấp model đã chặn lượt chạy này. Yêu cầu tương tự có thể sẽ lại bị chặn, vì vậy hãy diễn đạt lại hoặc xem lại cài đặt bộ lọc nội dung của nhà cung cấp.",
       "provider_auth_or_access": "Nhà cung cấp đã từ chối thông tin xác thực hoặc quyền truy cập của agent này. Hãy kiểm tra API key hoặc tài khoản — có thể đã hết hạn hoặc không còn quyền truy cập.",
       "provider_quota_limit": "Tài khoản model của agent đã hết credit. Hãy nạp thêm hoặc chuyển tài khoản, rồi thử lại.",
       "provider_capacity_or_rate_limit": "Nhà cung cấp model đang bận hoặc đang giới hạn tốc độ tài khoản này. Hãy thử lại sau giây lát.",
@@ -103,7 +103,9 @@
     "quick_actions_heading": "Câu hỏi tiếp nối",
     "quick_actions_aria": "Gợi ý tiếp nối",
     "quick_actions_regenerate": "Tạo lại gợi ý",
-    "quick_actions_regenerate_failed": "Không làm mới được gợi ý. Hãy thử lại."
+    "quick_actions_regenerate_failed": "Không làm mới được gợi ý. Hãy thử lại.",
+    "quick_actions_edit": "Sửa",
+    "quick_actions_send": "Gửi"
   },
   "session_history": {
     "untitled": "Chưa có tiêu đề",
@@ -124,16 +126,12 @@
     },
     "stop_dialog": {
       "title": "Dừng lần chạy này?",
-      "description_with_title": "Thao tác này sẽ hủy lần chạy hiện tại của agent trong \"{{title}}\". Kết quả một phần sẽ vẫn ở trong cuộc trò chuyện.",
-      "description_default": "Thao tác này sẽ hủy lần chạy hiện tại của agent. Kết quả một phần sẽ vẫn ở trong cuộc trò chuyện.",
       "cancel": "Tiếp tục chạy",
       "confirm": "Dừng lần chạy",
       "confirming": "Đang dừng..."
     },
     "delete_dialog": {
       "title": "Xóa cuộc trò chuyện",
-      "description_with_title": "\"{{title}}\" và các tin nhắn của nó sẽ bị loại bỏ vĩnh viễn. Thao tác này không thể hoàn tác.",
-      "description_default": "Phiên trò chuyện này và các tin nhắn của nó sẽ bị loại bỏ vĩnh viễn. Thao tác này không thể hoàn tác.",
       "cancel": "Hủy",
       "confirm": "Xóa",
       "confirming": "Đang xóa..."
@@ -162,13 +160,7 @@
   },
   "empty_state": {
     "first_time_title": "Trò chuyện với các agent của bạn",
-    "first_time_intro": "✨ Chúng hiểu không gian làm việc của bạn —",
-    "first_time_pillars": "công việc, dự án, skill",
-    "first_time_pillars_suffix": ".",
     "first_time_actions": "Yêu cầu một bản tóm tắt, lên kế hoạch cho ngày của bạn, hoặc giao một việc nhanh.",
-    "returning_title_named": "Xin chào, tôi là {{name}}",
-    "returning_title_default": "Chào mừng đến với Multica",
-    "returning_subtitle": "Hãy thử hỏi",
     "chat_with_named": "Trò chuyện với {{name}}"
   },
   "conversation_starters": {
@@ -248,7 +240,6 @@
     "you_prefix": "Bạn: ",
     "no_messages": "Chưa có tin nhắn nào",
     "no_response_preview": "Không có câu trả lời bằng văn bản",
-    "quick_agents": "Agent thường dùng",
     "add": "Thêm",
     "waiting": "Đang chờ câu trả lời",
     "pin": "Ghim",

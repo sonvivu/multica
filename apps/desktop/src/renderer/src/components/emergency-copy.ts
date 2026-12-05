@@ -162,6 +162,7 @@ export const DESKTOP_EMERGENCY_COPY: Record<
     configDescriptionBefore: "Multica không tải được ",
     configDescriptionAfter:
       ". Hãy sửa hoặc xóa file đó rồi khởi động lại ứng dụng.",
+  },
   "pt-BR": {
     crashTitle: "Algo deu errado",
     crashDescription:

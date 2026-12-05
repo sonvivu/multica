@@ -93,6 +93,10 @@ export const WHATS_NEW_RELEASES: CompleteWhatsNewRelease[] = [
             title: "Пишите документы вместе с командой и агентами",
             body: "Нажмите «Документы» на панели приложения, чтобы вести заметки, решения и инструкции. Выделите текст и выберите «Комментировать», чтобы обсудить его, а упомяните агента через @, чтобы поручить ему правку.",
           },
+          vi: {
+            title: "Viết tài liệu cùng nhóm và agent",
+            body: "Bấm Tài liệu trên thanh điều hướng ứng dụng để lưu ghi chú, quyết định và runbook. Chọn văn bản rồi chọn Bình luận để thảo luận, và @-nhắc agent ở đó để giao việc chỉnh sửa cho nó.",
+          },
           "pt-BR": {
             title: "Escreva documentos com sua equipe e seus agentes",
             body: "Clique em Documentos na barra lateral do app para guardar notas, decisões e procedimentos. Selecione um texto e escolha Comentar para discuti-lo, e mencione um agente com @ para pedir a edição.",
@@ -145,6 +149,7 @@ export const WHATS_NEW_RELEASES: CompleteWhatsNewRelease[] = [
           vi: {
             title: "Để công việc chờ các công việc khác",
             body: "Trong menu của một công việc, chọn Quan hệ → Chờ công việc khác, hoặc thêm một quan hệ trong mục Quan hệ ở thanh bên của nó. Khi các công việc đó kết thúc, agent được giao sẽ tự bắt đầu, còn người được giao sẽ nhận được thông báo.",
+          },
           "pt-BR": {
             title: "Deixe uma tarefa aguardar outras",
             body: "No menu da tarefa, escolha Relações → Aguardar outra tarefa ou adicione uma relação em Relações na barra lateral. Quando essas tarefas terminarem, o agente responsável começa automaticamente e a pessoa atribuída é notificada.",
@@ -191,6 +196,7 @@ export const WHATS_NEW_RELEASES: CompleteWhatsNewRelease[] = [
           vi: {
             title: "Để thành viên squad bàn giao trực tiếp cho nhau",
             body: "Nếu bạn quản lý một squad, hãy mở squad đó và đặt Cộng tác thành Thành viên bàn giao trực tiếp. Sau đó các thành viên sẽ chuyển công việc cho nhau, và trưởng nhóm chỉ can thiệp khi đạt tới giới hạn hoặc một lượt chạy thất bại.",
+          },
           "pt-BR": {
             title: "Permita repasse direto entre membros do squad",
             body: "Se você gerencia um squad, abra-o e defina Colaboração como Membros fazem repasse direto. Os membros passam a tarefa entre si, e o líder só intervém quando um limite é atingido ou uma execução falha.",
@@ -237,6 +243,7 @@ export const WHATS_NEW_RELEASES: CompleteWhatsNewRelease[] = [
           vi: {
             title: "Đổi thời điểm wakeup quay lại kiểm tra",
             body: "Trong một cuộc trò chuyện, mở Wakeups từ dải phía trên hộp nhắn tin hoặc từ đồng hồ báo thức ở tiêu đề, rồi bấm vào đồng hồ bên cạnh một wakeup để đổi thời điểm của nó.",
+          },
           "pt-BR": {
             title: "Altere quando uma retomada verifica de volta",
             body: "Em um chat, abra Retomadas na faixa acima da caixa de mensagem ou no ícone de despertador no cabeçalho e clique no relógio ao lado de uma retomada para mudar o horário.",
@@ -289,6 +296,7 @@ export const WHATS_NEW_RELEASES: CompleteWhatsNewRelease[] = [
           vi: {
             title: "Chọn agent quen thuộc chỉ bằng một phím",
             body: "Khi tạo công việc cùng một agent, ba agent và squad bạn dùng nhiều nhất sẽ nằm cạnh mục Người tạo. Bấm vào một cái hoặc nhấn Alt/Option+1–3 để chuyển, hoặc bấm mũi tên bên cạnh để tìm trong tất cả.",
+          },
           "pt-BR": {
             title: "Escolha seu agente habitual em uma tecla",
             body: "Ao criar uma tarefa com um agente, seus três agentes e squads mais usados aparecem ao lado de Criado por. Clique em um ou pressione Alt/Option+1–3 para alternar, ou clique na seta ao lado para pesquisar todos.",
@@ -335,6 +343,7 @@ export const WHATS_NEW_RELEASES: CompleteWhatsNewRelease[] = [
           vi: {
             title: "Giữ bàn giao của squad ngoài Hộp thư đến",
             body: "Trong Cài đặt → Thông báo, tắt mục “Bao gồm bàn giao của squad” ở phần Bình luận để ngừng nhận các bình luận mà trưởng squad và các agent dùng để bàn giao việc cho nhau. Bình luận @nhắc bạn và các lượt chạy cần chú ý vẫn sẽ đến.",
+          },
           "pt-BR": {
             title: "Mantenha repasses de squad fora da Caixa de entrada",
             body: "Em Configurações → Notificações, desative Incluir repasses de squad em Comentários para silenciar os comentários que o líder e os agentes de um squad usam para passar trabalho. @menções a você e execuções que precisam de atenção continuam chegando.",
@@ -381,6 +390,7 @@ export const WHATS_NEW_RELEASES: CompleteWhatsNewRelease[] = [
           vi: {
             title: "Xem mức sử dụng theo squad",
             body: "Trên trang Phân tích, chọn một squad trong bộ lọc Phân bổ để giới hạn mọi biểu đồ theo squad đó, hoặc nhóm bảng xếp hạng và lỗi theo squad. Mở rộng một squad để xem từng thành viên đã dùng bao nhiêu.",
+          },
           "pt-BR": {
             title: "Veja o uso por squad",
             body: "Em Análises, selecione um squad no filtro de Atribuição para escopar todos os gráficos, ou agrupe o ranking e os erros por squad. Expanda um squad para ver o consumo de cada membro.",
@@ -434,6 +444,7 @@ export const WHATS_NEW_RELEASES: CompleteWhatsNewRelease[] = [
           vi: {
             title: "Xử lý Hộp thư đến bằng bàn phím",
             body: "Trên trang Hộp thư đến, nhấn J và K để chuyển tới thông báo sau hoặc trước mà không lưu trữ, và nhấn U để đánh dấu thông báo đang mở là chưa đọc. Bấm chuột phải vào một thông báo trong Hộp thư đến của bảng Công việc để đánh dấu chưa đọc, lưu trữ hoặc xóa nó.",
+          },
           "pt-BR": {
             title: "Faça triagem da Caixa de entrada pelo teclado",
             body: "Na página da Caixa de entrada, pressione J e K para avançar ou voltar entre notificações sem arquivar, e U para marcar a aberta como não lida. Clique com o botão direito em uma notificação no painel Trabalho para marcar como não lida, arquivar ou excluir.",
@@ -487,6 +498,7 @@ export const WHATS_NEW_RELEASES: CompleteWhatsNewRelease[] = [
           vi: {
             title: "Xử lý mọi thông báo trên trang Hộp thư đến",
             body: "Bấm một thông báo trong Hộp thư đến của bảng Công việc, nó sẽ mở trên trang Hộp thư đến với mọi thao tác gom trong một thanh. Chuyển giữa các tab Hộp thư đến, Đã tạm ẩn và Đã lưu trữ ở đầu mục; nhấn E để lưu trữ và H để tạm ẩn.",
+          },
           "pt-BR": {
             title: "Resolva todas as notificações na Caixa de entrada",
             body: "Clique em uma notificação na Caixa de entrada do painel Trabalho para abri-la com todas as ações em uma única barra. Alterne entre as abas Caixa de entrada, Adiados e Arquivadas no topo; pressione E para arquivar e H para adiar.",
@@ -534,6 +546,7 @@ export const WHATS_NEW_RELEASES: CompleteWhatsNewRelease[] = [
           vi: {
             title: "Xem tiến độ của một dự án",
             body: "Mở một dự án: tab Tổng quan hiển thị mô tả ở chiều rộng đầy đủ, bên cạnh là tiến độ, xu hướng theo tuần và ngày hoàn thành dự tính theo tốc độ gần đây. Tab Hoạt động liệt kê những gì đã thay đổi. Các công việc đã hủy không tính vào tiến độ.",
+          },
           "pt-BR": {
             title: "Acompanhe o andamento de um projeto",
             body: "Abra um projeto: a aba Visão geral exibe a descrição em largura total, ao lado do progresso, da tendência semanal e da previsão de término pelo ritmo recente. A aba Atividade lista o que mudou. Tarefas canceladas não entram no cálculo do progresso.",
@@ -579,6 +592,7 @@ export const WHATS_NEW_RELEASES: CompleteWhatsNewRelease[] = [
           vi: {
             title: "Xem trước HTML và Mermaid trong lúc sửa",
             body: "Trong phần mô tả công việc đang sửa, bắt đầu một khối mã bằng ```html hoặc ```mermaid và bản xem trước sẽ hiển thị ngay tại chỗ. Bấm thanh tiêu đề của nó để thêm hoặc đổi tên tiêu đề, và nhấn Enter trên khối đang chọn để sửa mã nguồn.",
+          },
           "pt-BR": {
             title: "Visualize HTML e Mermaid enquanto edita",
             body: "Ao editar a descrição de uma tarefa, inicie um bloco de código com ```html ou ```mermaid para renderizar a prévia no local. Clique na barra de título para adicionar ou renomear o título e pressione Enter no bloco selecionado para editar o código-fonte.",
@@ -632,6 +646,7 @@ export const WHATS_NEW_RELEASES: CompleteWhatsNewRelease[] = [
           vi: {
             title: "Agent quay lại báo cáo trong Trò chuyện",
             body: "Nhờ một agent trong Trò chuyện báo cho bạn khi một công việc xong hoặc một PR được hợp nhất, nó sẽ báo lại ngay trong cuộc trò chuyện đó; nó cũng theo dõi tiếp khi nhờ người khác giúp bạn. Dải phía trên ô nhập tin nhắn cho biết nó đang chờ gì.",
+          },
           "pt-BR": {
             title: "Agentes voltam para avisar no chat",
             body: "Peça a um agente no chat para avisar quando uma tarefa terminar ou um PR for mesclado, e ele retorna na mesma conversa; ele também acompanha quando pergunta algo a outra pessoa por você. A faixa acima da caixa de mensagem mostra o que ele está aguardando.",
@@ -679,6 +694,7 @@ export const WHATS_NEW_RELEASES: CompleteWhatsNewRelease[] = [
           vi: {
             title: "Thêm vào câu trả lời đang chạy",
             body: "Trong lúc một agent đang trả lời trong Trò chuyện, cứ tiếp tục gõ rồi gửi: khi ô nhập hiển thị “Thêm vào lượt chạy hiện tại”, tin nhắn của bạn sẽ nhập vào câu trả lời đó mà không làm nó dừng lại. Với tệp đính kèm, trong một số trường hợp, nó hiển thị “Bắt đầu sau lượt chạy này” và chờ đến lượt tiếp theo.",
+          },
           "pt-BR": {
             title: "Complemente uma resposta enquanto ela roda",
             body: "Enquanto um agente responde no chat, continue digitando e envie: quando a caixa mostrar Adicionar à execução atual, sua mensagem entra na resposta sem interrompê-la. Com anexos e outros casos, ela mostra Iniciar após esta execução e aguarda o próximo turno.",
@@ -726,6 +742,7 @@ export const WHATS_NEW_RELEASES: CompleteWhatsNewRelease[] = [
           vi: {
             title: "Trò chuyện với agent từ WeChat",
             body: "Mở một agent bạn sở hữu, chọn “Thêm kênh nhắn tin” trong mục Nhắn tin, chọn WeChat rồi quét mã QR bằng WeChat của bạn. Sau đó nhắn riêng cho bot trong WeChat; câu trả lời và tệp sẽ quay lại đó.",
+          },
           "pt-BR": {
             title: "Converse com um agente pelo WeChat",
             body: "Abra um agente seu, clique em Adicionar canal de mensagens em Mensagens, escolha WeChat e escaneie o QR code com seu WeChat. Depois, envie mensagens privadas ao bot no WeChat; respostas e arquivos voltam por lá.",
@@ -773,6 +790,7 @@ export const WHATS_NEW_RELEASES: CompleteWhatsNewRelease[] = [
           vi: {
             title: "Sắp xếp dự án vào thư mục",
             body: "Trong thanh bên, bấm + cạnh mục Dự án rồi chọn “Thư mục mới”, sau đó kéo dự án vào đó hoặc chọn “Chuyển tới thư mục” từ menu của dự án. Trên trang Dự án, mở Cài đặt hiển thị để nhóm theo thư mục.",
+          },
           "pt-BR": {
             title: "Organize projetos em pastas",
             body: "Na barra lateral, clique em + ao lado de Projetos e escolha Nova pasta; depois arraste projetos para dentro ou use Mover para pasta no menu do projeto. Em Projetos, abra Exibição para agrupar por pasta.",
@@ -826,6 +844,7 @@ export const WHATS_NEW_RELEASES: CompleteWhatsNewRelease[] = [
           vi: {
             title: "Tạm ẩn thông báo tới lúc khác",
             body: "Hộp thư đến của bạn giờ nằm ở đầu bảng Công việc. Di chuột lên một thông báo rồi bấm biểu tượng đồng hồ, hoặc nhấn H trên một công việc đang mở, để chọn lúc nó quay lại; tới lúc đó nó vẫn chờ trong chế độ xem Đã tạm ẩn.",
+          },
           "pt-BR": {
             title: "Adie uma notificação para depois",
             body: "Sua Caixa de entrada agora fica no topo do painel Trabalho. Passe o mouse sobre uma notificação e clique no relógio, ou pressione H em uma tarefa aberta, para escolher quando ela volta; até lá ela fica em Adiados.",
@@ -872,6 +891,7 @@ export const WHATS_NEW_RELEASES: CompleteWhatsNewRelease[] = [
           vi: {
             title: "Đọc thay vì gõ trên ứng dụng desktop",
             body: "Trong ứng dụng desktop, bật Cài đặt → Nhập bằng giọng nói, rồi chạm vào biểu tượng mic trong Trò chuyện, bình luận hoặc câu trả lời để đọc, hoặc giữ mic trong lúc nói. Lần đầu tiên, hãy chọn một mô hình giọng nói để tải về; âm thanh được chuyển thành văn bản ngay trên máy của bạn.",
+          },
           "pt-BR": {
             title: "Dite em vez de digitar no app desktop",
             body: "No app desktop, ative Configurações → Entrada por voz e toque no microfone no chat, em um comentário ou em uma resposta para ditar, ou mantenha pressionado enquanto fala. Na primeira vez, baixe um modelo de fala; o áudio é transcrito no seu computador.",
@@ -918,6 +938,7 @@ export const WHATS_NEW_RELEASES: CompleteWhatsNewRelease[] = [
           vi: {
             title: "Lên kế hoạch dự án trên bảng, và lưu trữ dự án đã xong",
             body: "Trên trang Dự án, mở Cài đặt hiển thị để chuyển sang dạng Bảng hoặc nhóm theo trạng thái, mức ưu tiên hay người phụ trách, và tìm kiếm từ tiêu đề. Lưu trữ một dự án từ menu của nó để ẩn đi, và khôi phục bất cứ lúc nào từ mục Dự án đã lưu trữ.",
+          },
           "pt-BR": {
             title: "Planeje projetos em quadro e arquive os concluídos",
             body: "Em Projetos, abra Exibição para mudar para Quadro ou agrupar por status, prioridade ou responsável, e pesquise pelo cabeçalho. Arquive um projeto pelo menu para ocultá-lo e restaure quando quiser em Projetos arquivados.",
@@ -964,6 +985,7 @@ export const WHATS_NEW_RELEASES: CompleteWhatsNewRelease[] = [
           vi: {
             title: "Nhận ít thông báo hơn từ công việc của người khác",
             body: "Ở đầu công việc của người khác, bấm “Bỏ theo dõi & lưu trữ” hoặc nhấn Shift+E để dừng nhận cập nhật của nó trong một bước. Công việc của họ giờ chỉ gửi các cập nhật quan trọng; để nhận tất cả, đặt mục Công việc của người khác thành Mọi hoạt động trong Cài đặt → Thông báo.",
+          },
           "pt-BR": {
             title: "Receba menos ruído de tarefas de outras pessoas",
             body: "No topo da tarefa de outra pessoa, clique em Deixar de seguir e arquivar ou pressione Shift+E para parar as atualizações de uma vez. Essas tarefas agora enviam só atualizações principais; para receber tudo, defina Tarefas de outras pessoas como Toda a atividade em Configurações → Notificações.",
@@ -1010,6 +1032,7 @@ export const WHATS_NEW_RELEASES: CompleteWhatsNewRelease[] = [
           vi: {
             title: "Sửa nhiều công việc cùng lúc",
             body: "Chọn các công việc trong một danh sách, rồi dùng thanh ở cuối để đổi nhãn, dự án hoặc ngày đến hạn; mục “Thêm thao tác” gồm ngày bắt đầu, công việc cha và thuộc tính tùy chỉnh. Nếu có công việc bị bỏ qua, bấm “Chỉ chọn các mục này” để sửa và thử lại.",
+          },
           "pt-BR": {
             title: "Edite várias tarefas de uma vez",
             body: "Selecione tarefas em uma lista e use a barra inferior para alterar etiquetas, projeto ou prazo; Mais ações inclui data de início, tarefa pai e propriedades personalizadas. Se alguma for ignorada, clique em Selecionar apenas estas para corrigir e tentar novamente.",
@@ -1056,6 +1079,7 @@ export const WHATS_NEW_RELEASES: CompleteWhatsNewRelease[] = [
           vi: {
             title: "Nhờ agent làm giao diện cho bạn",
             body: "Trong Trò chuyện hoặc một công việc, nhờ bất kỳ agent nào làm một giao diện và mô tả màu sắc, nền hoặc kiểu kính bạn muốn. Nó sẽ tạo và kiểm tra giao diện rồi giao cho bạn; sau đó chuyển sang giao diện đó trong Cài đặt → Giao diện.",
+          },
           "pt-BR": {
             title: "Peça a um agente para criar seu tema",
             body: "Em um chat ou tarefa, peça a qualquer agente um tema descrevendo cores, fundo ou efeito glass desejados. Ele gera, valida e entrega o tema para você; depois é só ativar em Configurações → Aparência.",
@@ -1109,6 +1133,7 @@ export const WHATS_NEW_RELEASES: CompleteWhatsNewRelease[] = [
           vi: {
             title: "Cài đặt, nhập hoặc tạo giao diện",
             body: "Trong Cài đặt → Giao diện, bấm Quản lý cạnh mục Giao diện để duyệt và cài các giao diện cộng đồng, hoặc dùng Nhập giao diện cho một tệp .zip hoặc thư mục. Chuyển giao diện bất cứ lúc nào từ mục Giao diện trong menu tài khoản.",
+          },
           "pt-BR": {
             title: "Instale, importe ou crie um tema",
             body: "Em Configurações → Aparência, clique em Gerenciar ao lado de Tema para explorar e instalar temas da comunidade, ou use Importar tema para um arquivo .zip ou pasta. Troque de tema a qualquer momento em Tema no menu da conta.",
@@ -1155,6 +1180,7 @@ export const WHATS_NEW_RELEASES: CompleteWhatsNewRelease[] = [
           vi: {
             title: "Chạy các dịch vụ của công việc từ thanh bên của nó",
             body: "Mở một công việc rồi dùng “Khởi động một môi trường” trong mục Môi trường ở thanh bên của nó. Menu của mỗi dịch vụ có thể xem nhật ký, khởi động lại hoặc dừng dịch vụ, và ứng dụng desktop có thể được đưa lên trước bằng “Chuyển sang cửa sổ”.",
+          },
           "pt-BR": {
             title: "Gerencie serviços de uma tarefa pela barra lateral",
             body: "Abra uma tarefa e use Iniciar um ambiente em Ambientes na barra lateral. O menu de cada serviço permite ver logs, reiniciar ou parar, e apps desktop podem ser trazidos à frente com Alternar para janela.",
@@ -1202,6 +1228,7 @@ export const WHATS_NEW_RELEASES: CompleteWhatsNewRelease[] = [
           vi: {
             title: "Ghi chú trên câu trả lời của agent trong Trò chuyện",
             body: "Trong Trò chuyện, chọn văn bản trong câu trả lời của một agent rồi thêm ghi chú. Ghi chú đã lưu sẽ chờ trong ô nhập tin nhắn và được gửi cùng tin nhắn tiếp theo của bạn, có hoặc không kèm thêm văn bản.",
+          },
           "pt-BR": {
             title: "Anote trechos da resposta do agente no chat",
             body: "No Chat, selecione texto na resposta de um agente e adicione uma anotação. As anotações salvas ficam na caixa de mensagem e são enviadas com sua próxima mensagem, com ou sem texto adicional.",
@@ -1254,6 +1281,7 @@ export const WHATS_NEW_RELEASES: CompleteWhatsNewRelease[] = [
           vi: {
             title: "Chọn giao diện và phông chữ trong Giao diện",
             body: "Vào Cài đặt → Giao diện để chọn một trong năm giao diện có sẵn. Bạn cũng có thể đặt phông chữ và cỡ chữ cho giao diện và cho nội dung, đồng thời chỉnh mật độ và độ tương phản. Lựa chọn của bạn được lưu trên thiết bị này.",
+          },
           "pt-BR": {
             title: "Escolha tema e fontes em Aparência",
             body: "Acesse Configurações → Aparência para escolher um dos cinco temas integrados. Você também pode definir fontes e tamanhos para a interface e para o conteúdo, além de ajustar densidade e contraste. Suas escolhas ficam salvas neste dispositivo.",
@@ -1300,6 +1328,7 @@ export const WHATS_NEW_RELEASES: CompleteWhatsNewRelease[] = [
           vi: {
             title: "Giữ dự án chỉ cho thành viên của nó",
             body: "Khi tạo dự án, hoặc sau đó trong thuộc tính của nó, đặt Quyền truy cập thành Chỉ thành viên dự án rồi thêm những người cần truy cập. Sau đó các công việc, bình luận và tệp đính kèm của nó chỉ hiển thị với họ cùng chủ sở hữu và quản trị viên của không gian làm việc.",
+          },
           "pt-BR": {
             title: "Restrinja um projeto aos seus membros",
             body: "Ao criar um projeto, ou depois nas propriedades, defina Acesso como Apenas membros do projeto e adicione quem precisa. Suas tarefas, comentários e anexos ficam visíveis apenas para eles e para proprietários e administradores do espaço de trabalho.",
@@ -1345,6 +1374,7 @@ export const WHATS_NEW_RELEASES: CompleteWhatsNewRelease[] = [
           vi: {
             title: "Xem các dịch vụ mà một công việc đã khởi động",
             body: "Mở một công việc và xem mục Môi trường trong thanh bên của nó để thấy các dịch vụ mà các lượt chạy của agent đã khởi động, kèm trạng thái, liên kết và thời gian còn lại. Trên macOS và Linux, agent có thể giữ một dịch vụ chạy bằng lệnh multica env start.",
+          },
           "pt-BR": {
             title: "Veja os serviços iniciados por uma tarefa",
             body: "Abra uma tarefa e confira Ambientes na barra lateral para ver os serviços iniciados pelas execuções dos agentes, com status, link e tempo restante. No macOS e no Linux, agentes mantêm serviços ativos com multica env start.",
@@ -1397,6 +1427,7 @@ export const WHATS_NEW_RELEASES: CompleteWhatsNewRelease[] = [
           vi: {
             title: "Khôi phục phiên bản cũ của một skill",
             body: "Mở một skill rồi vào Lịch sử để xem mỗi phiên bản đã lưu chứa gì. Khôi phục một phiên bản, và nó sẽ trở thành phiên bản mới nhất cho các lượt chạy tiếp theo của agent.",
+          },
           "pt-BR": {
             title: "Restaure uma versão anterior de uma skill",
             body: "Abra uma skill e acesse Histórico para ver o conteúdo de cada versão salva. Restaure qualquer uma para torná-la a versão mais recente nas próximas execuções dos seus agentes.",
@@ -1443,6 +1474,7 @@ export const WHATS_NEW_RELEASES: CompleteWhatsNewRelease[] = [
           vi: {
             title: "Chỉ xem các công việc chưa đọc",
             body: "Trong mục Chế độ xem, gắn sao cho chế độ xem có sẵn Chưa đọc để thêm nó vào thanh bên. Bạn cũng có thể lọc bất kỳ chế độ xem nào theo Trạng thái đọc → Chưa đọc.",
+          },
           "pt-BR": {
             title: "Veja apenas tarefas não lidas",
             body: "Em Visualizações, favorite a visualização integrada Não lidas para fixá-la na barra lateral. Você também pode filtrar qualquer visualização por Estado de leitura → Não lida.",
@@ -1488,6 +1520,7 @@ export const WHATS_NEW_RELEASES: CompleteWhatsNewRelease[] = [
           vi: {
             title: "Ghim các không gian làm việc chính của bạn",
             body: "Mở bộ chuyển không gian làm việc rồi bấm vào ghim cạnh một không gian làm việc để giữ nó ở trên cùng. Dấu chấm chưa đọc vẫn hiển thị trên các không gian làm việc đã ghim.",
+          },
           "pt-BR": {
             title: "Fixe seus principais espaços de trabalho",
             body: "Abra o seletor de espaços de trabalho e clique no alfinete ao lado de um espaço de trabalho para mantê-lo no topo. Os indicadores de não lidas continuam aparecendo nos fixados.",
@@ -1539,6 +1572,7 @@ export const WHATS_NEW_RELEASES: CompleteWhatsNewRelease[] = [
           vi: {
             title: "Bố cục không gian làm việc mới",
             body: "Thanh bên trái chuyển giữa Công việc, Nhóm, Trò chuyện, Hộp thư đến và Auto. Thu gọn hoặc đổi kích thước bảng bên cạnh nó để có thêm chỗ.",
+          },
           "pt-BR": {
             title: "Novo layout do espaço de trabalho",
             body: "A barra à esquerda alterna entre Trabalho, Equipe, Chat, Caixa de entrada e Auto. Recolha ou redimensione o painel lateral ao lado para ganhar espaço.",
@@ -1585,6 +1619,7 @@ export const WHATS_NEW_RELEASES: CompleteWhatsNewRelease[] = [
           vi: {
             title: "Chế độ xem được làm lại",
             body: "Lưu chế độ xem dưới dạng yêu thích, kết hợp hoặc loại trừ bộ lọc, và lọc theo trạng thái agent hoặc “Tôi và các agent của tôi”.",
+          },
           "pt-BR": {
             title: "Visualizações reconstruídas",
             body: "Salve visualizações como favoritas, combine ou exclua filtros e filtre por status do agente ou “Eu e meus agentes”.",
@@ -1631,6 +1666,7 @@ export const WHATS_NEW_RELEASES: CompleteWhatsNewRelease[] = [
           vi: {
             title: "Giới hạn số lượt chạy đồng thời trên mỗi runtime",
             body: "Mở một runtime và đặt số lượt chạy nó xử lý cùng lúc. Các lượt chạy thừa sẽ chờ trong hàng đợi.",
+          },
           "pt-BR": {
             title: "Limite execuções simultâneas por runtime",
             body: "Abra um runtime e defina quantas execuções ele processa ao mesmo tempo. As execuções excedentes aguardam na fila.",
@@ -1683,6 +1719,7 @@ export const WHATS_NEW_RELEASES: CompleteWhatsNewRelease[] = [
           vi: {
             title: "Thanh lệnh mới",
             body: "Chọn một vài công việc rồi mở thanh lệnh để thay đổi tất cả cùng lúc. Nó cũng tìm kiếm trong không gian làm việc và biến một câu thành công việc mới cho một agent.",
+          },
           "pt-BR": {
             title: "Nova barra de comandos",
             body: "Selecione algumas tarefas e abra a barra de comandos para alterá-las em lote. Ela também pesquisa no espaço de trabalho e transforma uma frase em uma nova tarefa para um agente.",
@@ -1728,6 +1765,7 @@ export const WHATS_NEW_RELEASES: CompleteWhatsNewRelease[] = [
           vi: {
             title: "Tối đa 200 lựa chọn cho thuộc tính",
             body: "Thuộc tính chọn một và chọn nhiều có thể chứa tới 200 lựa chọn, tìm kiếm được theo văn bản hoặc pinyin.",
+          },
           "pt-BR": {
             title: "Até 200 opções em propriedades",
             body: "Propriedades de seleção única e múltipla suportam até 200 opções, pesquisáveis por texto ou pinyin.",
@@ -1780,6 +1818,7 @@ export const WHATS_NEW_RELEASES: CompleteWhatsNewRelease[] = [
           vi: {
             title: "Chạy tác vụ trên Devin CLI",
             body: "Agent có thể chạy trên Devin CLI cục bộ của bạn, với khả năng tiếp tục phiên, skill của dự án và MCP.",
+          },
           "pt-BR": {
             title: "Execute tarefas no Devin CLI",
             body: "Agentes agora rodam no seu Devin CLI local, com retomada de sessão, skills de projeto e MCP.",
@@ -1826,6 +1865,7 @@ export const WHATS_NEW_RELEASES: CompleteWhatsNewRelease[] = [
           vi: {
             title: "Multica bằng tiếng Trung phồn thể",
             body: "Đổi ngôn ngữ ứng dụng trong Cài đặt → Tùy chọn.",
+          },
           "pt-BR": {
             title: "Multica em chinês tradicional",
             body: "Altere o idioma do aplicativo em Configurações → Preferências.",
@@ -1878,6 +1918,7 @@ export const WHATS_NEW_RELEASES: CompleteWhatsNewRelease[] = [
           vi: {
             title: "Mọi thành viên đều tạo được workflow",
             body: "Bất kỳ thành viên nào cũng có thể tạo và nhân bản workflow. Người tạo và quản trị viên có thể sửa chúng và thiết lập bàn giao.",
+          },
           "pt-BR": {
             title: "Qualquer membro pode criar fluxos de trabalho",
             body: "Qualquer membro pode criar e duplicar fluxos de trabalho. Criadores e administradores podem editá-los e configurar repasses.",
@@ -1924,6 +1965,7 @@ export const WHATS_NEW_RELEASES: CompleteWhatsNewRelease[] = [
           vi: {
             title: "Chia sẻ runtime với thành viên được chọn",
             body: "Chọn chính xác ai được dùng một runtime, không chỉ mọi người hoặc chỉ mình bạn. Siết quyền truy cập sẽ hiển thị các agent bị ảnh hưởng trước.",
+          },
           "pt-BR": {
             title: "Compartilhe um runtime com membros específicos",
             body: "Escolha exatamente quem pode usar um runtime, em vez de apenas todos ou somente você. Ao restringir o acesso, os agentes afetados são exibidos antes.",

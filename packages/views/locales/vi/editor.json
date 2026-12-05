@@ -54,6 +54,9 @@
   },
   "attachment": {
     "download_failed": "Không lấy được liên kết tải xuống. Hãy thử lại sau ít phút.",
+    "preparing_download": "Đang chuẩn bị file...",
+    "download_ready": "{{filename}} đã sẵn sàng",
+    "save_file": "Lưu",
     "copy_contents": "Sao chép nội dung",
     "contents_copied": "Đã sao chép nội dung",
     "copy_failed": "Không sao chép được nội dung",
@@ -64,6 +67,7 @@
     "preview_too_large": "File quá lớn để xem trước. Hãy tải xuống.",
     "preview_unsupported": "Không xem trước được loại file này.",
     "close": "Đóng",
+    "back": "Quay lại",
     "open_in_new_tab": "Mở trong tab mới",
     "remove": "Loại bỏ tệp đính kèm",
     "previous": "Trước",
@@ -151,7 +155,6 @@
     "in_progress": "Đang tải lên…",
     "interrupted": "Tải lên bị gián đoạn — file chưa được lưu. Hãy đính kèm lại.",
     "remove": "Loại bỏ",
-    "uploading_label": "Đang tải lên {{filename}}…",
     "failed_label": "Không tải lên được {{filename}}"
   },
   "title_editor": {
@@ -255,5 +258,9 @@
       "taskList": "Danh sách việc cần làm"
     },
     "label": "Chèn khối"
+  },
+  "plain_text": {
+    "download": "Tải xuống dạng .txt",
+    "notice": "Quá dài để định dạng, hiển thị dưới dạng văn bản thuần."
   }
 }

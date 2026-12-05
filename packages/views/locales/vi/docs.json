@@ -36,7 +36,8 @@
   "tree": {
     "more": "Thêm thao tác cho {{title}}",
     "empty": "Chưa có tài liệu nào",
-    "new_doc_in": "Tài liệu mới trong {{title}}"
+    "new_doc_in": "Tài liệu mới trong {{title}}",
+    "empty_folder": "Thư mục trống"
   },
   "editor": {
     "placeholder": "Viết, hoặc gõ / để dùng lệnh...",
@@ -70,10 +71,6 @@
   "view_history": "Xem lịch sử",
   "outline": "Đề mục",
   "link_copied": "Đã sao chép liên kết",
-  "unavailable": {
-    "title": "Tài liệu không khả dụng ở đây",
-    "description": "Không gian làm việc này chưa bật Tài liệu."
-  },
   "comments": {
     "title": "Bình luận",
     "add": "Bình luận",
@@ -98,6 +95,53 @@
       "delete": "Không xóa được bình luận",
       "resolve": "Không cập nhật được bình luận"
     },
-    "run_waiting_retry": "Đang chờ thử lại"
+    "run_waiting_retry": "Đang chờ thử lại",
+    "quote_changed": "Văn bản đã thay đổi"
+  },
+  "page": {
+    "folder_empty": {
+      "title": "Thư mục này trống",
+      "description": "Tạo tài liệu trong \"{{title}}\", hoặc kéo một tài liệu vào đây từ thanh bên."
+    },
+    "folder_not_found": {
+      "title": "Không tìm thấy thư mục",
+      "description": "Có thể thư mục đã bị xóa."
+    },
+    "load_error": {
+      "title": "Không tải được tài liệu",
+      "fallback": "Đã xảy ra lỗi. Hãy thử lại."
+    }
+  },
+  "intro": {
+    "title": "Giữ kiến thức của nhóm cùng các agent của bạn",
+    "description": "Đặt các danh sách kiểm tra onboarding, quyết định dự án và runbook vào không gian làm việc của bạn. Thành viên và agent đều có thể đọc và sửa, và mọi thay đổi đều có thể khôi phục.",
+    "slides": {
+      "library": {
+        "title": "Kiến thức của nhóm ở một nơi",
+        "description": "Tài liệu và thư mục thuộc về cả không gian làm việc. Mọi thành viên đều có thể mở và sửa."
+      },
+      "agents": {
+        "title": "@ một agent để tiếp tục viết",
+        "description": "Bình luận vào một đoạn văn và @ một agent. Agent trả lời trong thảo luận và có thể sửa tài liệu."
+      },
+      "history": {
+        "title": "Mọi thay đổi đều có thể khôi phục",
+        "description": "Lịch sử giữ mọi phiên bản, để bạn xem ai đã thay đổi gì và khôi phục lại."
+      }
+    },
+    "art": {
+      "folder": "Nhóm",
+      "doc_title": "Danh sách kiểm tra Onboarding",
+      "doc_meta": "Mia · đã sửa 2 giờ trước",
+      "heading": "Tuần đầu tiên",
+      "task_accounts": "Thiết lập tài khoản GitHub và Multica",
+      "task_guide": "Đọc hướng dẫn kỹ thuật",
+      "task_issue": "Nhận công việc đầu tiên",
+      "quote": "Trước khi khôi phục, dừng các worker, rồi chạy migrate down.",
+      "comment": "thêm đầy đủ các bước khôi phục và một lệnh để kiểm chứng chúng",
+      "edited_doc": "đã sửa tài liệu",
+      "change": "Runbook · đã thêm 4 bước",
+      "from_comment": "Từ một bình luận"
+    }
   }
 }

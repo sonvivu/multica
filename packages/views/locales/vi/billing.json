@@ -101,13 +101,12 @@
       "monthly": "Hàng tháng",
       "yearly": "Hàng năm",
       "price_loading": "Đang tải giá gói đăng ký",
-      "price_at_checkout": "Số thành viên là người đang hoạt động được đếm tại lúc thanh toán. Stripe hiển thị giá mỗi ghế và tổng số tiền cuối cùng trước khi bạn thanh toán.",
+      "price_at_checkout": "Số thành viên là người đang hoạt động và lời mời đang chờ được đếm tại lúc thanh toán. Stripe hiển thị giá mỗi ghế và tổng số tiền cuối cùng trước khi bạn thanh toán.",
       "features": {
         "business_access": "Dự án riêng tư và quyền truy cập theo thành viên",
-        "business_apps": "Tài khoản app của nhóm và quy tắc phê duyệt",
+        "business_apps": "Tài khoản app của nhóm",
         "business_autopilots": "3.000 lượt chạy tự động hóa mỗi thành viên mỗi tháng",
         "business_everything": "Mọi thứ trong Pro",
-        "business_reports": "Báo cáo mức dùng và chi phí theo thành viên",
         "pro_autopilots": "1.000 lượt chạy tự động hóa mỗi thành viên mỗi tháng",
         "pro_dashboard": "90 ngày lịch sử dashboard",
         "pro_members": "Không giới hạn thành viên",
@@ -116,6 +115,9 @@
       "recommended": "Được khuyên dùng",
       "unit_price_month": "{{price}} mỗi ghế người dùng / tháng",
       "unit_price_year": "{{price}} mỗi ghế người dùng / năm",
+      "launch_discount_badge": "Giảm {{percent}}%",
+      "launch_discount_first_year": "Giảm {{percent}}% năm đầu tiên khi bạn đăng ký trước {{date}}",
+      "launch_discount_yearly": "Giảm {{percent}}% khi bạn đăng ký trước {{date}}",
       "unit_price_year_monthly": "{{price}} mỗi ghế người dùng / tháng, thanh toán theo năm"
     },
     "management": {
@@ -201,6 +203,7 @@
       "seats_after": "Số ghế sau khi mua",
       "charge_today": "Ước tính chi phí hôm nay",
       "next_invoice": "Ước tính lần gia hạn tiếp theo",
+      "renewal_note": "Lần gia hạn chỉ tính tiền những ghế mà thành viên và lời mời đang chờ đang giữ lúc đó; ghế không ai giữ sẽ không được gia hạn.",
       "tax_notice": "Stripe quyết định thuế, credit và chi tiết hóa đơn cuối cùng. Ghế sẽ khả dụng sau khi Stripe xác nhận việc cập nhật gói đăng ký.",
       "confirm_other": "Thêm {{count}} ghế",
       "pending_title": "Đang xử lý mua ghế",
@@ -215,7 +218,9 @@
     },
     "confirm": {
       "title": "Tiếp tục tới Stripe Checkout?",
-      "description": "Gói: {{plan}}. Chu kỳ thanh toán: {{interval}}. Số thành viên là người hiện tại: {{count}}. Stripe sẽ đếm lại số ghế và hiển thị tổng số tiền cuối cùng trước khi thanh toán.",
+      "description": "Gói: {{plan}}. Chu kỳ thanh toán: {{interval}}. Số ghế: {{count}}. Stripe sẽ đếm lại số ghế và hiển thị tổng số tiền cuối cùng trước khi thanh toán.",
+      "description_members": "Gói: {{plan}}. Chu kỳ thanh toán: {{interval}}. Số thành viên là người hiện tại: {{count}}. Stripe sẽ đếm lại số ghế và hiển thị tổng số tiền cuối cùng trước khi thanh toán.",
+      "pending": "Lời mời đang chờ cũng chiếm một ghế trả phí (hiện có {{pending}}).",
       "held_invite": "Lời mời tới {{email}} kèm thêm một ghế trả phí. Sau khi thanh toán xong, gửi nó từ mục Thanh toán."
     },
     "held_invite": {
@@ -334,6 +339,7 @@
       "active_label_other": "Dùng thử Business, còn {{count}} ngày. Mở mục Thanh toán.",
       "days_left_other": "Còn {{count}} ngày",
       "ended_label": "Dùng thử Business đã kết thúc và không gian làm việc này đang dùng gói Miễn phí. Mở mục Thanh toán để nâng cấp.",
+      "ended_member_label": "Bản dùng thử Business đã kết thúc và không gian làm việc này đang dùng gói Miễn phí. Mở mục Thanh toán để xem gói.",
       "ending": "sắp hết",
       "ending_label": "Dùng thử Business sắp hết. Mở mục Thanh toán.",
       "free": "Miễn phí",
@@ -375,5 +381,29 @@
     "dismiss": "Bỏ qua",
     "member_body": "Bộ nhớ tệp đính kèm đã đầy. Nhờ quản trị viên nâng cấp gói, hoặc xóa các tệp đính kèm không còn cần.",
     "title": "Không tải lên được {{filename}}"
+  },
+  "launch": {
+    "eyebrow": "Multica Pro · Business",
+    "headline": "Trả phí theo thành viên. Agent và runtime không giới hạn.",
+    "intro": "Multica Cloud giờ có ba gói: Miễn phí, Pro và Business. Agent, runtime và các lượt chạy bạn tự bắt đầu đều không giới hạn ở mọi gói.",
+    "trial_title_other": "{{workspace}} có thể dùng thử Business miễn phí trong {{count}} ngày",
+    "trial_title_without_name_other": "Không gian làm việc này có thể dùng thử Business miễn phí trong {{count}} ngày",
+    "trial_body": "Không cần thẻ. Dự án riêng tư, quyền truy cập theo thành viên và tài khoản app của nhóm hoạt động ngay từ ngày đầu.",
+    "unchanged_title": "Hôm nay chưa có gì thay đổi",
+    "unchanged_body": "Hiện tại, giới hạn chỉ được đếm, chưa áp dụng.",
+    "enforced_title": "Giới hạn của gói Miễn phí được áp dụng",
+    "enforced_body": "Khi vượt giới hạn của gói Miễn phí đang được áp dụng, bạn không thêm được nữa cho tới khi không gian làm việc nâng cấp.",
+    "discount_title_first_year": "Ưu đãi ra mắt: giảm {{percent}}% năm đầu tiên",
+    "discount_title_yearly": "Ưu đãi ra mắt: giảm {{percent}}%",
+    "discount_body": "Đăng ký Pro hoặc Business theo năm trước {{date}}.",
+    "view_plans": "Xem các gói",
+    "later": "Để sau",
+    "start": "Bắt đầu dùng thử Business",
+    "started_other": "Bản dùng thử Business {{count}} ngày của bạn đã bắt đầu",
+    "unavailable_title": "Không gian làm việc này không bắt đầu được bản dùng thử",
+    "unavailable_body": "Không gian làm việc này đã từng dùng thử, hoặc đang có gói trả phí.",
+    "failed": "Không bắt đầu được bản dùng thử. Hãy thử lại.",
+    "card_title": "Dùng thử Business miễn phí",
+    "card_description_other": "{{count}} ngày dùng Business, không cần thẻ. Không gian làm việc chuyển về gói Miễn phí khi hết dùng thử."
   }
 }

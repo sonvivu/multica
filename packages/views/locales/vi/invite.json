@@ -31,7 +31,8 @@
   "errors": {
     "accept_failed": "Không chấp nhận được lời mời",
     "decline_failed": "Không từ chối được lời mời",
-    "member_limit_reached": "{{workspace}} đã đầy. Hãy hỏi người đã mời bạn; bạn có thể tham gia khi không gian làm việc nâng cấp."
+    "member_limit_reached": "{{workspace}} đã đầy. Hãy hỏi người đã mời bạn; bạn có thể tham gia khi không gian làm việc nâng cấp.",
+    "guest_limit_reached": "{{workspace}} đã đạt giới hạn khách. Hãy nhờ quản trị viên thêm ghế."
   },
   "join": {
     "error_title": "Rất tiếc",
@@ -51,6 +52,7 @@
     "no_code": "Không tìm thấy mã mời. Hãy dùng liên kết chia sẻ hợp lệ.",
     "redirecting": "Đang chuyển tới không gian làm việc của bạn...",
     "retry": "Thử lại",
+    "guest_limit_reached": "Không gian làm việc này đã đạt giới hạn khách. Hãy nhờ quản trị viên thêm ghế.",
     "role_admin": "Quản trị viên",
     "role_member": "Thành viên",
     "seats_full": "Mọi ghế thành viên đã mua đều đang được dùng. Hãy nhờ quản trị viên không gian làm việc thêm ghế rồi thử lại.",
