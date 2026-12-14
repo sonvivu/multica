@@ -11,10 +11,10 @@
     "usage": "Phân tích",
     "runtimes": "Runtime",
     "skills": "Skills",
+    "apps": "Ứng dụng",
     "settings": "Cài đặt",
     "views": "Chế độ xem",
-    "docs": "Tài liệu",
-    "apps": "Ứng dụng"
+    "docs": "Tài liệu"
   },
   "tab": {
     "issue": "Công việc",
@@ -24,6 +24,7 @@
     "member": "Thành viên",
     "squad": "Squad",
     "skill": "Skill",
+    "app": "Ứng dụng",
     "machine": "Máy",
     "runtime": "Runtime",
     "attachment": "Tệp đính kèm",
@@ -31,8 +32,7 @@
     "my_agents": "Việc của các agent của tôi",
     "unknown": "Trang không xác định",
     "doc": "Tài liệu",
-    "docFolder": "Thư mục",
-    "app": "Ứng dụng"
+    "docFolder": "Thư mục"
   },
   "help": {
     "trigger": "Trợ giúp",

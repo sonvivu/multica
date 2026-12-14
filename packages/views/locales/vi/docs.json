@@ -12,7 +12,8 @@
     "cancel": "Hủy",
     "history": "Lịch sử",
     "more": "Thêm",
-    "copy_link": "Sao chép liên kết"
+    "copy_link": "Sao chép liên kết",
+    "open_folder": "Mở thư mục"
   },
   "errors": {
     "move": "Không chuyển được",
@@ -24,7 +25,13 @@
     "destination": "Đích đến",
     "root": "Cơ sở tri thức (cấp cao nhất)",
     "current": "Hiện tại",
-    "confirm": "Chuyển"
+    "confirm": "Chuyển",
+    "workspace_root": "Không gian làm việc (cấp cao nhất)",
+    "private_root": "Chỉ mình tôi (cấp cao nhất)",
+    "confirm_publish": "Chuyển và xuất bản",
+    "confirm_private": "Chuyển sang Chỉ mình tôi",
+    "hint_publish": "Mọi thành viên trong không gian làm việc sẽ nhìn thấy và chỉnh sửa được.",
+    "hint_private": "Tài liệu sẽ chỉ mình bạn nhìn thấy và những người khác đang chỉnh sửa trực tiếp sẽ bị ngắt kết nối."
   },
   "delete": {
     "title": "Xóa tài liệu này?",
@@ -37,7 +44,21 @@
     "more": "Thêm thao tác cho {{title}}",
     "empty": "Chưa có tài liệu nào",
     "new_doc_in": "Tài liệu mới trong {{title}}",
-    "empty_folder": "Thư mục trống"
+    "empty_folder": "Thư mục trống",
+    "settings": "Cài đặt hiển thị",
+    "sort_label": "Thứ tự",
+    "sort_manual": "Thứ tự của nhóm (thủ công)",
+    "sort_name": "Tên (A–Z)",
+    "sort_updated": "Cập nhật gần đây",
+    "sort_created": "Ngày tạo",
+    "show_count": "Hiện số tài liệu",
+    "collapse_all": "Thu gọn tất cả",
+    "expand_all": "Mở rộng tất cả",
+    "folder_name_placeholder": "Tên thư mục...",
+    "section_workspace": "Không gian làm việc",
+    "section_private": "Chỉ mình tôi",
+    "private_empty": "Tài liệu riêng chỉ mình bạn nhìn thấy",
+    "new_in_section": "Mới trong {{section}}"
   },
   "editor": {
     "placeholder": "Viết, hoặc gõ / để dùng lệnh...",
@@ -47,6 +68,8 @@
     "save_failed": "Chưa lưu · Thử lại",
     "retry": "Thử lại",
     "conflict": "Đã được {{name}} cập nhật. Bản nháp của bạn vẫn được giữ. Tải lại để tiếp tục.",
+    "too_long": "Tài liệu tối đa {{max}} ký tự; tài liệu này có {{actual}} ký tự. Thay đổi sẽ không được lưu cho đến khi bạn rút ngắn lại.",
+    "too_long_uncounted": "Tài liệu tối đa {{max}} ký tự. Thay đổi sẽ không được lưu cho đến khi bạn rút ngắn tài liệu này.",
     "reload": "Tải lại bản mới nhất",
     "draft": "Bản nháp đã lưu của bạn",
     "unsaved_changes": "Thay đổi chưa lưu",
@@ -78,6 +101,7 @@
     "resolved": "Đã giải quyết {{count}}",
     "close": "Đóng bình luận",
     "quote_missing": "Đoạn văn bản được bình luận đã thay đổi",
+    "quote_changed": "Văn bản đã thay đổi",
     "reply_placeholder": "Trả lời, hoặc @ ai đó...",
     "new_placeholder": "Thêm bình luận, hoặc @ ai đó...",
     "submit": "Bình luận",
@@ -95,8 +119,7 @@
       "delete": "Không xóa được bình luận",
       "resolve": "Không cập nhật được bình luận"
     },
-    "run_waiting_retry": "Đang chờ thử lại",
-    "quote_changed": "Văn bản đã thay đổi"
+    "run_waiting_retry": "Đang chờ thử lại"
   },
   "page": {
     "folder_empty": {
@@ -143,5 +166,27 @@
       "change": "Runbook · đã thêm 4 bước",
       "from_comment": "Từ một bình luận"
     }
+  },
+  "visibility": {
+    "workspace": "Không gian làm việc",
+    "private": "Chỉ mình tôi",
+    "private_title": "Chỉ mình bạn nhìn thấy",
+    "private_description": "Chỉ mình bạn và các agent bạn chạy mới xem, bình luận và chỉnh sửa được tài liệu này.",
+    "publish_to_workspace": "Xuất bản lên không gian làm việc",
+    "publish_destination": "Xuất bản lên không gian làm việc",
+    "publish_confirm_button": "Xuất bản lên không gian làm việc",
+    "publish_confirm_into": "Xuất bản vào \"{{folder}}\"",
+    "publish_note": "Mọi người trong không gian làm việc đều xem và chỉnh sửa được. Liên kết và lịch sử phiên bản giữ nguyên.",
+    "publish_dialog_title": "Xuất bản \"{{title}}\" lên không gian làm việc?",
+    "publish_folder_dialog_title": "Xuất bản thư mục \"{{title}}\" lên không gian làm việc?",
+    "publish_folder_note": "Thư mục này và mọi tài liệu trong đó sẽ được mọi thành viên trong không gian làm việc nhìn thấy và chỉnh sửa.",
+    "make_private": "Đặt riêng tư",
+    "make_private_title": "Đặt \"{{title}}\" thành riêng tư?",
+    "make_private_description": "Chỉ mình bạn mới xem và chỉnh sửa được tài liệu này. Những người khác đang chỉnh sửa trực tiếp sẽ bị ngắt kết nối ngay lập tức.",
+    "make_private_folder_title": "Đặt thư mục \"{{title}}\" thành riêng tư?",
+    "make_private_folder_description": "Thư mục này và mọi tài liệu trong đó sẽ chỉ mình bạn nhìn thấy. Những người khác đang chỉnh sửa trực tiếp sẽ bị ngắt kết nối ngay lập tức.",
+    "make_private_confirm": "Đặt riêng tư",
+    "published_toast": "Đã xuất bản lên không gian làm việc",
+    "made_private_toast": "Đã chuyển sang Chỉ mình tôi"
   }
 }

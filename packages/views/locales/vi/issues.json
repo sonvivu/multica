@@ -41,7 +41,34 @@
     "steer_resend_failed": "Không thể gửi thành lần chạy mới.",
     "steer_step": "Tin nhắn được thêm bởi {{name}}",
     "steer_step_read": "Đã đọc",
-    "show_earlier_other": "Hiện {{count}} bước trước đó"
+    "show_earlier_other": "Hiện {{count}} bước trước đó",
+    "queued_offline": "Đang chờ {{name}} trực tuyến.",
+    "queued_busy_same_issue": "Đang chờ lượt chạy hiện tại của {{name}} trên công việc này kết thúc.",
+    "queued_runtime_full": "Đang chờ chỗ trống trên runtime của {{name}}.",
+    "queued_agent_busy": "Đang chờ chỗ trống ({{name}} đang bận xử lý các việc khác).",
+    "switch_agent": "Đổi agent",
+    "switch_agent_short": "Đổi",
+    "switching_agent": "Đang đổi...",
+    "switch_search_placeholder": "Tìm agent...",
+    "switch_group_available": "Sẵn sàng ngay",
+    "switch_group_busy": "Đang bận (vẫn sẽ xếp hàng chờ)",
+    "switch_group_offline": "Ngoại tuyến",
+    "switch_meta_available": "Nhàn rỗi",
+    "switch_meta_available_slots": "Nhàn rỗi · {{running}}/{{capacity}}",
+    "switch_meta_busy_slots": "Đang bận {{running}}/{{capacity}}",
+    "switch_meta_runtime_full": "Runtime đã đầy",
+    "switch_meta_busy_on_issue": "Đang chạy tại đây",
+    "switch_meta_offline": "Ngoại tuyến",
+    "switch_footer_run_only": "Chỉ đổi lượt chạy đang chờ này; bình luận và người được giao giữ nguyên.",
+    "switch_footer_updates_assignee": "Đổi lượt chạy này và cập nhật người được giao của công việc.",
+    "switch_no_other_agents": "Không có agent nào khác khả dụng.",
+    "switch_success": "Đã chuyển sang {{name}}",
+    "switch_coalesced": "Đã hợp nhất vào lượt chạy đang chờ của {{name}}",
+    "switch_already_started": "{{name}} đã bắt đầu chạy",
+    "switch_target_pending": "{{name}} đã có một lượt chạy đang bắt đầu trong luồng này",
+    "switch_forbidden": "Bạn không có quyền chạy agent này.",
+    "switch_failed": "Không thể đổi agent.",
+    "reassigned_to_agent": "Đã chuyển sang {{name}}"
   },
   "working_filter_error": {
     "title": "Không thể tải các công việc có agent đang làm việc"
@@ -118,6 +145,19 @@
     "error_text_limit": "Văn bản nguồn có {{size}} byte; giới hạn là 1 MiB.",
     "error_attachment_count_limit": "Nguồn có {{count}} tệp đính kèm; giới hạn là 100.",
     "error_attachment_size_limit": "Tệp đính kèm của nguồn tổng cộng {{size}} byte; giới hạn là 500 MiB."
+  },
+  "autopilot_origin": {
+    "triggered_by": "Được kích hoạt bởi {{name}}",
+    "triggered_by_unknown": "Được kích hoạt bởi tự động hóa",
+    "source_schedule": "Lịch",
+    "source_webhook": "Webhook",
+    "source_manual": "Thủ công",
+    "source_api": "API",
+    "approx_length": "~{{amount}} từ",
+    "includes_webhook_payload": "gồm payload của webhook",
+    "open_autopilot": "Tự động hóa",
+    "expand": "Mở rộng",
+    "collapse": "Thu gọn"
   },
   "revision": {
     "conflict": "Công việc hoặc bình luận đã thay đổi. Phiên bản mới nhất đã được làm mới; hãy so sánh trước khi lưu lại.",
@@ -452,7 +492,11 @@
     "previous": "Công việc trước",
     "next": "Công việc tiếp theo",
     "open_full_page": "Mở trang đầy đủ",
-    "close": "Đóng xem trước"
+    "close": "Đóng xem trước",
+    "open": "Xem trước",
+    "click_key": "Bấm",
+    "conversation_scope": "Trong cuộc trò chuyện này",
+    "resize": "Thay đổi kích thước bản xem trước"
   },
   "detail": {
     "metadata_close": "Đóng siêu dữ liệu",
@@ -588,40 +632,47 @@
     "workdir_path_unavailable": "Chưa có thư mục làm việc cục bộ — công việc này chưa được agent cục bộ chạy",
     "pull_requests_empty_title": "Không có pull request nào được liên kết.",
     "guest_readonly_note": "Khách có thể xem và bình luận, nhưng không thể thay đổi thuộc tính công việc.",
+    "open_issue_page": "Mở trang công việc",
     "add_row": {
-      "environments": "Thêm môi trường",
-      "menu": {
-        "environments": "Môi trường",
-        "pull_requests": "Pull request",
-        "wakeups": "Wakeup",
-        "relations": "Quan hệ"
-      },
-      "pull_requests": "Thêm pull request",
       "wakeups": "Thêm wakeup",
+      "pull_requests": "Thêm pull request",
+      "environments": "Thêm môi trường",
+      "relations": "Thêm quan hệ",
+      "pair": "Thêm {{first}} hoặc {{second}}",
       "many": "Thêm...",
       "noun": {
-        "environments": "môi trường",
+        "wakeups": "wakeup",
         "pull_requests": "pull request",
-        "relations": "quan hệ",
-        "wakeups": "wakeup"
+        "environments": "môi trường",
+        "relations": "quan hệ"
       },
-      "pair": "Thêm {{first}} hoặc {{second}}",
-      "relations": "Thêm quan hệ"
+      "menu": {
+        "wakeups": "Wakeup",
+        "pull_requests": "Pull request",
+        "environments": "Môi trường",
+        "relations": "Quan hệ"
+      }
     },
     "footer": {
       "created": "Tạo bởi {{creator}} · {{date}}",
-      "created_at": "Đã tạo {{time}}",
       "created_for": "Tạo bởi {{creator}} cho {{requester}} · {{date}}",
+      "created_at": "Đã tạo {{time}}",
       "updated_at": "Cập nhật {{time}}"
-    },
-    "open_issue_page": "Mở trang công việc"
+    }
   },
   "timeline": {
     "loading": "Đang tải...",
+    "load_failed": "Không thể tải hoạt động.",
     "jump_to_latest": "Nhảy tới mới nhất",
     "new_comments_other": "{{count}} bình luận mới",
     "quiet_runs_other": "đã chạy {{count}} lần mà không bình luận",
-    "quiet_runs_mixed_other": "{{count}} lượt chạy không có bình luận"
+    "quiet_runs_mixed_other": "{{count}} lượt chạy không có bình luận",
+    "filter_label": "Lọc dòng thời gian",
+    "filter_all": "Tất cả",
+    "filter_comments": "Bình luận",
+    "filter_activity": "Hoạt động",
+    "quiet_run_single": "đã chạy mà không bình luận",
+    "quiet_runs_summary_other": "{{count}} lượt chạy không bình luận"
   },
   "activity": {
     "created": "đã tạo công việc này",
@@ -647,6 +698,13 @@
     "squad_leader_no_action_reason": "đã đánh giá: không cần hành động ({{reason}})",
     "squad_leader_failed": "đánh giá thất bại",
     "squad_leader_failed_reason": "đánh giá thất bại: {{reason}}",
+    "squad_handoff_to": "đã bàn giao cho {{name}}",
+    "squad_handoff_human": "đã nhờ {{name}} quyết định",
+    "squad_handoff_leader": "đã bàn giao lại cho {{name}}",
+    "squad_handoff_round": "vòng {{round}}",
+    "squad_handoff_reason_round_limit": "Đã chạm giới hạn {{limit}} vòng",
+    "squad_handoff_reason_daily_limit": "Đã chạm giới hạn bàn giao trong ngày",
+    "squad_handoff_reason_run_failed": "lượt chạy thất bại",
     "coalesced_badge": "×{{count}}",
     "activity_count_other": "{{count}} hoạt động",
     "show_more_activities_other": "Hiện thêm {{count}} hoạt động",
@@ -685,13 +743,49 @@
     "task_failed_single": "lần chạy thất bại",
     "wakeup_child_done_all_single": "Công việc con đã hoàn thành",
     "wakeup_child_done_stage_single": "Công việc con của giai đoạn {{stage}} đã hoàn thành",
-    "squad_handoff_human": "đã nhờ {{name}} quyết định",
-    "squad_handoff_leader": "đã bàn giao lại cho {{name}}",
-    "squad_handoff_reason_daily_limit": "Đã chạm giới hạn bàn giao trong ngày",
-    "squad_handoff_reason_round_limit": "Đã chạm giới hạn {{limit}} vòng",
-    "squad_handoff_reason_run_failed": "lượt chạy thất bại",
-    "squad_handoff_round": "vòng {{round}}",
-    "squad_handoff_to": "đã bàn giao cho {{name}}"
+    "summary_status_to": "Trạng thái: {{status}}",
+    "summary_handed_off": "Đã bàn giao cho {{name}}",
+    "summary_assigned_to": "Đã giao cho {{name}}",
+    "project_moved": "đã chuyển tới dự án {{name}}",
+    "project_removed_from": "đã gỡ khỏi dự án {{name}}",
+    "project_removed": "đã gỡ khỏi dự án",
+    "project_changed": "đã đổi dự án",
+    "label_added": "đã thêm nhãn {{name}}",
+    "label_added_generic": "đã thêm một nhãn",
+    "label_removed": "đã gỡ nhãn {{name}}",
+    "label_removed_generic": "đã gỡ một nhãn",
+    "parent_set": "đã đặt công việc cha là {{identifier}}",
+    "parent_removed_from": "đã gỡ công việc cha {{identifier}}",
+    "parent_removed": "đã gỡ công việc cha",
+    "parent_changed": "đã đổi công việc cha",
+    "stage_set": "đã chuyển tới giai đoạn {{stage}}",
+    "stage_removed": "đã gỡ khỏi giai đoạn",
+    "blocker_added": "đã thêm công việc chặn {{identifier}}",
+    "blocker_added_hidden": "đã thêm một công việc chặn",
+    "blocker_removed": "đã gỡ công việc chặn {{identifier}}",
+    "blocker_removed_hidden": "đã gỡ một công việc chặn",
+    "pr_linked": "đã liên kết PR {{pr}}",
+    "pr_unlinked": "đã gỡ liên kết PR {{pr}}",
+    "property_set": "đã đặt {{name}} thành {{value}}",
+    "property_cleared": "đã xóa {{name}}",
+    "property_updated": "đã cập nhật {{name}}",
+    "property_value_checked": "đã chọn",
+    "property_value_unchecked": "chưa chọn",
+    "task_cancelled_agent": "đã dừng lượt chạy của {{name}}",
+    "task_cancelled": "đã dừng một lượt chạy",
+    "task_rerun_agent": "đã cho {{name}} chạy lại",
+    "task_rerun": "đã chạy lại công việc này",
+    "task_reassigned": "đã chuyển lượt chạy đang chờ từ {{from}} sang {{to}}",
+    "wakeup_enabled": "đã bật wakeup: {{condition}} · đánh thức {{agent}}",
+    "wakeup_enabled_scheduled": "đã bật wakeup cho {{agent}}: {{condition}}",
+    "wakeup_disabled": "đã tắt wakeup: {{condition}} · đánh thức {{agent}}",
+    "wakeup_disabled_scheduled": "đã tắt wakeup cho {{agent}}: {{condition}}",
+    "wakeup_deleted": "đã xóa wakeup: {{condition}} · đánh thức {{agent}}",
+    "wakeup_deleted_scheduled": "đã xóa wakeup cho {{agent}}: {{condition}}",
+    "commented": "đã bình luận",
+    "commented_preview": "đã bình luận: {{preview}}",
+    "replied": "đã trả lời",
+    "replied_preview": "đã trả lời: {{preview}}"
   },
   "comment": {
     "add_reaction": "Thêm biểu cảm",
@@ -770,8 +864,17 @@
       "resolve_failed": "Giải quyết luồng thất bại",
       "unresolve_failed": "Hủy giải quyết luồng thất bại"
     },
+    "pin": {
+      "pin_action": "Ghim lên đầu",
+      "unpin_action": "Bỏ ghim",
+      "pinned_marker": "Đã ghim",
+      "pinned_by": "Được ghim bởi {{name}}",
+      "list_label": "Bình luận đã ghim",
+      "pin_failed": "Ghim bình luận thất bại",
+      "unpin_failed": "Bỏ ghim bình luận thất bại"
+    },
     "recipient_steer": "Thêm vào lần chạy hiện tại",
-    "recipient_steer_desc": "{{name}} sẽ đọc nó sau bước hiện tại và tiếp tục làm nhiệm vụ ban đầu. Chỉ văn bản.",
+    "recipient_steer_desc": "{{name}} sẽ đọc nó sau bước hiện tại và tiếp tục làm nhiệm vụ ban đầu.",
     "recipient_after_run": "Bắt đầu sau lần chạy này",
     "recipient_after_run_desc": "Không ngắt lần chạy hiện tại; nó sẽ được xử lý trong một lần chạy mới sau đó.",
     "recipient_restart": "Dừng và bắt đầu lại",
@@ -782,14 +885,30 @@
     "recipient_state_starting": "Đang khởi động",
     "recipient_state_queued": "Đang trong hàng đợi",
     "recipient_count_other": "{{count}} agent sẽ nhận được tin nhắn này",
-    "steer_attachment_notice": "Chỉ văn bản mới có thể thêm vào một lần chạy đang hoạt động; tin nhắn có tệp sẽ được xử lý sau khi lần chạy đó kết thúc.",
     "restart_send": "Dừng và gửi",
     "restart_failed": "Không thể dừng lần chạy hiện tại. Tin nhắn của bạn chưa được gửi.",
     "reply_action": "Trả lời",
     "actions_label": "Hành động bình luận",
     "create_issue_from_selection": "Tạo công việc con từ đoạn đã chọn",
+    "guest_placeholder": "Trả lời… bạn có thể @ thành viên",
     "guest_hint": "Khách không thể @ agent hay gán công việc cho họ",
-    "guest_placeholder": "Trả lời… bạn có thể @ thành viên"
+    "fold": {
+      "show_all": "Hiển thị tất cả",
+      "collapse_body": "Thu gọn",
+      "collapse_short": "Thu gọn",
+      "approx_chars": "~{{value}} ký tự",
+      "approx_words": "~{{value}} từ"
+    },
+    "sending": "Đang gửi...",
+    "retry_send": "Thử lại",
+    "discard_failed": "Hủy bỏ",
+    "mcp_source": {
+      "badge": "qua MCP",
+      "badge_with_client": "qua MCP · {{client}}",
+      "tooltip_title": "Đã đăng qua MCP bên ngoài",
+      "tooltip_client": "Ứng dụng khách: {{client}}",
+      "tooltip_view_log": "Xem nhật ký MCP"
+    }
   },
   "reply": {
     "recipients_changed": "Đích trả lời đã thay đổi. Hãy kiểm tra lại người nhận trước khi gửi lại.",
@@ -840,13 +959,22 @@
     "unread_title": "Không có công việc chưa đọc",
     "clear_button": "Xóa bộ lọc"
   },
+  "presence": {
+    "viewing_other": "{{count}} người đang xem",
+    "editing": "Đang chỉnh sửa",
+    "watching": "Đang xem",
+    "where": "Trong \"{{section}}\"",
+    "more_other": "Thêm {{count}}: {{names}}",
+    "name_separator": ", ",
+    "jump_hint": "Bấm vào một tên để nhảy tới con trỏ của người đó"
+  },
   "agent_live": {
     "is_working": "{{name}} đang làm việc",
+    "is_working_round": "{{label}} · vòng {{round}}",
     "is_queued": "{{name}} đang trong hàng đợi",
     "fallback_name": "Agent",
     "stop_tooltip": "Dừng agent",
-    "cancel_failed": "Dừng lần chạy thất bại",
-    "is_working_round": "{{label}} · vòng {{round}}"
+    "cancel_failed": "Dừng lần chạy thất bại"
   },
   "execution_log": {
     "latest": "Mới nhất",
@@ -1058,11 +1186,11 @@
     "remove_parent_issue": "Xóa công việc cha",
     "remove_parent_issue_success": "Đã xóa công việc cha",
     "add_sub_issue": "Thêm công việc con...",
+    "add_blocker": "Chờ một công việc khác...",
+    "add_blocking": "Chặn một công việc khác...",
     "delete_issue": "Xóa công việc",
     "mark_duplicate": "Đánh dấu trùng lặp...",
-    "open_in_new_window": "Mở trong cửa sổ mới",
-    "add_blocker": "Chờ một công việc khác...",
-    "add_blocking": "Chặn một công việc khác..."
+    "open_in_new_window": "Mở trong cửa sổ mới"
   },
   "pickers": {
     "custom_property": {
@@ -1091,10 +1219,10 @@
     "assignee": {
       "trigger_unassigned": "Chưa giao",
       "search_placeholder": "Giao cho...",
+      "recent_group": "Gần đây",
       "members_group": "Thành viên",
       "agents_group": "Agent",
-      "squads_group": "Squad",
-      "recent_group": "Gần đây"
+      "squads_group": "Squad"
     },
     "start_date": {
       "trigger_label": "Ngày bắt đầu",
@@ -1399,8 +1527,6 @@
       "badge": "Hệ thống",
       "title_stage": "Khi mọi công việc con của giai đoạn {{stage}} đều hoàn thành",
       "title_all": "Khi mọi công việc con hoàn thành",
-      "blocked_backlog": "Công việc đang ở trạng thái tồn đọng; tạm thời không có wakeup",
-      "blocked_none": "Không có agent được giao; không ai được đánh thức",
       "target_title": "Đánh thức",
       "target_current": "Người được giao (hiện là {{name}})",
       "target_none": "Người được giao: agent hoặc squad được đánh thức, thành viên được thông báo",
@@ -1422,10 +1548,12 @@
       "instruction_invalid": "Hướng dẫn phải dưới 4.000 byte.",
       "paused": "Đã tạm dừng: {{reason}}",
       "default_change": "Thay đổi mặc định",
-      "chip_assignee": "Đánh thức người được giao khi mọi việc hoàn thành",
+      "chip_wake": "Đánh thức {{name}} khi mọi việc hoàn thành",
       "chip_notify": "Thông báo cho {{name}} khi mọi việc hoàn thành",
+      "chip_assignee": "Đánh thức người được giao khi mọi việc hoàn thành",
       "chip_off": "Wakeup công việc con đang tắt",
-      "chip_wake": "Đánh thức {{name}} khi mọi việc hoàn thành"
+      "blocked_backlog": "Công việc đang ở trạng thái tồn đọng; tạm thời không có wakeup",
+      "blocked_none": "Không có agent được giao; không ai được đánh thức"
     },
     "cond": {
       "status": "Khi công việc này chuyển sang {{status}}",
@@ -1501,10 +1629,10 @@
     "upcoming_other": "{{count}} quy tắc wakeup đang bật",
     "short": {
       "at_time": "{{time}}",
-      "every_hours": "Mỗi {{hours}} giờ",
-      "every_seconds": "Mỗi {{seconds}} giây",
+      "scheduled_time": "Vào thời gian đã lên lịch",
       "hourly": "Mỗi giờ",
-      "scheduled_time": "Vào thời gian đã lên lịch"
+      "every_hours": "Mỗi {{hours}} giờ",
+      "every_seconds": "Mỗi {{seconds}} giây"
     }
   },
   "duplicates": {
@@ -2022,46 +2150,47 @@
     "retry": "Thử lại",
     "dismiss": "Bỏ qua"
   },
-  "presence": {
-    "editing": "Đang chỉnh sửa",
-    "jump_hint": "Bấm vào một tên để nhảy tới con trỏ của người đó",
-    "more_other": "Thêm {{count}}: {{names}}",
-    "name_separator": ", ",
-    "viewing_other": "{{count}} người đang xem",
-    "watching": "Đang xem",
-    "where": "Trong \"{{section}}\""
-  },
   "relations": {
+    "title": "Quan hệ",
     "add": "Thêm quan hệ",
-    "add_blocker_hint": "Công việc này bắt đầu sau khi công việc kia xong",
-    "add_blocking_hint": "Công việc kia bắt đầu sau khi công việc này xong",
+    "wait_title": "Chờ một công việc khác",
     "block_title": "Chặn một công việc khác",
     "blocked_by": "Bị chặn bởi",
     "blocking": "Đang chặn",
     "change_stage": "Đổi giai đoạn",
     "stage_of": "{{identifier}} đang ở {{stage}}",
-    "blocking_picker_hint": "Chọn một công việc chưa thể bắt đầu cho đến khi công việc này xong.",
+    "add_blocker_hint": "Công việc này bắt đầu sau khi công việc kia xong",
+    "add_blocking_hint": "Công việc kia bắt đầu sau khi công việc này xong",
     "mark_duplicate_hint": "Hủy công việc này",
-    "title": "Quan hệ",
-    "wait_title": "Chờ một công việc khác"
+    "blocking_picker_hint": "Chọn một công việc chưa thể bắt đầu cho đến khi công việc này xong."
   },
   "waiting": {
+    "remove": "Gỡ {{identifier}}",
     "count": "Đang chờ {{count}} công việc",
-    "count_other": "Đang chờ {{count}} công việc",
-    "ended": "Các công việc đang chờ đã xong",
     "hint": "Sau khi các công việc này xong, người được giao sẽ tự động bắt đầu hoặc nhận được thông báo.",
     "hint_backlog": "Công việc này đang ở Backlog nên sẽ không tự bắt đầu khi các công việc kia xong. Nó bắt đầu khi rời khỏi Backlog.",
-    "marker_auto_start": "{{name}} sẽ tự động bắt đầu khi các công việc này xong.",
+    "picker_hint": "Chọn một công việc phải xong trước khi công việc này bắt đầu.",
+    "restricted": "{{count}} điều kiện tiên quyết bị giới hạn",
+    "ended": "Các công việc đang chờ đã xong",
+    "count_other": "Đang chờ {{count}} công việc",
+    "marker_title": "Bị chặn bởi {{count}} công việc",
+    "marker_title_other": "Bị chặn bởi {{count}} công việc",
     "marker_ended": "{{finished}}/{{total}} đã xong",
     "marker_more": "thêm {{count}}",
     "marker_more_other": "thêm {{count}}",
+    "marker_auto_start": "{{name}} sẽ tự động bắt đầu khi các công việc này xong.",
     "marker_notify": "{{name}} sẽ được thông báo khi các công việc này xong.",
-    "marker_title": "Bị chặn bởi {{count}} công việc",
-    "marker_title_other": "Bị chặn bởi {{count}} công việc",
-    "marker_unassigned": "Chưa có người được giao nên không có gì bắt đầu khi các công việc này xong.",
     "marker_unavailable": "{{name}} hiện không thể chạy nên không có gì bắt đầu khi các công việc này xong.",
-    "picker_hint": "Chọn một công việc phải xong trước khi công việc này bắt đầu.",
-    "remove": "Gỡ {{identifier}}",
-    "restricted": "{{count}} điều kiện tiên quyết bị giới hạn"
+    "marker_unassigned": "Chưa có người được giao nên không có gì bắt đầu khi các công việc này xong."
+  },
+  "undo": {
+    "action": "Hoàn tác",
+    "failed": "Hoàn tác thay đổi thất bại",
+    "status_updated": "Đã cập nhật trạng thái",
+    "assignee_updated": "Đã cập nhật người được giao",
+    "priority_updated": "Đã cập nhật độ ưu tiên",
+    "project_updated": "Đã cập nhật dự án",
+    "issue_moved": "Đã chuyển công việc",
+    "issue_updated": "Đã cập nhật công việc"
   }
 }

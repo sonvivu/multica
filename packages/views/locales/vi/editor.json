@@ -44,7 +44,12 @@
     "image_copied": "Đã sao chép hình ảnh",
     "copy_image_failed": "Không sao chép được hình ảnh",
     "canvas_label": "Khung hình ảnh. Kéo để di chuyển, cuộn để thu phóng, nhấp đúp để chuyển đổi kích thước thật.",
-    "unavailable": "Hình ảnh đó không còn khả dụng — đã bỏ qua."
+    "unavailable": "Hình ảnh đó không còn khả dụng — đã bỏ qua.",
+    "resize_left": "Đổi kích thước hình ảnh từ cạnh trái",
+    "resize_right": "Đổi kích thước hình ảnh từ cạnh phải",
+    "caption_placeholder": "Thêm chú thích...",
+    "caption_label": "Chú thích hình ảnh",
+    "resize_badge": "{{width}} px · {{percent}}%"
   },
   "canvas": {
     "zoom_in": "Phóng to",
@@ -107,6 +112,7 @@
     "group_users": "Thành viên",
     "group_issues": "Công việc",
     "group_projects": "Dự án",
+    "group_docs": "Tài liệu",
     "all_members": "Tất cả thành viên",
     "agent_badge": "Agent",
     "squad_badge": "Squad",
@@ -115,8 +121,7 @@
     "group_current": "Trang hiện tại",
     "group_recent": "Đã xem gần đây",
     "group_search": "Kết quả tìm kiếm",
-    "group_cancelled": "Đã hủy",
-    "group_docs": "Tài liệu"
+    "group_cancelled": "Đã hủy"
   },
   "slash_command": {
     "no_skills_configured": "Chưa cấu hình skill nào",
@@ -129,7 +134,12 @@
     "html_preview": "Xem trước HTML",
     "close_preview": "Đóng",
     "copy_code": "Sao chép code",
-    "fullscreen": "Toàn màn hình"
+    "fullscreen": "Toàn màn hình",
+    "plain_text": "Văn bản thuần",
+    "select_language": "Chọn ngôn ngữ",
+    "search_language": "Tìm ngôn ngữ...",
+    "no_matching_language": "Không có ngôn ngữ phù hợp",
+    "live_preview": "Xem trước"
   },
   "dynamic_block": {
     "preview": "Xem trước",
@@ -143,9 +153,9 @@
     "error_at_line": "{{message}} (dòng {{line}})",
     "view_source": "Xem nguồn",
     "copy_error": "Sao chép lỗi",
-    "add_title": "Thêm tiêu đề",
+    "title": "Tiêu đề",
     "rename": "Đổi tên",
-    "title": "Tiêu đề"
+    "add_title": "Thêm tiêu đề"
   },
   "file_card": {
     "uploading": "Đang tải lên {{filename}}"
@@ -182,6 +192,14 @@
     "copy_markdown": "Sao chép dạng Markdown",
     "copy_csv": "Sao chép dạng CSV",
     "copied": "Đã sao chép",
+    "row_actions": "Thao tác hàng",
+    "insert_row_above": "Chèn hàng phía trên",
+    "insert_row_below": "Chèn hàng phía dưới",
+    "delete_row": "Xóa hàng",
+    "column_actions": "Thao tác cột",
+    "insert_column_left": "Chèn cột bên trái",
+    "insert_column_right": "Chèn cột bên phải",
+    "delete_column": "Xóa cột",
     "resize_column": "Đổi kích thước cột {{name}}",
     "expanded_title": "Bảng",
     "filter_placeholder": "Lọc hàng",
@@ -233,34 +251,65 @@
       "start": "Bắt đầu đọc chính tả"
     }
   },
-  "block_handle": {
-    "add": "Thêm bên dưới",
-    "delete": "Xóa",
-    "duplicate": "Nhân bản",
-    "options": "Kéo để di chuyển, nhấp để xem tùy chọn",
-    "turn_into": "Chuyển thành"
-  },
   "block_menu": {
+    "label": "Chèn khối",
     "blocks": {
-      "blockquote": "Trích dẫn",
-      "bulletList": "Danh sách dấu đầu dòng",
-      "codeBlock": "Khối code",
-      "divider": "Đường phân cách",
-      "file": "Tệp",
+      "paragraph": "Văn bản",
       "heading1": "Tiêu đề 1",
       "heading2": "Tiêu đề 2",
       "heading3": "Tiêu đề 3",
-      "image": "Hình ảnh",
-      "mermaid": "Sơ đồ Mermaid",
+      "bulletList": "Danh sách dấu đầu dòng",
       "orderedList": "Danh sách đánh số",
-      "paragraph": "Văn bản",
+      "taskList": "Danh sách việc cần làm",
+      "blockquote": "Trích dẫn",
+      "codeBlock": "Khối code",
+      "mermaid": "Sơ đồ Mermaid",
       "table": "Bảng",
-      "taskList": "Danh sách việc cần làm"
-    },
-    "label": "Chèn khối"
+      "divider": "Đường phân cách",
+      "image": "Hình ảnh",
+      "file": "Tệp",
+      "callout": "Hộp lưu ý",
+      "toggle": "Khối thu gọn"
+    }
+  },
+  "block_handle": {
+    "add": "Thêm bên dưới",
+    "options": "Kéo để di chuyển, nhấp để xem tùy chọn",
+    "turn_into": "Chuyển thành",
+    "duplicate": "Nhân bản",
+    "delete": "Xóa"
   },
   "plain_text": {
-    "download": "Tải xuống dạng .txt",
-    "notice": "Quá dài để định dạng, hiển thị dưới dạng văn bản thuần."
+    "notice": "Quá dài để định dạng, hiển thị dưới dạng văn bản thuần.",
+    "download": "Tải xuống dạng .txt"
+  },
+  "callout": {
+    "change_tone": "Đổi kiểu hộp lưu ý",
+    "tones": {
+      "note": "Ghi chú",
+      "important": "Quan trọng",
+      "tip": "Mẹo",
+      "warning": "Cảnh báo",
+      "caution": "Thận trọng"
+    }
+  },
+  "toggle": {
+    "expand": "Mở rộng",
+    "collapse": "Thu gọn"
+  },
+  "inline_create_issue": {
+    "trigger": "Tạo công việc",
+    "dialog_label": "Tạo công việc",
+    "title_label": "Tiêu đề công việc",
+    "title_placeholder": "Tiêu đề công việc...",
+    "full_form": "Biểu mẫu đầy đủ",
+    "cancel": "Hủy",
+    "submit": "Tạo công việc",
+    "submitting": "Đang tạo...",
+    "retry": "Thử lại",
+    "long_selection_hint": "Đoạn chọn dài sẽ được thay bằng một chip. Dùng Biểu mẫu đầy đủ để giữ nguyên đoạn trích đầy đủ trong mô tả.",
+    "created_from_doc": "Đã tạo từ tài liệu {{doc}}.",
+    "create_failed": "Không tạo được công việc. Hãy thử lại.",
+    "create_failed_with_reason": "Không tạo được công việc: {{reason}}"
   }
 }

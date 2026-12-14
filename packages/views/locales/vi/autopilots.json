@@ -510,8 +510,8 @@
       "cancel": "Hủy",
       "confirm": "Xóa vĩnh viễn",
       "deleting": "Đang xóa…",
-      "description_single": "Thao tác này sẽ xóa vĩnh viễn \"{{name}}\" và lịch sử chạy của nó.",
-      "title_multiple": "Xóa {{count}} autopilot?"
+      "title_multiple": "Xóa {{count}} autopilot?",
+      "description_single": "Thao tác này sẽ xóa vĩnh viễn \"{{name}}\" và lịch sử chạy của nó."
     }
   },
   "wakeups": {

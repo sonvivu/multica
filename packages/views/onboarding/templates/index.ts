@@ -66,6 +66,8 @@ const INSTALL_RUNTIME_ISSUE_LANG_BY_LOCALE: Record<
   // No French, Spanish or Portuguese guide yet; those users read English.
   fr: "en",
   es: "en",
+  // No Vietnamese guide yet; Vietnamese users read English.
+  vi: "en",
   "pt-BR": "en",
 };
 

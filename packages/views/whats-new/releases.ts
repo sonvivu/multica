@@ -93,6 +93,10 @@ export const WHATS_NEW_RELEASES: CompleteWhatsNewRelease[] = [
             title: "Подключите свои ИИ-инструменты к Multica",
             body: "Откройте «Настройки → Multica MCP», скопируйте URL в Claude Code, Codex, Cursor или другой MCP-клиент и подтвердите доступ в браузере. После этого клиент сможет читать и обновлять ваши задачи и документы.",
           },
+          vi: {
+            title: "Kết nối công cụ AI của bạn với Multica",
+            body: "Mở Cài đặt → Multica MCP, sao chép URL vào Claude Code, Codex, Cursor hoặc một MCP client khác, rồi phê duyệt trong trình duyệt. Sau đó client có thể đọc và cập nhật công việc cùng tài liệu của bạn.",
+          },
           "pt-BR": {
             title: "Conecte suas ferramentas de IA ao Multica",
             body: "Abra Configurações → Multica MCP, copie a URL para o Claude Code, o Codex, o Cursor ou outro cliente MCP e autorize no navegador. Depois, o cliente pode ler e atualizar suas tarefas e documentos.",
@@ -136,6 +140,10 @@ export const WHATS_NEW_RELEASES: CompleteWhatsNewRelease[] = [
             title: "Документы только для себя",
             body: "В разделе «Документы» выберите «Новый личный документ», чтобы писать в разделе «Только я»: его видите только вы и агенты, которых вы запускаете. Когда документ готов, выберите «Опубликовать в пространстве» — ссылка и история сохранятся.",
           },
+          vi: {
+            title: "Giữ tài liệu cho riêng bạn",
+            body: "Trong Tài liệu, chọn Tài liệu cá nhân mới để viết dưới mục Chỉ mình tôi, nơi chỉ bạn và các agent bạn chạy mới xem được. Khi đã sẵn sàng, chọn Xuất bản lên không gian làm việc; liên kết và lịch sử của tài liệu vẫn giữ nguyên.",
+          },
           "pt-BR": {
             title: "Documentos só para você",
             body: "Em Documentos, escolha Novo documento pessoal para escrever em Somente eu, onde só você e os agentes que você executa podem ver. Quando estiver pronto, escolha Publicar no espaço; o link e o histórico continuam os mesmos.",
@@ -178,6 +186,10 @@ export const WHATS_NEW_RELEASES: CompleteWhatsNewRelease[] = [
           ru: {
             title: "Создавайте задачи из текста документа",
             body: "Выделите текст в документе или наведите курсор на невыполненный пункт списка дел и нажмите «Создать задачу». Ссылка на новую задачу появится прямо на этом месте.",
+          },
+          vi: {
+            title: "Biến văn bản trong tài liệu thành công việc",
+            body: "Trong một tài liệu, chọn đoạn văn bản hoặc di chuột lên một ô việc cần làm chưa đánh dấu xong, rồi bấm Tạo công việc. Công việc mới được liên kết ngay tại vị trí bạn tạo.",
           },
           "pt-BR": {
             title: "Transforme texto de documentos em tarefas",
@@ -228,6 +240,10 @@ export const WHATS_NEW_RELEASES: CompleteWhatsNewRelease[] = [
             title: "Пишите блоками в задачах, проектах и документах",
             body: "Введите / в описании задачи, обзоре проекта или документе, чтобы добавить выноску, спойлер или блок кода, и перетащите маркер рядом с блоком, чтобы его переместить. Введите #, чтобы сослаться на другую задачу.",
           },
+          vi: {
+            title: "Viết theo khối trong công việc, dự án và tài liệu",
+            body: "Gõ / trong mô tả công việc, tổng quan dự án hoặc tài liệu để thêm khối chú thích, khối thu gọn/mở rộng hoặc khối mã, và kéo tay cầm bên cạnh một khối để di chuyển nó. Gõ # để liên kết một công việc khác.",
+          },
           "pt-BR": {
             title: "Escreva em blocos em tarefas, projetos e documentos",
             body: "Digite / na descrição de uma tarefa, na visão geral de um projeto ou em um documento para adicionar um destaque, um bloco recolhível ou um bloco de código, e arraste a alça de um bloco para movê-lo. Digite # para vincular outra tarefa.",
@@ -270,6 +286,10 @@ export const WHATS_NEW_RELEASES: CompleteWhatsNewRelease[] = [
             title: "Отменяйте изменения задач",
             body: "Изменили статус, исполнителя, приоритет или проект задачи, перетащили её на доске или отредактировали несколько задач сразу? Пока видно уведомление, нажмите «Отменить» или клавишу Z.",
           },
+          vi: {
+            title: "Hoàn tác thay đổi trên công việc",
+            body: "Sau khi bạn đổi trạng thái, người được giao, mức ưu tiên hoặc dự án của một công việc, kéo nó trên bảng, hoặc sửa nhiều công việc cùng lúc, hãy bấm Hoàn tác trên thông báo, hoặc nhấn Z khi thông báo còn hiện.",
+          },
           "pt-BR": {
             title: "Desfaça alterações em tarefas",
             body: "Depois de mudar o status, o responsável, a prioridade ou o projeto de uma tarefa, arrastá-la em um quadro ou editar várias de uma vez, clique em Desfazer no aviso, ou pressione Z enquanto ele aparece.",
@@ -311,6 +331,10 @@ export const WHATS_NEW_RELEASES: CompleteWhatsNewRelease[] = [
           ru: {
             title: "Следите за локальными запусками из строки меню",
             body: "В десктопном приложении нажмите значок Multica в строке меню macOS или в системном трее Windows и Linux, чтобы увидеть текущие запуски на этом компьютере, перейти к любому из них, а также запустить, перезапустить или остановить локальный демон.",
+          },
+          vi: {
+            title: "Kiểm tra các lượt chạy cục bộ từ thanh menu",
+            body: "Trong ứng dụng desktop, bấm biểu tượng Multica trên thanh menu của macOS hoặc khay hệ thống của Windows và Linux để xem các lượt chạy đang diễn ra trên máy này, nhảy tới một lượt chạy, hoặc khởi động, khởi động lại hay dừng daemon cục bộ.",
           },
           "pt-BR": {
             title: "Acompanhe execuções locais pela barra de menus",
@@ -361,6 +385,10 @@ export const WHATS_NEW_RELEASES: CompleteWhatsNewRelease[] = [
             title: "Закрепляйте важные комментарии",
             body: "В меню ⋯ комментария или по правому клику выберите «Закрепить наверху». До трёх комментариев показываются вверху раздела «Активность»; нажмите на любой, чтобы перейти к нему. Агенты читают их первыми.",
           },
+          vi: {
+            title: "Ghim những bình luận quan trọng",
+            body: "Mở menu ⋯ của một bình luận hoặc nhấp chuột phải vào nó, rồi chọn Ghim lên đầu. Tối đa ba bình luận đã ghim nằm ở đầu mục Hoạt động; bấm vào một bình luận để nhảy tới nó. Agent đọc các bình luận này trước tiên.",
+          },
           "pt-BR": {
             title: "Fixe os comentários importantes",
             body: "No menu ⋯ de um comentário ou com o botão direito, escolha Fixar no topo. Até três comentários ficam no topo de Atividade; clique em um para ir até ele. Os agentes os leem primeiro.",
@@ -404,6 +432,10 @@ export const WHATS_NEW_RELEASES: CompleteWhatsNewRelease[] = [
             title: "Просматривайте задачи, не выходя из чата",
             body: "Наведите указатель на задачу, упомянутую в разговоре, и выберите «Предпросмотр» или нажмите на неё с Shift. Она откроется рядом с чатом, а J и K переключают на другие упомянутые задачи.",
           },
+          vi: {
+            title: "Xem trước công việc mà không rời cuộc trò chuyện",
+            body: "Di chuột lên một công việc được nhắc trong cuộc trò chuyện rồi chọn Xem trước, hoặc Shift+Bấm vào nó. Công việc mở ra bên cạnh cuộc trò chuyện, và phím J hoặc K chuyển tới các công việc khác được nhắc trong cuộc trò chuyện.",
+          },
           "pt-BR": {
             title: "Pré-visualize tarefas sem sair do chat",
             body: "Passe o cursor sobre uma tarefa mencionada na conversa e escolha Pré-visualizar, ou use Shift+clique. Ela abre ao lado do chat, e J ou K levam às outras tarefas mencionadas.",
@@ -446,6 +478,10 @@ export const WHATS_NEW_RELEASES: CompleteWhatsNewRelease[] = [
           ru: {
             title: "Задавайте переменные окружения сразу нескольким агентам",
             body: "В разделе «Агенты» выберите нужных агентов и нажмите «Переменные окружения», чтобы задать или удалить одни и те же переменные у всех. Перед применением видно, что изменится у каждого агента.",
+          },
+          vi: {
+            title: "Đặt biến môi trường cho nhiều agent cùng lúc",
+            body: "Trong Agents, chọn các agent, rồi chọn Biến môi trường để đặt hoặc gỡ cùng các biến trên tất cả. Bạn xem được thay đổi của từng agent trước khi áp dụng.",
           },
           "pt-BR": {
             title: "Defina variáveis de ambiente em vários agentes",

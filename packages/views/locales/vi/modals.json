@@ -193,10 +193,10 @@
       "upgrade_action": "Nâng cấp lên Pro",
       "portal_action": "Mở Cổng thanh toán",
       "billing_action": "Xem Thanh toán",
-      "addon_action": "Mua thêm lượt chạy",
       "addon_description": "Mua thêm lượt chạy để khôi phục các lần chạy autopilot trong tháng này, hoặc chờ hạn mức được đặt lại.",
       "contact_addon_description": "Nhờ chủ sở hữu hoặc quản trị viên của không gian làm việc mua thêm lượt chạy, hoặc chờ hạn mức được đặt lại.",
       "contact_addon_or_upgrade_description": "Nhờ chủ sở hữu hoặc quản trị viên của không gian làm việc mua thêm lượt chạy hoặc nâng cấp gói, hoặc chờ hạn mức được đặt lại.",
+      "addon_action": "Mua thêm lượt chạy",
       "upgrade_business_action": "Nâng cấp lên Business"
     },
     "toast_link_subissues_all_failed": "Không liên kết được các công việc con",
@@ -236,6 +236,8 @@
     "agent": {
       "created_by": "Được tạo bởi",
       "pick_an_agent": "Chọn một agent…",
+      "all_actors": "Tất cả agent và squad",
+      "frequent_actors_aria": "Hay dùng",
       "no_agents": "Không có agent hoặc squad nào khả dụng.",
       "search_placeholder": "Tìm kiếm agent và squad…",
       "agents_group": "Agent",
@@ -260,9 +262,7 @@
       "error_agent_unavailable_fallback": "Agent không khả dụng. Hãy chọn agent khác.",
       "error_daemon_version": "CLI của daemon của agent này ({{current}}) thấp hơn mức yêu cầu {{min}}. Hãy nâng cấp daemon để dùng Tạo bằng agent.",
       "error_unknown": "Không gửi được. Hãy thử lại.",
-      "sub_issue_of": "Công việc con của {{identifier}}",
-      "all_actors": "Tất cả agent và squad",
-      "frequent_actors_aria": "Hay dùng"
+      "sub_issue_of": "Công việc con của {{identifier}}"
     }
   },
   "mark_duplicate": {

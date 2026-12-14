@@ -12,9 +12,7 @@
     "no_matches": {
       "title": "Không có kết quả khớp",
       "with_query": "Không có runtime nào khớp với \"{{query}}\"{{filterSuffix}}.",
-      "with_query_filter_suffix": " trong bộ lọc này",
-      "no_query": "Không có runtime nào khớp với bộ lọc này.",
-      "try_widening": " Hãy thử mở rộng phạm vi hoặc xóa bộ lọc."
+      "with_query_filter_suffix": " trong bộ lọc này"
     },
     "bootstrapping": {
       "title": "Đang khởi động runtime cục bộ…",
@@ -276,24 +274,24 @@
     "available": "có sẵn",
     "action": "Cập nhật",
     "retry": "Thử lại",
+    "cancel": "Hủy",
+    "cancel_failed": "Không xác nhận được việc hủy, nên bản cập nhật vẫn có thể chạy. Hãy thử lại.",
+    "cancel_conflict": "Không hủy được: quá trình cài đặt đã bắt đầu.",
     "unknown_error": "Lỗi không rõ",
     "initiate_failed": "Không khởi tạo được bản cập nhật",
+    "scheduled_tasks": "{{running}} đang chạy",
+    "note_no_interrupt": "Các tác vụ đang chạy sẽ không bị gián đoạn.",
+    "expired_note": "Đã hết hạn sau khi chờ 24 giờ để máy chuyển sang nhàn rỗi.",
+    "busy_note": "Máy đang bận nên bản cập nhật chưa bắt đầu. Hãy thử lại khi máy nhàn rỗi.",
+    "another_update_note": "Một bản cập nhật khác đã được xếp hàng hoặc đang cài đặt trên máy này.",
     "status": {
       "pending": "Đang chờ daemon...",
+      "scheduled": "Cập nhật khi nhàn rỗi",
       "running": "Đang cập nhật...",
       "completed": "Cập nhật hoàn tất. Daemon đang khởi động lại...",
       "failed": "Cập nhật thất bại",
-      "timeout": "Hết thời gian chờ",
-      "scheduled": "Cập nhật khi nhàn rỗi"
-    },
-    "another_update_note": "Một bản cập nhật khác đã được xếp hàng hoặc đang cài đặt trên máy này.",
-    "busy_note": "Máy đang bận nên bản cập nhật chưa bắt đầu. Hãy thử lại khi máy nhàn rỗi.",
-    "cancel": "Hủy",
-    "cancel_conflict": "Không hủy được: quá trình cài đặt đã bắt đầu.",
-    "cancel_failed": "Không xác nhận được việc hủy, nên bản cập nhật vẫn có thể chạy. Hãy thử lại.",
-    "expired_note": "Đã hết hạn sau khi chờ 24 giờ để máy chuyển sang nhàn rỗi.",
-    "note_no_interrupt": "Các tác vụ đang chạy sẽ không bị gián đoạn.",
-    "scheduled_tasks": "{{running}} đang chạy"
+      "timeout": "Hết thời gian chờ"
+    }
   },
   "charts": {
     "heatmap_less": "Ít hơn",

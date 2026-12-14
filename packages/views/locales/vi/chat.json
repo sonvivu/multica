@@ -81,6 +81,7 @@
       "skill_bundle_unavailable": "Không tải được các skill của agent nên nó chưa bao giờ bắt đầu. Đây thường là sự cố kết nối — hãy thử lại.",
       "runtime_cli_timeout": "OpenClaw CLI trên máy đã quá thời gian chờ trước khi trả lời. Hãy kiểm tra thiết lập OpenClaw CLI trên máy của bạn hoặc tăng MULTICA_OPENCLAW_CLI_TIMEOUT trước khi thử lại.",
       "environment_prepare_failed": "Máy chạy agent không thể thiết lập lần chạy này nên nó chưa bao giờ bắt đầu. Lỗi bên dưới cho biết điều gì đã thất bại tại đó — thường là dung lượng đĩa, quyền truy cập, một thư mục đang được sử dụng, hoặc một cấu hình cục bộ không đọc được. Đây không phải lỗi của agent hay nhà cung cấp model.",
+      "local_directory_missing": "Thư mục cục bộ liên kết với dự án này không còn tồn tại trên máy đang chạy agent, nên lần chạy chưa bao giờ bắt đầu. Hãy khôi phục thư mục, rồi thử lại. Để dùng thư mục khác, mở dự án bằng ứng dụng desktop trên máy đó, gỡ thư mục cũ khỏi Tài nguyên rồi thêm thư mục mới bằng Thêm → Thư mục cục bộ... — trình duyệt không chọn được thư mục.",
       "provider_network": "Kết nối tới nhà cung cấp model đã bị ngắt trước khi câu trả lời hoàn thành. Hãy kiểm tra mạng của bạn và thử lại.",
       "provider_content_filter": "Bộ lọc nội dung của nhà cung cấp model đã chặn lượt chạy này. Yêu cầu tương tự có thể sẽ lại bị chặn, vì vậy hãy diễn đạt lại hoặc xem lại cài đặt bộ lọc nội dung của nhà cung cấp.",
       "provider_auth_or_access": "Nhà cung cấp đã từ chối thông tin xác thực hoặc quyền truy cập của agent này. Hãy kiểm tra API key hoặc tài khoản — có thể đã hết hạn hoặc không còn quyền truy cập.",
@@ -89,8 +90,7 @@
       "context_overflow": "Cuộc trò chuyện này đã quá dài so với model. Hãy bắt đầu một cuộc trò chuyện mới để tiếp tục.",
       "runtime_missing_executable": "Không chạy được CLI của agent trên máy này. Hãy kiểm tra xem nó đã được cài đặt đúng và có trong PATH chưa, rồi thử lại.",
       "runtime_version_unsupported": "CLI của agent quá cũ so với runtime này. Hãy nâng cấp nó, rồi thử lại.",
-      "fallback": "Đã xảy ra lỗi và agent không thể hoàn thành câu trả lời. Hãy thử lại.",
-      "local_directory_missing": "Thư mục cục bộ liên kết với dự án này không còn tồn tại trên máy đang chạy agent, nên lần chạy chưa bao giờ bắt đầu. Hãy khôi phục thư mục, rồi thử lại. Để dùng thư mục khác, mở dự án bằng ứng dụng desktop trên máy đó, gỡ thư mục cũ khỏi Tài nguyên rồi thêm thư mục mới bằng Thêm → Thư mục cục bộ... — trình duyệt không chọn được thư mục."
+      "fallback": "Đã xảy ra lỗi và agent không thể hoàn thành câu trả lời. Hãy thử lại."
     },
     "tools_other": "{{count}} công cụ",
     "tool_result_named": "Kết quả {{tool}}: ",
@@ -273,6 +273,14 @@
     "cancel_failed": "Không hủy được wakeup",
     "retry": "Thử lại",
     "retry_failed": "Không thử lại được wakeup",
+    "change_timing": "Đổi thời gian",
+    "timing_interval": "Mỗi",
+    "timing_deadline": "Đến",
+    "timing_reminder": "Nhắc",
+    "timing_keep": "Giữ nguyên",
+    "timing_custom": "Tùy chỉnh",
+    "timing_check_limit": "Tối đa {{max}} lần kiểm tra",
+    "timing_failed": "Không đổi được thời gian",
     "status": {
       "active": "Đang chờ",
       "fired": "Đã báo cáo lại",
@@ -303,14 +311,6 @@
       "generic": "Báo cáo lại"
     },
     "queue_label": "Wakeup: {{title}}",
-    "queue_fallback": "Wakeup",
-    "change_timing": "Đổi thời gian",
-    "timing_check_limit": "Tối đa {{max}} lần kiểm tra",
-    "timing_custom": "Tùy chỉnh",
-    "timing_deadline": "Đến",
-    "timing_failed": "Không đổi được thời gian",
-    "timing_interval": "Mỗi",
-    "timing_keep": "Giữ nguyên",
-    "timing_reminder": "Nhắc"
+    "queue_fallback": "Wakeup"
   }
 }

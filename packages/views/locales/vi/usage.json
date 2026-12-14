@@ -9,10 +9,20 @@
     "project_label": "Dự án",
     "all_projects": "Tất cả dự án",
     "period_label": "Kỳ",
-    "all_attribution": "Mọi phân bổ",
     "attribution_label": "Phân bổ",
-    "squads_group": "Squad",
-    "standalone_only": "Chỉ agent độc lập"
+    "all_attribution": "Mọi phân bổ",
+    "standalone_only": "Chỉ agent độc lập",
+    "squads_group": "Squad"
+  },
+  "history_limit": {
+    "note": "Gói của bạn bao gồm {{days}} ngày gần nhất. Nâng cấp để xem dữ liệu cũ hơn. Không có gì bị xóa.",
+    "fell_back": "Đang hiện {{days}} ngày gần nhất — giới hạn của gói hiện tại.",
+    "view_plans": "Xem các gói",
+    "locked": "Không có trong gói của bạn",
+    "plan": {
+      "pro": "Pro",
+      "business": "Business"
+    }
   },
   "kpi": {
     "cost_label": "Chi phí · {{days}} ngày",
@@ -107,14 +117,14 @@
     "show_all": "Hiện tất cả",
     "show_less": "Hiện {{count}} đầu",
     "no_data": "Không có hoạt động của agent trong khoảng này.",
-    "deleted_squads": "Squad đã xóa",
-    "group_agent": "Agent",
     "group_label": "Nhóm bảng xếp hạng theo",
+    "group_agent": "Agent",
     "group_squad": "Squad",
     "header_squad": "Squad",
     "squad_caption": "{{count}} squad",
-    "squad_members_count": "{{count}} thành viên tham gia",
     "squad_members_title": "Chi tiết thành viên của {{name}}",
+    "squad_members_count": "{{count}} thành viên tham gia",
+    "deleted_squads": "Squad đã xóa",
     "toggle_squad_members": "Hiện/ẩn thành viên của {{name}}"
   },
   "empty": {
@@ -123,15 +133,5 @@
   },
   "duration": {
     "less_than_minute": "<1 phút"
-  },
-  "history_limit": {
-    "fell_back": "Đang hiện {{days}} ngày gần nhất — giới hạn của gói hiện tại.",
-    "locked": "Không có trong gói của bạn",
-    "note": "Gói của bạn bao gồm {{days}} ngày gần nhất. Nâng cấp để xem dữ liệu cũ hơn. Không có gì bị xóa.",
-    "plan": {
-      "business": "Business",
-      "pro": "Pro"
-    },
-    "view_plans": "Xem các gói"
   }
 }

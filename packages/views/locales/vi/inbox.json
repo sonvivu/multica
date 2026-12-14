@@ -53,37 +53,41 @@
       "days": "{{count}} ngày"
     },
     "archived_title": "Đã lưu trữ",
+    "snoozed_title": "Đã tạm ẩn",
     "archived_empty": "Không có thông báo đã lưu trữ",
     "unarchive_tooltip": "Hủy lưu trữ",
     "actions_aria": "Thao tác với thông báo",
     "load_more": "Tải thêm",
     "loading_more": "Đang tải…",
-    "retry": "Thử lại",
-    "snoozed_title": "Đã tạm ẩn"
+    "retry": "Thử lại"
   },
   "detail": {
     "select_prompt": "Chọn một thông báo để xem chi tiết",
+    "restore": "Chuyển lại vào Hộp thư đến",
+    "more_actions": "Thêm thao tác với thông báo",
     "original_input": "Nội dung nhập gốc",
     "retry_with_context": "Thử lại với ngữ cảnh",
     "edit_advanced": "Mở biểu mẫu đầy đủ",
+    "quick_create_failed_title": "Không thể tạo công việc",
+    "quick_create_failed_body": "Lần này agent không tạo được công việc. Nội dung của bạn đã được lưu bên dưới, bạn có thể gửi lại.",
+    "technical_details": "Chi tiết kỹ thuật",
+    "resubmit": "Gửi lại",
     "autopilot_quota_exceeded_body": "Không gian làm việc này đã đạt giới hạn {{limit}} lần chạy autopilot cho kỳ hiện tại. Các lần chạy autopilot tiếp theo sẽ không bắt đầu cho đến khi hạn mức được đặt lại {{resetAt}}, hoặc cho đến khi không gian làm việc nâng cấp hoặc mua thêm lượt chạy.",
+    "app_tool_calls_quota_exceeded_body": "Không gian làm việc này đã dùng hết {{limit}} lượt gọi app trong tháng này. Agent không thể chạy công cụ của app cho đến khi hạn mức được đặt lại {{resetAt}}, hoặc cho đến khi không gian làm việc nâng cấp hoặc thêm ghế.",
+    "app_tool_calls_quota_action": "Quản lý thanh toán",
     "project_owner_joined_body": "{{name}} là chủ sở hữu không gian làm việc và đã tự thêm mình vào dự án riêng tư này. Giờ họ có thể xem các công việc, bình luận và tệp đính kèm của nó.",
     "open_project": "Mở dự án",
+    "open_app": "Mở ứng dụng",
     "autopilot_quota_upgrade": "Xem các lựa chọn",
     "archive": "Lưu trữ",
     "unarchive": "Hủy lưu trữ",
-    "autopilot_quota_addon_action": "Mua thêm lượt chạy",
-    "autopilot_quota_contact_addon": "Nhờ chủ sở hữu hoặc quản trị viên của không gian làm việc mua thêm lượt chạy.",
-    "autopilot_quota_contact_addon_or_upgrade": "Nhờ chủ sở hữu hoặc quản trị viên của không gian làm việc mua thêm lượt chạy hoặc nâng cấp gói.",
-    "autopilot_quota_contact_upgrade": "Nhờ chủ sở hữu hoặc quản trị viên của không gian làm việc nâng cấp gói.",
-    "autopilot_quota_portal_action": "Quản lý thanh toán",
-    "autopilot_quota_upgrade_action": "Nâng cấp",
-    "more_actions": "Thêm thao tác với thông báo",
-    "open_app": "Mở ứng dụng",
     "open_doc": "Mở tài liệu",
-    "restore": "Chuyển lại vào Hộp thư đến",
-    "app_tool_calls_quota_action": "Quản lý thanh toán",
-    "app_tool_calls_quota_exceeded_body": "Không gian làm việc này đã dùng hết {{limit}} lượt gọi app trong tháng này. Agent không thể chạy công cụ của app cho đến khi hạn mức được đặt lại {{resetAt}}, hoặc cho đến khi không gian làm việc nâng cấp hoặc thêm ghế."
+    "autopilot_quota_upgrade_action": "Nâng cấp",
+    "autopilot_quota_addon_action": "Mua thêm lượt chạy",
+    "autopilot_quota_portal_action": "Quản lý thanh toán",
+    "autopilot_quota_contact_upgrade": "Nhờ chủ sở hữu hoặc quản trị viên của không gian làm việc nâng cấp gói.",
+    "autopilot_quota_contact_addon": "Nhờ chủ sở hữu hoặc quản trị viên của không gian làm việc mua thêm lượt chạy.",
+    "autopilot_quota_contact_addon_or_upgrade": "Nhờ chủ sở hữu hoặc quản trị viên của không gian làm việc mua thêm lượt chạy hoặc nâng cấp gói."
   },
   "types": {
     "issue_assigned": "Đã giao",
@@ -110,13 +114,13 @@
     "children_done": "Các công việc con đã hoàn thành",
     "project_owner_joined": "Chủ sở hữu đã tham gia dự án",
     "autopilot_quota_exceeded": "Đã đạt giới hạn số lần chạy autopilot",
+    "app_tool_calls_quota_exceeded": "Đã đạt giới hạn lượt gọi app",
     "app_action_requested": "Cần bạn xác nhận",
     "app_action_reminder": "Sắp hết hạn xác nhận",
     "app_connect_requested": "Kết nối một ứng dụng",
     "app_action_result": "Kết quả thao tác ứng dụng",
     "doc_comment": "Bình luận mới trên tài liệu",
     "doc_mentioned": "Được nhắc đến trong tài liệu",
-    "app_tool_calls_quota_exceeded": "Đã đạt giới hạn lượt gọi app",
     "blockers_done": "Các công việc đang chờ đã xong"
   },
   "labels": {
@@ -129,12 +133,11 @@
     "set_due_date_to": "Đặt ngày đến hạn là {{date}}",
     "removed_due_date": "Đã gỡ ngày đến hạn",
     "reacted_to_comment": "Đã bày tỏ cảm xúc {{emoji}} với bình luận của bạn",
-    "created_with_agent": "Đã tạo bằng agent: {{identifier}}",
-    "failed_with_detail": "Thất bại: {{detail}}",
-    "autopilot_quota_blocked": "Lần chạy bị chặn vì đã đạt giới hạn",
-    "children_done_stage": "Các công việc con của giai đoạn {{stage}} đã hoàn thành",
     "commented": "Đã bình luận",
-    "app_tool_calls_quota_blocked": "Agent không còn chạy được công cụ của app trong tháng này"
+    "created_with_agent": "Đã tạo bằng agent: {{identifier}}",
+    "autopilot_quota_blocked": "Lần chạy bị chặn vì đã đạt giới hạn",
+    "app_tool_calls_quota_blocked": "Agent không còn chạy được công cụ của app trong tháng này",
+    "children_done_stage": "Các công việc con của giai đoạn {{stage}} đã hoàn thành"
   },
   "toasts": {
     "source_context_retry_started": "Đã bắt đầu thử lại với ngữ cảnh gốc",
@@ -153,14 +156,14 @@
     "unsubscribed": "Đã bỏ theo dõi",
     "leaves": "Rời Hộp thư đến khi bạn chuyển đi",
     "filtered": "Không còn khớp với bộ lọc của bạn",
-    "next": "Tiếp theo",
-    "next_tooltip": "Mở tiếp theo: {{title}}",
-    "agent_triggered": "Đã kích hoạt agent",
     "changed_status": "Đổi thành {{status}}",
-    "ran_quick_action": "Đã chạy {{name}}",
     "reassigned": "Đã giao lại cho {{name}}",
+    "unassigned": "Chưa giao",
+    "ran_quick_action": "Đã chạy {{name}}",
+    "agent_triggered": "Đã kích hoạt agent",
     "returns_on_activity": "Quay lại Hộp thư đến khi có hoạt động mới",
-    "unassigned": "Chưa giao"
+    "next": "Tiếp theo",
+    "next_tooltip": "Mở tiếp theo: {{title}}"
   },
   "errors": {
     "archived_lookup_failed": "Không tải được thông báo đã liên kết",
@@ -175,11 +178,11 @@
     "archive_completed_failed": "Không lưu trữ các mục đã hoàn thành được",
     "unarchive_failed": "Không hủy lưu trữ được",
     "archived_load_failed": "Không tải được thông báo đã lưu trữ",
+    "load_failed": "Không tải được thông báo",
     "filters_load_failed": "Không tải được bộ lọc",
     "delete_failed": "Không xóa được thông báo. Thử lại.",
     "unsubscribe_archive_failed": "Không bỏ theo dõi được",
-    "undo_unsubscribe_failed": "Không hoàn tác được",
-    "load_failed": "Không tải được thông báo"
+    "undo_unsubscribe_failed": "Không hoàn tác được"
   },
   "delete_dialog": {
     "title": "Xóa thông báo?",
@@ -187,6 +190,13 @@
     "issue_description": "Thao tác này sẽ xóa vĩnh viễn các thông báo của công việc này trong chế độ xem này. Công việc và các lượt chạy của nó vẫn được giữ lại.",
     "cancel": "Hủy",
     "active_issue_description": "Thao tác này sẽ xóa vĩnh viễn các thông báo đang hoạt động của công việc này. Các thông báo đã lưu trữ trước đó vẫn còn và sẽ hiển thị lại trong mục Đã lưu trữ. Công việc và các lượt chạy của nó vẫn được giữ lại."
+  },
+  "archive_all_dialog": {
+    "title": "Lưu trữ tất cả thông báo?",
+    "description": "Mọi thông báo đang hoạt động trong hộp thư đến của bạn sẽ chuyển sang Đã lưu trữ. Các công việc đang tạm ẩn vẫn tạm ẩn, và bạn có thể khôi phục thông báo bất cứ lúc nào.",
+    "description_count_other": "Tất cả {{count}} thông báo đang hoạt động trong hộp thư đến của bạn sẽ chuyển sang Đã lưu trữ. Các công việc đang tạm ẩn vẫn tạm ẩn, và bạn có thể khôi phục chúng bất cứ lúc nào.",
+    "cancel": "Hủy",
+    "confirm": "Lưu trữ tất cả"
   },
   "unsubscribe": {
     "title": "Bỏ theo dõi và lưu trữ. Các cập nhật của nó sẽ không tới bạn nữa; lượt nhắc @mention vẫn tới.",
@@ -224,34 +234,27 @@
     "view_empty": "Không có gì đang tạm ẩn",
     "view_empty_description": "Tạm ẩn một công việc trong Hộp thư đến, nó sẽ chờ ở đây cho tới lúc trở lại."
   },
-  "archive_all_dialog": {
-    "cancel": "Hủy",
-    "confirm": "Lưu trữ tất cả",
-    "description": "Mọi thông báo đang hoạt động trong hộp thư đến của bạn sẽ chuyển sang Đã lưu trữ. Các công việc đang tạm ẩn vẫn tạm ẩn, và bạn có thể khôi phục thông báo bất cứ lúc nào.",
-    "description_count_other": "Tất cả {{count}} thông báo đang hoạt động trong hộp thư đến của bạn sẽ chuyển sang Đã lưu trữ. Các công việc đang tạm ẩn vẫn tạm ẩn, và bạn có thể khôi phục chúng bất cứ lúc nào.",
-    "title": "Lưu trữ tất cả thông báo?"
-  },
   "auto_archive_prompt": {
-    "confirm": "Xong",
+    "title": "Lưu trữ thông báo khi bạn đã xử lý xong",
     "description": "Hộp thư đến giờ có thể lưu trữ thông báo của một công việc khi bạn xử lý nó. Chỉ hành động của chính bạn mới được tính, và một thông báo mới sau đó sẽ đưa công việc trở lại.",
-    "hint": "Bạn có thể đổi trong Cài đặt › Thông báo",
     "options": {
-      "completed": "Chỉ hoàn thành hoặc hủy công việc mới lưu trữ nó",
       "handled": "Hoàn thành công việc hoặc cho agent bắt đầu sẽ lưu trữ nó; sắp xếp hay bình luận mà không đánh thức agent thì giữ nguyên",
+      "completed": "Chỉ hoàn thành hoặc hủy công việc mới lưu trữ nó",
       "never": "Bạn tự lưu trữ thông báo"
     },
-    "title": "Lưu trữ thông báo khi bạn đã xử lý xong"
+    "hint": "Bạn có thể đổi trong Cài đặt › Thông báo",
+    "confirm": "Xong"
   },
   "zero": {
-    "clear_and_continue": "Xóa bộ lọc và tiếp tục",
     "cleared_title": "Đã dọn sạch Hộp thư đến",
-    "filtered_remaining_other": "{{count}} thông báo khác trong hộp thư đến của bạn",
-    "filtered_title": "Đã xử lý hết với bộ lọc này",
     "just_archived": "Vừa lưu trữ {{label}}",
-    "just_archived_many_other": "Đã lưu trữ {{count}} thông báo",
     "just_snoozed": "Đã tạm ẩn {{label}} tới {{time}}",
     "just_unsubscribed": "Đã bỏ theo dõi {{label}}",
+    "just_archived_many_other": "Đã lưu trữ {{count}} thông báo",
     "snoozed_summary_other": "{{count}} đang tạm ẩn · tiếp theo trở lại {{time}}",
+    "filtered_title": "Đã xử lý hết với bộ lọc này",
+    "filtered_remaining_other": "{{count}} thông báo khác trong hộp thư đến của bạn",
+    "clear_and_continue": "Xóa bộ lọc và tiếp tục",
     "undo_item": "Hoàn tác {{label}}"
   }
 }

@@ -176,11 +176,15 @@
       "full": "Kích thước đầy đủ",
       "hint": "Ảnh thu nhỏ giúp chuỗi bình luận dài gọn hơn; bấm vào ảnh để xem kích thước đầy đủ."
     },
+    "auto_fold_comments": {
+      "title": "Tự gập bình luận dài",
+      "hint": "Thu gọn các bình luận dài cũ hơn để dòng thời gian dễ quét. Bình luận mới nhất, đã ghim và được liên kết vẫn mở rộng."
+    },
     "comments_title": "Bình luận & trò chuyện",
     "inbox_title": "Hộp thư đến",
     "inbox_bar": {
-      "hint": "Hiển thị trạng thái, người được giao, tạm ẩn và lưu trữ bên dưới một công việc mở trong Hộp thư đến. Khi tắt, trạng thái và người được giao chuyển lên tiêu đề, còn phím tắt vẫn hoạt động.",
-      "title": "Thanh hành động"
+      "title": "Thanh hành động",
+      "hint": "Hiển thị trạng thái, người được giao, tạm ẩn và lưu trữ bên dưới một công việc mở trong Hộp thư đến. Khi tắt, trạng thái và người được giao chuyển lên tiêu đề, còn phím tắt vẫn hoạt động."
     },
     "region_title": "Ngôn ngữ & khu vực",
     "issue_fields_title": "Các trường hiển thị khi tạo công việc",
@@ -387,6 +391,9 @@
     "record_aria": "Thay đổi phím tắt cho {{action}}",
     "recording": "Nhấn phím",
     "record_hint": "Esc để hủy · Delete để xóa",
+    "record_sequence_hint": "Nhấn một phím, hoặc hai phím liên tiếp cho một dãy như G rồi I · Esc để hủy",
+    "record_then_hint": "Nhấn phím thứ hai · ↵ giữ một phím · Backspace để bắt đầu lại",
+    "then": "rồi",
     "unassigned": "Chưa gán",
     "no_results": "Không có hành động phím tắt nào khớp.",
     "conflict_error": "Đã được {{action}} sử dụng.",
@@ -397,9 +404,10 @@
     "send_enter_hint": "Shift+Enter chèn một đoạn mới, tiếp tục danh sách, hoặc thêm dòng mới trong khối code.",
     "categories": {
       "general": "Chung",
-      "navigation": "Điều hướng",
-      "issue": "Công việc"
+      "issue": "Công việc",
+      "navigation": "Điều hướng"
     },
+    "issue_scope": "Thao tác trên công việc trước mặt bạn: công việc trong bản xem trước, các công việc đã chọn trong danh sách, hoặc công việc đang mở.",
     "actions": {
       "openSearch": {
         "label": "Mở tìm kiếm",
@@ -440,6 +448,66 @@
       "snoozeInboxItem": {
         "label": "Tạm ẩn thông báo",
         "description": "Tạm ẩn công việc trong hộp thư đến đang mở, hoặc hiện lại ngay nếu đang bị tạm ẩn."
+      },
+      "markInboxUnread": {
+        "label": "Đánh dấu thông báo là chưa đọc",
+        "description": "Chuyển thông báo hộp thư đến đang mở giữa đã đọc và chưa đọc mà không cần rời khỏi đó."
+      },
+      "nextInboxItem": {
+        "label": "Thông báo tiếp theo",
+        "description": "Mở thông báo tiếp theo trong danh sách hộp thư đến đang mở."
+      },
+      "prevInboxItem": {
+        "label": "Thông báo trước đó",
+        "description": "Mở thông báo trước đó trong danh sách hộp thư đến đang mở."
+      },
+      "undoInboxAction": {
+        "label": "Hoàn tác thao tác trong Hộp thư đến",
+        "description": "Hoàn tác lần lưu trữ, tạm ẩn hoặc hủy theo dõi gần nhất khi thông báo của nó còn hiển thị; sau đó, khôi phục thông báo đang mở một khi nó đã được lưu trữ, hoặc các mục mà thao tác dọn Hộp thư đến đã nêu tên."
+      },
+      "setIssueStatus": {
+        "label": "Đổi trạng thái",
+        "description": "Mở bộ chọn trạng thái."
+      },
+      "assignIssue": {
+        "label": "Giao việc",
+        "description": "Mở bộ chọn người được giao."
+      },
+      "setIssuePriority": {
+        "label": "Đặt mức ưu tiên",
+        "description": "Mở bộ chọn mức ưu tiên."
+      },
+      "setIssueLabels": {
+        "label": "Sửa nhãn",
+        "description": "Mở bộ chọn nhãn."
+      },
+      "setIssueDueDate": {
+        "label": "Đặt ngày đến hạn",
+        "description": "Mở bộ chọn ngày đến hạn."
+      },
+      "moveIssueToProject": {
+        "label": "Chuyển sang dự án",
+        "description": "Mở bộ chọn dự án."
+      },
+      "runIssueQuickAction": {
+        "label": "Chạy hành động nhanh",
+        "description": "Khả dụng trên một công việc khi hành động nhanh đang bật."
+      },
+      "replyToIssue": {
+        "label": "Trả lời",
+        "description": "Đưa con trỏ vào ô bình luận của công việc đang mở."
+      },
+      "copyIssueLink": {
+        "label": "Sao chép liên kết công việc",
+        "description": "Sao chép liên kết chia sẻ tới công việc."
+      },
+      "copyIssueId": {
+        "label": "Sao chép ID công việc",
+        "description": "Sao chép mã định danh công việc (vd. MUL-123)."
+      },
+      "showShortcuts": {
+        "label": "Hiện phím tắt",
+        "description": "Mở danh sách phím tắt, trang hiện tại lên trước."
       },
       "send": {
         "label": "Gửi",
@@ -504,58 +572,6 @@
       "voiceInput": {
         "label": "Nhập bằng giọng nói",
         "description": "Đọc chính tả vào ô soạn thảo bạn dùng gần nhất. Giữ để nói."
-      },
-      "markInboxUnread": {
-        "description": "Chuyển thông báo hộp thư đến đang mở giữa đã đọc và chưa đọc mà không cần rời khỏi đó.",
-        "label": "Đánh dấu thông báo là chưa đọc"
-      },
-      "nextInboxItem": {
-        "description": "Mở thông báo tiếp theo trong danh sách hộp thư đến đang mở.",
-        "label": "Thông báo tiếp theo"
-      },
-      "prevInboxItem": {
-        "description": "Mở thông báo trước đó trong danh sách hộp thư đến đang mở.",
-        "label": "Thông báo trước đó"
-      },
-      "undoInboxAction": {
-        "description": "Hoàn tác lần lưu trữ, tạm ẩn hoặc hủy theo dõi gần nhất khi thông báo của nó còn hiển thị; sau đó, khôi phục thông báo đang mở một khi nó đã được lưu trữ, hoặc các mục mà thao tác dọn Hộp thư đến đã nêu tên.",
-        "label": "Hoàn tác thao tác trong Hộp thư đến"
-      },
-      "assignIssue": {
-        "description": "Mở bộ chọn người được giao.",
-        "label": "Giao việc"
-      },
-      "moveIssueToProject": {
-        "description": "Mở bộ chọn dự án.",
-        "label": "Chuyển sang dự án"
-      },
-      "replyToIssue": {
-        "description": "Đưa con trỏ vào ô bình luận của công việc đang mở.",
-        "label": "Trả lời"
-      },
-      "runIssueQuickAction": {
-        "description": "Khả dụng trên một công việc khi hành động nhanh đang bật.",
-        "label": "Chạy hành động nhanh"
-      },
-      "setIssueDueDate": {
-        "description": "Mở bộ chọn ngày đến hạn.",
-        "label": "Đặt ngày đến hạn"
-      },
-      "setIssueLabels": {
-        "description": "Mở bộ chọn nhãn.",
-        "label": "Sửa nhãn"
-      },
-      "setIssuePriority": {
-        "description": "Mở bộ chọn mức ưu tiên.",
-        "label": "Đặt mức ưu tiên"
-      },
-      "setIssueStatus": {
-        "description": "Mở bộ chọn trạng thái.",
-        "label": "Đổi trạng thái"
-      },
-      "showShortcuts": {
-        "description": "Mở danh sách phím tắt, trang hiện tại lên trước.",
-        "label": "Hiện phím tắt"
       }
     },
     "fixed": {
@@ -571,35 +587,38 @@
       "close_dialog": "Đóng hộp thoại hoặc menu"
     },
     "cheatsheet": {
+      "title": "Phím tắt",
       "current_page": "trang hiện tại",
-      "footer_link": "Cài đặt › Phím tắt",
       "footer_prefix": "Phím tắt được lưu trên thiết bị này. Thay đổi trong ",
+      "footer_link": "Cài đặt › Phím tắt",
       "footer_suffix": ".",
       "groups": {
-        "editor": "Soạn thảo",
-        "general": "Chung",
         "inbox": "Hộp thư đến",
         "issue": "Công việc",
+        "navigation": "Điều hướng",
+        "general": "Chung",
         "list": "Danh sách và bảng",
-        "navigation": "Điều hướng"
+        "editor": "Soạn thảo"
       },
       "rows": {
-        "editor_leave": "Rời khỏi trường nhập",
-        "list_clear": "Bỏ chọn",
-        "list_columns": "Di chuyển qua các cột của bảng",
-        "list_extend": "Mở rộng vùng chọn",
         "list_move": "Di chuyển xuống / lên",
+        "list_columns": "Di chuyển qua các cột của bảng",
         "list_open": "Mở",
         "list_peek": "Xem trước",
         "list_select": "Chọn",
-        "list_select_all": "Chọn tất cả"
-      },
-      "title": "Phím tắt"
+        "list_extend": "Mở rộng vùng chọn",
+        "list_select_all": "Chọn tất cả",
+        "list_clear": "Bỏ chọn",
+        "editor_leave": "Rời khỏi trường nhập"
+      }
     },
-    "issue_scope": "Thao tác trên công việc trước mặt bạn: công việc trong bản xem trước, các công việc đã chọn trong danh sách, hoặc công việc đang mở.",
-    "record_sequence_hint": "Nhấn một phím, hoặc hai phím liên tiếp cho một dãy như G rồi I · Esc để hủy",
-    "record_then_hint": "Nhấn phím thứ hai · ↵ giữ một phím · Backspace để bắt đầu lại",
-    "then": "rồi"
+    "fixed_conflicts": {
+      "listMoveDown": "Di chuyển xuống (danh sách)",
+      "listMoveUp": "Di chuyển lên (danh sách)",
+      "listSelect": "Chọn (danh sách)",
+      "listPeek": "Xem trước (danh sách)",
+      "collectionSearch": "Lọc danh sách"
+    }
   },
   "chat": {
     "floating_label": "Cửa sổ trò chuyện nổi",
@@ -681,7 +700,8 @@
       "code": "Code",
       "channels": "Nhắn tin",
       "workflows": "Quy trình",
-      "voice_input": "Nhập bằng giọng nói"
+      "voice_input": "Nhập bằng giọng nói",
+      "multica_mcp": "Multica MCP"
     },
     "groups": {
       "personal": "Cá nhân",
@@ -945,7 +965,7 @@
         "to_delete_title": "Bị xóa cùng tài khoản của bạn",
         "to_delete_hint": "Bạn là thành viên duy nhất của các không gian làm việc này.",
         "to_leave_title": "Không gian làm việc bạn sẽ rời khỏi",
-        "to_leave_hint": "Những gì bạn đã viết ở đó vẫn còn, hiển thị dưới tên \"Người dùng đã xóa\".",
+        "to_leave_hint": "Những gì bạn đã viết ở đó vẫn còn, nhưng không còn hiển thị tên bạn là tác giả nữa.",
         "private_data": "Các cuộc trò chuyện riêng tư, ủy quyền cá nhân và token của bạn sẽ bị xóa.",
         "sign_out": "Bạn sẽ bị đăng xuất trên mọi thiết bị.",
         "continue": "Tiếp tục",
@@ -968,6 +988,38 @@
         "submit": "Xóa vĩnh viễn tài khoản",
         "deleting": "Đang xóa..."
       }
+    },
+    "git_identity": {
+      "section_title": "Danh tính Git",
+      "section_description": "Dùng để ghi nhận bạn là co-author và liên kết tài khoản GitHub của bạn khi agent commit code hoặc mở pull request thay bạn.",
+      "github_label": "GitHub",
+      "status_connected": "Đã kết nối",
+      "status_not_connected": "Chưa kết nối",
+      "github_connect_hint": "Kết nối để tự động đồng bộ tên người dùng GitHub và email noreply, để commit được tính vào đóng góp của bạn.",
+      "github_connect": "Kết nối GitHub",
+      "github_connecting": "Đang mở...",
+      "github_sync": "Đồng bộ",
+      "github_disconnect": "Ngắt kết nối",
+      "github_disconnecting": "Đang ngắt kết nối...",
+      "co_author_label": "Dòng co-author trong commit",
+      "customize": "Tùy chỉnh",
+      "done_customizing": "Xong",
+      "manual_label": "Ghi nhận commit thủ công",
+      "manual_hint": "Dùng GitLab, Git tự host, hoặc không muốn liên kết GitHub? Nhập tên và email commit.",
+      "manual_action": "Cấu hình",
+      "git_name_label": "Tên commit Git",
+      "git_name_hint": "Tên hiển thị ghi vào Co-authored-by.",
+      "git_name_placeholder": "Tên của bạn",
+      "git_email_label": "Email commit Git",
+      "git_email_hint": "Dùng email đã liên kết với Git host của bạn. Email đăng nhập Multica không bao giờ được dùng tự động.",
+      "git_email_placeholder": "you@example.com",
+      "preview_label": "Xem trước ghi nhận",
+      "toast_connected": "Đã liên kết danh tính GitHub",
+      "toast_disconnected": "Đã ngắt kết nối danh tính GitHub",
+      "toast_connect_failed": "Không kết nối được danh tính GitHub",
+      "toast_disconnect_failed": "Không ngắt kết nối được danh tính GitHub",
+      "toast_not_configured": "Tích hợp GitHub chưa được cấu hình trên bản triển khai này",
+      "toast_save_failed": "Không lưu được danh tính Git"
     }
   },
   "notifications": {
@@ -991,34 +1043,34 @@
       "manual_label": "Lưu trữ thủ công",
       "manual_description": "Từ hàng của nó trong thanh bên, hoặc từ đầu thông báo",
       "manual_value": "Bất cứ lúc nào",
-      "archived_label": "Thông báo đã lưu trữ",
-      "archived_description": "Tìm lại và khôi phục chúng",
-      "archived_action": "Xem đã lưu trữ",
-      "auto_actions": {
-        "agent_trigger": "Kích hoạt agent",
-        "assignee": "Giao lại",
-        "comment": "Trả lời",
-        "completed": "Hoàn thành",
-        "dates": "Đổi ngày",
-        "labels": "Đổi nhãn",
-        "priority": "Đổi mức ưu tiên",
-        "project": "Đổi dự án",
-        "status": "Chuyển trạng thái tiếp theo"
-      },
+      "auto_label": "Lưu trữ công việc bạn xử lý",
       "auto_description": "Chỉ tính hành động của chính bạn. Một thông báo mới sẽ đưa công việc trở lại.",
+      "auto_presets": {
+        "never": "Không bao giờ",
+        "completed": "Khi bạn hoàn thành công việc",
+        "handled": "Khi bạn hoàn thành công việc hoặc kích hoạt agent",
+        "custom": "Tùy chỉnh",
+        "custom_item": "Tùy chỉnh…"
+      },
+      "auto_recommended": "Khuyên dùng",
       "auto_groups": {
         "settle": "Đang xử lý",
         "tidy": "Dọn dẹp"
       },
-      "auto_label": "Lưu trữ công việc bạn xử lý",
-      "auto_presets": {
-        "completed": "Khi bạn hoàn thành công việc",
-        "custom": "Tùy chỉnh",
-        "custom_item": "Tùy chỉnh…",
-        "handled": "Khi bạn hoàn thành công việc hoặc kích hoạt agent",
-        "never": "Không bao giờ"
+      "auto_actions": {
+        "completed": "Hoàn thành",
+        "agent_trigger": "Kích hoạt agent",
+        "comment": "Trả lời",
+        "status": "Chuyển trạng thái tiếp theo",
+        "assignee": "Giao lại",
+        "priority": "Đổi mức ưu tiên",
+        "project": "Đổi dự án",
+        "dates": "Đổi ngày",
+        "labels": "Đổi nhãn"
       },
-      "auto_recommended": "Khuyên dùng"
+      "archived_label": "Thông báo đã lưu trữ",
+      "archived_description": "Tìm lại và khôi phục chúng",
+      "archived_action": "Xem đã lưu trữ"
     },
     "toast_failed": "Không thể cập nhật cài đặt thông báo",
     "groups": {
@@ -1033,6 +1085,10 @@
       "comments": {
         "label": "Bình luận",
         "description": "Bình luận mới trên các công việc bạn theo dõi"
+      },
+      "squad_handoffs": {
+        "label": "Bao gồm bàn giao của squad",
+        "description": "Bình luận mà trưởng squad và các agent dùng để chuyển việc cho nhau. Các lượt @nhắc bạn, lượt chạy agent thất bại và báo cáo squad hoàn thành vẫn sẽ đến."
       },
       "mentions": {
         "label": "Lượt nhắc",
@@ -1056,10 +1112,6 @@
       },
       "chat_replies": {
         "label": "Bao gồm trả lời trò chuyện"
-      },
-      "squad_handoffs": {
-        "description": "Bình luận mà trưởng squad và các agent dùng để chuyển việc cho nhau. Các lượt @nhắc bạn, lượt chạy agent thất bại và báo cáo squad hoàn thành vẫn sẽ đến.",
-        "label": "Bao gồm bàn giao của squad"
       }
     },
     "system": {
@@ -1219,7 +1271,8 @@
       "bad_workspace": "Không tìm thấy không gian làm việc cho kết nối này. Mở đúng không gian làm việc rồi thử lại từ Cài đặt → Code.",
       "verification_failed": "Không xác minh được quyền truy cập bản cài đặt GitHub của bạn. Thử kết nối lại; nếu lỗi lặp lại, hãy nhờ người vận hành Multica kiểm tra cấu hình GitHub App.",
       "persist_failed": "Không lưu được kết nối GitHub. Thử lại từ Cài đặt → Code; nếu lỗi lặp lại, hãy liên hệ người vận hành Multica."
-    }
+    },
+    "feature_co_author_bot_description": "Ở chế độ Managed Bot, agent là tác giả commit và thêm người kích hoạt là con người dưới dạng Co-authored-by (bỏ qua khi chưa liên kết hoặc ở lượt chạy không người giám sát)."
   },
   "vcs": {
     "section_title": "Git tự host",
@@ -1346,7 +1399,6 @@
     "deleted_agent": "Agent đã bị xóa",
     "loading": "Đang tải…",
     "empty_title": "Chưa có bot nào được kết nối",
-    "identity_label": "ID nhân viên đã liên kết: {{identity}}",
     "disconnect": "Ngắt kết nối",
     "disconnecting": "Đang ngắt kết nối…",
     "disconnect_confirm_title": "Ngắt kết nối bot DingTalk này?",
@@ -1525,11 +1577,11 @@
       "download_failed": "Tải bản cập nhật thất bại. Bạn vẫn dùng được phiên bản hiện tại, thử lại sau.",
       "download_ready": "v{{version}} đã sẵn sàng để cài đặt.",
       "retry": "Thử lại",
+      "banner_dismiss": "Bỏ qua",
+      "banner_title": "Đã có bản cập nhật",
       "banner_body": "v{{version}} sẽ được áp dụng ở lần khởi động tới.",
       "banner_changelog": "Xem nhật ký thay đổi",
-      "banner_dismiss": "Bỏ qua",
-      "banner_restart": "Khởi động lại ngay",
-      "banner_title": "Đã có bản cập nhật"
+      "banner_restart": "Khởi động lại ngay"
     },
     "daemon": {
       "title": "Daemon",
@@ -1544,6 +1596,8 @@
       "auto_start_description": "Tự động khởi động daemon khi mở Desktop.",
       "auto_stop_title": "Tự dừng khi thoát",
       "auto_stop_description": "Dừng daemon khi Desktop đóng.",
+      "show_tray_task_count_title": "Hiện số tác vụ đang hoạt động trên thanh menu",
+      "show_tray_task_count_description": "Hiển thị số lượng trực tiếp của các tác vụ local đang chạy bên cạnh biểu tượng thanh menu.",
       "cli_status": "Trạng thái CLI",
       "cli_checking": "Đang kiểm tra…",
       "cli_installed": "multica CLI đã được cài và có trong PATH.",
@@ -1603,20 +1657,62 @@
       "try_again": "Hãy thử lại."
     },
     "errors": {
-      "close_tab": "Đóng tab",
-      "close_window": "Đóng cửa sổ",
-      "go_to_issues": "Đi tới công việc",
-      "issue_unavailable_description": "Không gian làm việc này không còn khả dụng trong tài khoản của bạn.",
-      "issue_unavailable_title": "Công việc không khả dụng",
-      "not_found_description": "Địa chỉ này không khả dụng. Kiểm tra liên kết hoặc quay lại.",
       "not_found_title": "Trang này không tồn tại",
-      "reload": "Tải lại",
-      "reload_tab": "Tải lại tab",
-      "report_error": "Báo lỗi",
-      "something_went_wrong": "Đã xảy ra lỗi",
-      "tab_error_description": "Tab này không tải được. Hãy tải lại tab, hoặc gửi báo cáo nếu sự cố vẫn tiếp diễn.",
+      "not_found_description": "Địa chỉ này không khả dụng. Kiểm tra liên kết hoặc quay lại.",
       "tab_error_title": "Tab này đã xảy ra lỗi",
+      "tab_error_description": "Tab này không tải được. Hãy tải lại tab, hoặc gửi báo cáo nếu sự cố vẫn tiếp diễn.",
+      "go_to_issues": "Đi tới công việc",
+      "reload_tab": "Tải lại tab",
+      "close_tab": "Đóng tab",
+      "report_error": "Báo lỗi",
+      "issue_unavailable_title": "Công việc không khả dụng",
+      "issue_unavailable_description": "Không gian làm việc này không còn khả dụng trong tài khoản của bạn.",
+      "something_went_wrong": "Đã xảy ra lỗi",
+      "reload": "Tải lại",
+      "close_window": "Đóng cửa sổ",
       "unknown_route_error": "Lỗi đường dẫn không xác định"
+    },
+    "storage": {
+      "title": "Dung lượng lưu trữ",
+      "description": "Multica tự động xóa cache tác vụ đã hoàn tất và các không gian làm việc nhàn rỗi.",
+      "description_with_quota": "Multica tự động xóa cache tác vụ đã hoàn tất và giải phóng các không gian làm việc nhàn rỗi trên {{quota}}.",
+      "refresh": "Làm mới",
+      "used_label": "đã dùng",
+      "reclaimable_summary": "Có thể giải phóng an toàn {{size}} mà không ảnh hưởng tác vụ đang hoạt động hay thay đổi chưa commit.",
+      "nothing_reclaimable": "Hiện không có cache nhàn rỗi nào cần dọn.",
+      "clean_space": "Giải phóng dung lượng ({{size}})",
+      "clean_space_short": "Giải phóng dung lượng",
+      "legend_in_use": "Đang dùng & cache {{size}}",
+      "legend_cleanable": "Dọn an toàn {{size}}",
+      "auto_limit": "Tự dọn trên {{quota}}",
+      "workspaces_title": "Không gian làm việc local",
+      "filter_all": "Tất cả",
+      "filter_cleanable": "Dọn được",
+      "status_running": "Đang chạy",
+      "status_dirty": "Thay đổi chưa lưu",
+      "status_unpushed": "Commit chưa push",
+      "active_now": "Đang hoạt động",
+      "action_reveal": "Hiện trong trình quản lý file",
+      "action_delete": "Xóa không gian làm việc",
+      "empty_title": "Không có không gian làm việc local",
+      "empty_desc": "Thư mục tác vụ local được tạo trên thiết bị này sẽ hiện ở đây.",
+      "offline_notice": "Khởi động daemon local để dọn dung lượng.",
+      "loading": "Đang kiểm tra dung lượng local...",
+      "load_failed": "Không kiểm tra được dung lượng",
+      "retry": "Thử lại",
+      "cleanup_title": "Giải phóng dung lượng local?",
+      "cleanup_desc": "Thao tác này sẽ xóa cache đã hoàn tất và các không gian làm việc nhàn rỗi để giải phóng khoảng {{size}}. Tác vụ đang hoạt động và thay đổi chưa commit được giữ lại.",
+      "cleanup_empty": "Hiện không có gì để dọn.",
+      "delete_title": "Xóa {{name}}?",
+      "delete_desc": "Thao tác này xóa thư mục không gian làm việc local và giải phóng khoảng {{size}}.",
+      "delete_dirty_warning": "Không gian làm việc này có thay đổi chưa commit hoặc chưa push. Xóa rồi không hoàn tác được.",
+      "confirm_cancel": "Hủy",
+      "confirm_cleanup": "Dọn dẹp",
+      "confirm_delete": "Xóa",
+      "confirm_force_delete": "Vẫn xóa",
+      "toast_cleaned": "Đã giải phóng {{size}} từ {{count}} mục",
+      "toast_cleaned_partial": "Đã giải phóng {{size}} từ {{count}} mục (bỏ qua {{failed}}: {{error}})",
+      "toast_clean_failed": "Dọn dẹp thất bại: {{error}}"
     }
   },
   "members": {
@@ -1666,8 +1762,8 @@
         "description": "Tạo và làm việc trên công việc"
       },
       "guest": {
-        "description": "Xem và bình luận trên các dự án được chia sẻ với họ. Không chạy được agent.",
-        "label": "Khách"
+        "label": "Khách",
+        "description": "Xem và bình luận trên các dự án được chia sẻ với họ. Không chạy được agent."
       }
     },
     "share_links_create_title": "Tạo liên kết chia sẻ",
@@ -1705,52 +1801,52 @@
     "revoke_invitation_aria": "Thu hồi lời mời cho {{email}}",
     "seats_used": "Đã dùng {{used}} trên {{purchased}} ghế",
     "manage_seats": "Quản lý ghế",
+    "member_limit_full_title": "Gói này cho phép tối đa {{limit}} thành viên. Không gian làm việc đã đầy.",
+    "member_limit_full_description": "Nâng cấp lên Pro để có không giới hạn thành viên. Mỗi thành viên là một ghế trả phí, và gói nâng cấp đã gồm một ghế cho lời mời này. Hoặc xóa một thành viên trước.",
+    "member_limit_full_description_pending": "Lời mời đang chờ cũng chiếm một chỗ (hiện có {{pending}}). Nâng cấp lên Pro để có không giới hạn thành viên (mỗi thành viên là một ghế trả phí, và gói nâng cấp đã gồm một ghế cho lời mời này), hoặc thu hồi một lời mời hay xóa một thành viên trước.",
+    "member_limit_usage": "{{used}} / {{limit}} thành viên",
+    "upgrade_and_invite": "Nâng cấp và mời",
+    "toast_member_limit_reached": "Không gian làm việc đã đầy. Nâng cấp để mời thêm thành viên.",
+    "member_limit_full_description_no_upgrade": "Thu hồi một lời mời đang chờ hoặc xóa một thành viên để giải phóng một chỗ.",
+    "toast_invalid_email": "Nhập địa chỉ email hợp lệ.",
+    "toast_already_member": "{{email}} đã là thành viên của không gian làm việc này.",
+    "toast_invitation_pending": "Lời mời tới {{email}} đang chờ.",
+    "toast_invite_check_unavailable": "Không kiểm tra được thành viên và lời mời hiện có. Hãy thử lại sau giây lát.",
+    "member_limit_full_description_billing": "Gói đăng ký của không gian làm việc cần được xử lý. Khôi phục trong mục Thanh toán để thêm thành viên, hoặc xóa một thành viên trước.",
+    "open_billing": "Mở mục Thanh toán",
+    "guest_free_tag": "Miễn phí · không tốn ghế",
+    "guest_paid_tag": "Pro và Business",
+    "guest_projects_label": "Các dự án họ truy cập được",
+    "guest_projects_add": "Thêm dự án…",
+    "guest_projects_remove": "Xóa {{project}}",
+    "guest_projects_hint": "Khách không xem được các dự án, agent, autopilot hay cài đặt khác.",
+    "invite_guest_button": "Mời khách",
     "all_label": "Tất cả",
-    "frees_seat": "Giải phóng một ghế",
+    "guests_label": "Khách",
     "guest_count": "Khách: {{count}}",
     "guest_limit_usage": "{{used}} / {{limit}} khách",
     "guest_limit_full_title": "Đã đạt giới hạn khách",
     "guest_limit_full_description": "Không gian làm việc này đã đạt giới hạn {{limit}} khách, tính cả lời mời khách đang chờ. Hãy thêm ghế hoặc nâng cấp gói để mời thêm.",
     "guest_limit_full_description_no_billing": "Không gian làm việc này đã đạt giới hạn {{limit}} khách, tính cả lời mời khách đang chờ. Hãy thu hồi một lời mời khách đang chờ hoặc xóa một khách để giải phóng một chỗ.",
     "toast_guest_limit_reached": "Không gian làm việc này đã đạt giới hạn khách. Hãy thêm ghế hoặc nâng cấp gói để thêm khách.",
-    "guest_free_tag": "Miễn phí · không tốn ghế",
-    "guest_paid_tag": "Pro và Business",
-    "guest_projects_add": "Thêm dự án…",
-    "guest_projects_hint": "Khách không xem được các dự án, agent, autopilot hay cài đặt khác.",
-    "guest_projects_label": "Các dự án họ truy cập được",
-    "guest_projects_remove": "Xóa {{project}}",
-    "guests_label": "Khách",
-    "invite_guest_button": "Mời khách",
     "list_separator": ", ",
-    "make_guest_button": "Cho làm khách",
-    "make_guest_description": "{{name}} sẽ chỉ thấy các dự án bên dưới và giải phóng một ghế. Agent, autopilot và quyền truy cập runtime của họ sẽ bị thu lại.",
-    "make_guest_title": "Cho {{name}} làm khách",
+    "takes_seat": "Tốn 1 ghế",
+    "frees_seat": "Giải phóng một ghế",
     "make_member": "Cho làm thành viên",
+    "make_member_title": "Cho {{name}} làm thành viên?",
     "make_member_description": "{{name}} sẽ thấy toàn bộ không gian làm việc và có thể chạy agent. Việc này tốn 1 ghế.",
     "make_member_seat_description": "{{name}} sẽ thấy toàn bộ không gian làm việc và có thể chạy agent. Mọi ghế đã mua đều đang dùng, nên việc này mua thêm 1 ghế.",
-    "make_member_title": "Cho {{name}} làm thành viên?",
+    "purchase_seat_and_make_member": "Mua ghế và cho làm thành viên",
     "making_member": "Đang cho làm thành viên…",
+    "make_guest_title": "Cho {{name}} làm khách",
+    "make_guest_description": "{{name}} sẽ chỉ thấy các dự án bên dưới và giải phóng một ghế. Agent, autopilot và quyền truy cập runtime của họ sẽ bị thu lại.",
+    "make_guest_button": "Cho làm khách",
     "manage_projects": "Quản lý dự án được truy cập",
     "manage_projects_title": "Các dự án {{name}} truy cập được",
-    "member_limit_full_description": "Nâng cấp lên Pro để có không giới hạn thành viên. Mỗi thành viên là một ghế trả phí, và gói nâng cấp đã gồm một ghế cho lời mời này. Hoặc xóa một thành viên trước.",
-    "member_limit_full_description_billing": "Gói đăng ký của không gian làm việc cần được xử lý. Khôi phục trong mục Thanh toán để thêm thành viên, hoặc xóa một thành viên trước.",
-    "member_limit_full_description_no_upgrade": "Thu hồi một lời mời đang chờ hoặc xóa một thành viên để giải phóng một chỗ.",
-    "member_limit_full_description_pending": "Lời mời đang chờ cũng chiếm một chỗ (hiện có {{pending}}). Nâng cấp lên Pro để có không giới hạn thành viên (mỗi thành viên là một ghế trả phí, và gói nâng cấp đã gồm một ghế cho lời mời này), hoặc thu hồi một lời mời hay xóa một thành viên trước.",
-    "member_limit_full_title": "Gói này cho phép tối đa {{limit}} thành viên. Không gian làm việc đã đầy.",
-    "member_limit_usage": "{{used}} / {{limit}} thành viên",
-    "open_billing": "Mở mục Thanh toán",
-    "purchase_seat_and_make_member": "Mua ghế và cho làm thành viên",
     "save_projects": "Lưu",
-    "takes_seat": "Tốn 1 ghế",
-    "toast_already_member": "{{email}} đã là thành viên của không gian làm việc này.",
-    "toast_invalid_email": "Nhập địa chỉ email hợp lệ.",
-    "toast_invitation_pending": "Lời mời tới {{email}} đang chờ.",
-    "toast_invite_check_unavailable": "Không kiểm tra được thành viên và lời mời hiện có. Hãy thử lại sau giây lát.",
-    "toast_member_limit_reached": "Không gian làm việc đã đầy. Nâng cấp để mời thêm thành viên.",
     "toast_projects_updated": "Đã cập nhật dự án",
-    "upgrade_and_invite": "Nâng cấp và mời",
-    "remove_member_confirm": "Xóa thành viên",
-    "revoke_invitation_confirm": "Thu hồi lời mời"
+    "revoke_invitation_confirm": "Thu hồi lời mời",
+    "remove_member_confirm": "Xóa thành viên"
   },
   "integrations": {
     "status_connected": "Đã kết nối",
@@ -1766,11 +1862,11 @@
   "layout": {
     "scope": {
       "account": "Tài khoản · đã đồng bộ",
+      "all_workspaces": "Mọi không gian làm việc của bạn",
       "device": "Chỉ thiết bị này",
       "device_workspace": "Thiết bị này · {{name}}",
       "workspace": "Không gian làm việc {{name}}",
-      "workspace_only": "Chỉ trong {{name}}",
-      "all_workspaces": "Mọi không gian làm việc của bạn"
+      "workspace_only": "Chỉ trong {{name}}"
     },
     "read_only": {
       "title": "Chỉ xem",
@@ -1782,7 +1878,22 @@
   "code": {
     "hosting_title": "Lưu trữ code",
     "pr_linking_title": "Pull request & công việc",
-    "github_actions": "Thao tác GitHub"
+    "github_actions": "Thao tác GitHub",
+    "agent_git_identity": {
+      "section_title": "Danh tính Git của agent",
+      "section_description": "Chọn danh tính agent dùng khi push code và mở pull request. Các không gian làm việc hiện có giữ chế độ tương thích host cho đến khi được chuyển.",
+      "bot_label": "Danh tính Managed Bot (multica[bot])",
+      "bot_badge": "Khuyến nghị",
+      "bot_description": "Các kho đã kết nối dùng multica[bot] trên cả runtime local và cloud. Agent là tác giả commit và thêm người kích hoạt là con người qua Co-authored-by.",
+      "host_label": "Danh tính Git của máy host runtime",
+      "host_badge": "Tương thích",
+      "host_description": "Giữ hành vi cũ, dùng cấu hình Git và thông tin xác thực của máy local. Hữu ích trong lúc cập nhật CLA hoặc quy tắc review của kho.",
+      "upgrade_title": "Chuyển sang danh tính Managed Bot",
+      "upgrade_description": "Thống nhất danh tính Git local và cloud dưới multica[bot] để tránh lệch ghi nhận trên runtime dùng chung. Bạn có thể chuyển lại bất cứ lúc nào.",
+      "upgrade_action": "Chuyển ngay",
+      "toast_updated": "Đã cập nhật chế độ danh tính Git của agent",
+      "toast_failed": "Không cập nhật được chế độ danh tính Git của agent"
+    }
   },
   "channels": {
     "breadcrumb": "Đường dẫn điều hướng",
@@ -1952,12 +2063,12 @@
       "rate_limited": "Tài khoản này đã chạm giới hạn số lệnh gọi mỗi phút. Hãy duyệt lại sau một phút.",
       "rate_limited_some_other": "{{count}} yêu cầu đã chạm giới hạn mỗi phút. Hãy duyệt lại sau một phút.",
       "withdrawn": "Bạn không dùng được agent này nữa nên yêu cầu đã bị rút lại.",
-      "admins_notified": "Quản trị viên không gian làm việc đã được thông báo trong Hộp thư đến.",
-      "connect_team": "Kết nối cho nhóm",
-      "team_note": "Mọi agent đóng vai tài khoản nhóm đều có thể dùng tài khoản này.",
       "title_connect_team": "{{agent}} cần một tài khoản {{app}}",
       "title_member_ask": "{{name}} đã yêu cầu một tài khoản {{app}} nhóm",
-      "waiting_for_admin": "Đang chờ quản trị viên"
+      "waiting_for_admin": "Đang chờ quản trị viên",
+      "team_note": "Mọi agent đóng vai tài khoản nhóm đều có thể dùng tài khoản này.",
+      "admins_notified": "Quản trị viên không gian làm việc đã được thông báo trong Hộp thư đến.",
+      "connect_team": "Kết nối cho nhóm"
     },
     "tools": {
       "tab": "Công cụ",
@@ -1990,190 +2101,190 @@
       "admin_required": "Quản trị viên không gian làm việc có thể khôi phục quyền truy cập.",
       "account_link": "Tài khoản này có hạn chế thao tác đã lưu. Khôi phục quyền truy cập trong Ứng dụng đã kết nối."
     },
+    "status": {
+      "connected": "Đã kết nối",
+      "not_connected": "Chưa kết nối",
+      "needs_reconnecting": "Cần kết nối lại",
+      "requested": "Đã yêu cầu"
+    },
+    "owner": {
+      "team": "Tài khoản nhóm",
+      "personal": "Tài khoản của bạn"
+    },
     "account_row": {
       "admins_notified": "quản trị viên đã được thông báo",
+      "withdraw": "Rút lại",
       "decline": "Từ chối",
       "toast_declined": "Đã từ chối các yêu cầu. Các agent đang chờ sẽ tiếp tục mà không cần tài khoản này.",
-      "toast_withdrawn": "Đã rút lại yêu cầu",
-      "withdraw": "Rút lại"
-    },
-    "accounts_page": {
-      "empty": "Bạn chưa kết nối tài khoản nào trong không gian làm việc này.",
-      "needed_by": "{{agents}} cần tài khoản này",
-      "team_description_admin": "Dùng chung cho mọi người trong không gian làm việc. Chỉ quản trị viên mới kết nối được.",
-      "team_description_member": "Quản trị viên kết nối các tài khoản này. Bạn có thể xem và yêu cầu một tài khoản.",
-      "team_empty": "Chưa có tài khoản nhóm nào.",
-      "team_title": "Tài khoản nhóm",
-      "used_by": "được {{agents}} sử dụng",
-      "yours_description": "Chỉ bạn mới dùng được; agent dùng chúng trong các lượt chạy bạn bắt đầu.",
-      "yours_title": "Tài khoản của bạn"
-    },
-    "app_page": {
-      "account_actions": "Thao tác của {{account}}",
-      "accounts_description": "Những lần đăng nhập {{app}} nào agent có thể dùng trong {{workspace}}.",
-      "accounts_title": "Tài khoản",
-      "activity_empty": "Chưa có agent nào dùng {{app}}.",
-      "activity_title": "Hoạt động gần đây",
-      "agents_description": "Mỗi agent chọn tài khoản của ai mà nó sẽ đóng vai.",
-      "agents_empty": "Không gian làm việc này chưa có agent nào.",
-      "agents_title": "Agent",
-      "as_team": "dưới dạng tài khoản nhóm",
-      "as_you": "với tư cách là bạn",
-      "capabilities_note": "Không cần hỏi mỗi lần.",
-      "capabilities_title": "Agent có thể làm gì",
-      "enable": "Cho phép {{agent}} dùng {{app}}",
-      "in_chat": "trò chuyện",
-      "needs_team": "Cần tài khoản nhóm",
-      "needs_yours": "Cần tài khoản của bạn",
-      "not_using": "Không dùng {{app}}",
-      "ready_team": "Sẵn sàng với tài khoản nhóm",
-      "ready_yours": "Sẵn sàng với tài khoản của bạn",
-      "save_failed": "Không cập nhật được agent.",
-      "source_label": "Tài khoản {{agent}} dùng cho {{app}}",
-      "source_personal": "Người bắt đầu lượt chạy",
-      "source_team": "Tài khoản nhóm",
-      "team_account_hint": "Dùng chung cho mọi người trong {{workspace}} · quản trị viên kết nối tài khoản này",
-      "team_admin_only": "Chỉ quản trị viên không gian làm việc mới đổi được quyền truy cập tài khoản nhóm.",
-      "your_account_hint": "Chỉ dùng trong các lượt chạy bạn bắt đầu"
+      "toast_withdrawn": "Đã rút lại yêu cầu"
     },
     "disclosure": {
-      "cancel": "Hủy",
-      "continue": "Tiếp tục",
-      "logged": "Mọi lệnh gọi agent thực hiện đều được ghi lại trên công việc hoặc trò chuyện mà nó chạy cho.",
+      "title": "Kết nối {{app}}",
       "personal_subtitle": "Tài khoản của riêng bạn. Bạn sẽ đăng nhập vào ứng dụng ở màn hình tiếp theo.",
       "team_subtitle": "Tài khoản nhóm mà cả không gian làm việc dùng chung. Bạn sẽ đăng nhập vào ứng dụng ở màn hình tiếp theo.",
-      "title": "Kết nối {{app}}",
+      "without_asking": "Agent có thể làm việc này mà không cần hỏi mỗi lần",
+      "logged": "Mọi lệnh gọi agent thực hiện đều được ghi lại trên công việc hoặc trò chuyện mà nó chạy cho.",
       "used_by": "Agent đang dùng {{app}}: {{agents}}. Họ sẽ đóng vai tài khoản này.",
       "used_by_none": "Chưa có agent nào dùng ứng dụng này. Thêm nó cho một agent từ trang của agent đó.",
       "visibility_personal": "Chỉ các lượt chạy bạn bắt đầu mới dùng tài khoản này. Nó cũng hoạt động trong các không gian làm việc khác của bạn.",
       "visibility_team": "Agent được giao tài khoản nhóm sẽ đóng vai tài khoản đó, bất kể ai bắt đầu lượt chạy.",
-      "without_asking": "Agent có thể làm việc này mà không cần hỏi mỗi lần"
-    },
-    "disconnect_dialog": {
-      "active_runs_other": "{{count}} lượt chạy đang thực hiện sẽ dừng ngay.",
-      "agents": "Agent đang dùng tài khoản này",
       "cancel": "Hủy",
-      "confirm": "Ngắt kết nối",
-      "impact_failed": "Không kiểm tra được agent nào đang dùng tài khoản này.",
-      "no_agents": "Không có agent nào dùng tài khoản này.",
-      "personal_body": "Các agent này dùng tài khoản này trong các lượt chạy bạn bắt đầu. Lượt chạy tiếp theo bạn bắt đầu sẽ yêu cầu bạn kết nối lại tài khoản.",
-      "running": "Lượt chạy đang hoạt động — sẽ dừng lại",
-      "team_body": "Các agent này đóng vai tài khoản này. Bước {{app}} tiếp theo của họ sẽ yêu cầu quản trị viên thay vì tự chạy.",
-      "title": "Ngắt kết nối {{app}}?"
+      "continue": "Tiếp tục"
     },
     "hub": {
-      "ask_admin": "Hỏi quản trị viên",
-      "categories": {
-        "advertising": "Quảng cáo",
-        "ai_agents": "Agent AI",
-        "ai_chatbots": "Chatbot AI",
-        "ai_content_generation": "Tạo nội dung bằng AI",
-        "ai_document_extraction": "Trích xuất tài liệu bằng AI",
-        "ai_meeting_assistants": "Trợ lý họp AI",
-        "ai_ml": "AI & Học máy",
-        "ai_safety": "An toàn & tuân thủ AI",
-        "ai_sales_tools": "Công cụ bán hàng AI",
-        "ai_web_scraping": "Thu thập dữ liệu web bằng AI",
-        "audio_speech": "Âm thanh & giọng nói",
-        "bookmark_managers": "Quản lý dấu trang",
-        "business_intelligence": "Trí tuệ kinh doanh",
-        "collaboration": "Cộng tác & giao tiếp",
-        "company_data": "Dữ liệu công ty",
-        "crm": "CRM",
-        "data_analytics": "Dữ liệu & phân tích",
-        "databases": "Cơ sở dữ liệu",
-        "design": "Thiết kế & công cụ sáng tạo",
-        "developer_tools": "Công cụ lập trình & DevOps",
-        "documents": "Tài liệu & tệp",
-        "ecommerce": "Thương mại điện tử",
-        "education": "Giáo dục",
-        "email": "Email",
-        "email_newsletters": "Bản tin email",
-        "entertainment": "Giải trí & truyền thông",
-        "event_management": "Quản lý sự kiện",
-        "finance": "Tài chính & kế toán",
-        "forms_surveys": "Biểu mẫu & khảo sát",
-        "fundraising": "Gây quỹ",
-        "hr_recruiting": "Nhân sự & tuyển dụng",
-        "internet_of_things": "Internet vạn vật",
-        "it_operations": "Vận hành CNTT",
-        "legal_public_records": "Pháp lý & hồ sơ công",
-        "market_data": "Dữ liệu thị trường",
-        "marketing_automation": "Tự động hóa tiếp thị",
-        "marketing_social": "Tiếp thị & mạng xã hội",
-        "model_context_protocol": "Máy chủ MCP",
-        "notifications": "Thông báo",
-        "other": "Khác",
-        "payment_processing": "Xử lý thanh toán",
-        "people_contact_data": "Dữ liệu người & liên hệ",
-        "phone_sms": "Điện thoại & SMS",
-        "places_weather": "Địa điểm & thời tiết",
-        "productivity": "Năng suất & quản lý dự án",
-        "reviews": "Đánh giá",
-        "sales_support": "Bán hàng & hỗ trợ khách hàng",
-        "scheduling": "Lên lịch & đặt chỗ",
-        "security_identity_tools": "Bảo mật & danh tính",
-        "seo_ai_visibility": "SEO & hiển thị AI",
-        "server_monitoring": "Giám sát máy chủ",
-        "signatures": "Chữ ký điện tử",
-        "social_creator_data": "Mạng xã hội & dữ liệu nhà sáng tạo",
-        "spreadsheets": "Bảng tính",
-        "url_shortener": "Rút gọn URL",
-        "video_audio": "Video & âm thanh",
-        "web_scraping_browser": "Thu thập dữ liệu web & trình duyệt",
-        "web_search_research": "Tìm kiếm web & nghiên cứu",
-        "website_builders": "Xây dựng website & ứng dụng",
-        "workflow_automation": "Tự động hóa quy trình"
-      },
-      "categories_label": "Danh mục",
-      "category_curated": "Nổi bật",
-      "connect": "Kết nối",
-      "connect_key": "Dùng API key",
-      "connect_oauth": "Đăng nhập bằng OAuth",
       "description": "Mọi thứ agent trong {{workspace}} có thể làm việc, và tài khoản của ai mà họ dùng.",
-      "empty_attention": "Không có gì cần bạn chú ý.",
-      "empty_in_use": "Chưa có ứng dụng nào đang dùng. Thiết lập một ứng dụng để agent làm việc trong đó.",
-      "members_asked_other": "{{count}} thành viên đã hỏi",
-      "no_matches": "Không có ứng dụng nào khớp với tìm kiếm của bạn.",
+      "tabs": {
+        "in_use": "Đang dùng",
+        "attention": "Cần chú ý",
+        "accounts": "Tài khoản",
+        "all": "Tất cả ứng dụng"
+      },
+      "search": "Tìm kiếm ứng dụng",
       "popular": "Phổ biến trong {{workspace}}",
+      "scope_team": "Tài khoản nhóm",
+      "scope_personal": "Tài khoản cá nhân",
+      "scope_both": "Tài khoản nhóm và tài khoản cá nhân",
+      "used_by": "Được {{agents}} sử dụng",
+      "wanted_by": "{{agents}} muốn dùng",
+      "members_asked_other": "{{count}} thành viên đã hỏi",
+      "connect": "Kết nối",
       "reconnect": "Kết nối lại",
+      "ask_admin": "Hỏi quản trị viên",
+      "toast_requested": "Đã nhờ quản trị viên không gian làm việc kết nối {{app}}.",
+      "empty_in_use": "Chưa có ứng dụng nào đang dùng. Thiết lập một ứng dụng để agent làm việc trong đó.",
+      "empty_attention": "Không có gì cần bạn chú ý.",
+      "no_matches": "Không có ứng dụng nào khớp với tìm kiếm của bạn.",
+      "unavailable": "Ứng dụng không khả dụng trên máy chủ này.",
       "retry": "Thử lại",
       "catalog": "Danh mục",
       "catalog_failed": "Không tải được danh mục ứng dụng.",
-      "scope_both": "Tài khoản nhóm và tài khoản cá nhân",
-      "scope_personal": "Tài khoản cá nhân",
-      "scope_team": "Tài khoản nhóm",
-      "search": "Tìm kiếm ứng dụng",
+      "category_curated": "Nổi bật",
+      "categories_label": "Danh mục",
+      "connect_oauth": "Đăng nhập bằng OAuth",
+      "connect_key": "Dùng API key",
       "show_more": "Hiện thêm",
-      "tabs": {
-        "accounts": "Tài khoản",
-        "all": "Tất cả ứng dụng",
-        "attention": "Cần chú ý",
-        "in_use": "Đang dùng"
-      },
-      "toast_requested": "Đã nhờ quản trị viên không gian làm việc kết nối {{app}}.",
-      "unavailable": "Ứng dụng không khả dụng trên máy chủ này.",
-      "used_by": "Được {{agents}} sử dụng",
-      "wanted_by": "{{agents}} muốn dùng"
+      "categories": {
+        "ai_ml": "AI & Học máy",
+        "developer_tools": "Công cụ lập trình & DevOps",
+        "data_analytics": "Dữ liệu & phân tích",
+        "productivity": "Năng suất & quản lý dự án",
+        "collaboration": "Cộng tác & giao tiếp",
+        "marketing_social": "Tiếp thị & mạng xã hội",
+        "documents": "Tài liệu & tệp",
+        "sales_support": "Bán hàng & hỗ trợ khách hàng",
+        "crm": "CRM",
+        "finance": "Tài chính & kế toán",
+        "workflow_automation": "Tự động hóa quy trình",
+        "design": "Thiết kế & công cụ sáng tạo",
+        "ecommerce": "Thương mại điện tử",
+        "advertising": "Quảng cáo",
+        "scheduling": "Lên lịch & đặt chỗ",
+        "entertainment": "Giải trí & truyền thông",
+        "hr_recruiting": "Nhân sự & tuyển dụng",
+        "education": "Giáo dục",
+        "model_context_protocol": "Máy chủ MCP",
+        "marketing_automation": "Tự động hóa tiếp thị",
+        "email": "Email",
+        "security_identity_tools": "Bảo mật & danh tính",
+        "forms_surveys": "Biểu mẫu & khảo sát",
+        "databases": "Cơ sở dữ liệu",
+        "web_scraping_browser": "Thu thập dữ liệu web & trình duyệt",
+        "email_newsletters": "Bản tin email",
+        "business_intelligence": "Trí tuệ kinh doanh",
+        "ai_web_scraping": "Thu thập dữ liệu web bằng AI",
+        "ai_agents": "Agent AI",
+        "web_search_research": "Tìm kiếm web & nghiên cứu",
+        "ai_sales_tools": "Công cụ bán hàng AI",
+        "ai_content_generation": "Tạo nội dung bằng AI",
+        "payment_processing": "Xử lý thanh toán",
+        "server_monitoring": "Giám sát máy chủ",
+        "video_audio": "Video & âm thanh",
+        "signatures": "Chữ ký điện tử",
+        "phone_sms": "Điện thoại & SMS",
+        "audio_speech": "Âm thanh & giọng nói",
+        "ai_chatbots": "Chatbot AI",
+        "ai_document_extraction": "Trích xuất tài liệu bằng AI",
+        "url_shortener": "Rút gọn URL",
+        "people_contact_data": "Dữ liệu người & liên hệ",
+        "notifications": "Thông báo",
+        "event_management": "Quản lý sự kiện",
+        "places_weather": "Địa điểm & thời tiết",
+        "market_data": "Dữ liệu thị trường",
+        "it_operations": "Vận hành CNTT",
+        "internet_of_things": "Internet vạn vật",
+        "spreadsheets": "Bảng tính",
+        "fundraising": "Gây quỹ",
+        "website_builders": "Xây dựng website & ứng dụng",
+        "reviews": "Đánh giá",
+        "company_data": "Dữ liệu công ty",
+        "ai_meeting_assistants": "Trợ lý họp AI",
+        "bookmark_managers": "Quản lý dấu trang",
+        "social_creator_data": "Mạng xã hội & dữ liệu nhà sáng tạo",
+        "seo_ai_visibility": "SEO & hiển thị AI",
+        "legal_public_records": "Pháp lý & hồ sơ công",
+        "ai_safety": "An toàn & tuân thủ AI",
+        "other": "Khác"
+      }
     },
-    "owner": {
-      "personal": "Tài khoản của bạn",
-      "team": "Tài khoản nhóm"
+    "app_page": {
+      "agents_title": "Agent",
+      "agents_empty": "Không gian làm việc này chưa có agent nào.",
+      "source_label": "Tài khoản {{agent}} dùng cho {{app}}",
+      "source_team": "Tài khoản nhóm",
+      "source_personal": "Người bắt đầu lượt chạy",
+      "not_using": "Không dùng {{app}}",
+      "enable": "Cho phép {{agent}} dùng {{app}}",
+      "team_admin_only": "Chỉ quản trị viên không gian làm việc mới đổi được quyền truy cập tài khoản nhóm.",
+      "save_failed": "Không cập nhật được agent.",
+      "activity_title": "Hoạt động gần đây",
+      "activity_empty": "Chưa có agent nào dùng {{app}}.",
+      "as_team": "dưới dạng tài khoản nhóm",
+      "as_you": "với tư cách là bạn",
+      "in_chat": "trò chuyện",
+      "accounts_title": "Tài khoản",
+      "account_actions": "Thao tác của {{account}}",
+      "capabilities_title": "Agent có thể làm gì",
+      "capabilities_note": "Không cần hỏi mỗi lần.",
+      "accounts_description": "Những lần đăng nhập {{app}} nào agent có thể dùng trong {{workspace}}.",
+      "team_account_hint": "Dùng chung cho mọi người trong {{workspace}} · quản trị viên kết nối tài khoản này",
+      "your_account_hint": "Chỉ dùng trong các lượt chạy bạn bắt đầu",
+      "agents_description": "Mỗi agent chọn tài khoản của ai mà nó sẽ đóng vai.",
+      "ready_team": "Sẵn sàng với tài khoản nhóm",
+      "needs_team": "Cần tài khoản nhóm",
+      "ready_yours": "Sẵn sàng với tài khoản của bạn",
+      "needs_yours": "Cần tài khoản của bạn"
     },
-    "status": {
-      "connected": "Đã kết nối",
-      "needs_reconnecting": "Cần kết nối lại",
-      "not_connected": "Chưa kết nối",
-      "requested": "Đã yêu cầu"
+    "accounts_page": {
+      "empty": "Bạn chưa kết nối tài khoản nào trong không gian làm việc này.",
+      "used_by": "được {{agents}} sử dụng",
+      "team_title": "Tài khoản nhóm",
+      "team_description_admin": "Dùng chung cho mọi người trong không gian làm việc. Chỉ quản trị viên mới kết nối được.",
+      "team_description_member": "Quản trị viên kết nối các tài khoản này. Bạn có thể xem và yêu cầu một tài khoản.",
+      "team_empty": "Chưa có tài khoản nhóm nào.",
+      "yours_title": "Tài khoản của bạn",
+      "yours_description": "Chỉ bạn mới dùng được; agent dùng chúng trong các lượt chạy bạn bắt đầu.",
+      "needed_by": "{{agents}} cần tài khoản này"
+    },
+    "disconnect_dialog": {
+      "title": "Ngắt kết nối {{app}}?",
+      "team_body": "Các agent này đóng vai tài khoản này. Bước {{app}} tiếp theo của họ sẽ yêu cầu quản trị viên thay vì tự chạy.",
+      "personal_body": "Các agent này dùng tài khoản này trong các lượt chạy bạn bắt đầu. Lượt chạy tiếp theo bạn bắt đầu sẽ yêu cầu bạn kết nối lại tài khoản.",
+      "agents": "Agent đang dùng tài khoản này",
+      "no_agents": "Không có agent nào dùng tài khoản này.",
+      "running": "Lượt chạy đang hoạt động — sẽ dừng lại",
+      "active_runs_other": "{{count}} lượt chạy đang thực hiện sẽ dừng ngay.",
+      "impact_failed": "Không kiểm tra được agent nào đang dùng tài khoản này.",
+      "cancel": "Hủy",
+      "confirm": "Ngắt kết nối"
     },
     "team_requests": {
-      "asked": "Đã hỏi",
-      "decline_all": "Từ chối tất cả",
-      "open_app": "Mở ứng dụng",
-      "resumes": "Kết nối một lần sẽ trả lời mọi yêu cầu ở đây, và các lượt chạy đang chờ sẽ tiếp tục từ chỗ đã dừng.",
+      "title": "Cần tài khoản nhóm {{app}}",
       "run_waiting": "Lượt chạy đang chờ",
+      "asked": "Đã hỏi",
       "summary": " · “{{summary}}”",
-      "title": "Cần tài khoản nhóm {{app}}"
+      "resumes": "Kết nối một lần sẽ trả lời mọi yêu cầu ở đây, và các lượt chạy đang chờ sẽ tiếp tục từ chỗ đã dừng.",
+      "decline_all": "Từ chối tất cả",
+      "open_app": "Mở ứng dụng"
     }
   },
   "voice_input": {
@@ -2295,5 +2406,132 @@
     "cancel": "Hủy",
     "toast_joined": "Bạn đã tham gia {{title}}",
     "toast_failed": "Không tham gia được dự án."
+  },
+  "multica_mcp": {
+    "description": "Kết nối bất kỳ client MCP nào (OpenCode, Claude Code, Codex, Cursor, Claude.ai, hoặc harness tùy chỉnh) vào không gian làm việc này.",
+    "connect_title": "Kết nối",
+    "connected_title": "Client đã kết nối",
+    "clients": {
+      "claude": "Claude Code",
+      "codex": "Codex",
+      "cursor": "Cursor",
+      "cli": "CLI (stdio)",
+      "http": "HTTP",
+      "claude_ai": "Claude.ai",
+      "json": "JSON chung"
+    },
+    "access_label": "Quyền",
+    "access": {
+      "rw": "Đọc & ghi",
+      "ro": "Chỉ đọc"
+    },
+    "connect_action": "Kết nối",
+    "copy": "Sao chép",
+    "copy_url": "Sao chép URL",
+    "copied": "Đã sao chép",
+    "add_to_cursor": "Thêm vào Cursor",
+    "cli_note": "Dùng phiên đăng nhập multica local của bạn — không cần key.",
+    "shown_once_note": "Chỉ hiện một lần — sao chép ngay, hoặc ngắt kết nối ở dưới bất cứ lúc nào.",
+    "empty": "Chưa có client bên ngoài nào được kết nối.",
+    "load_failed": "Không tải được client đã kết nối. Tải lại trang để thử lại.",
+    "all_workspaces": "Tất cả không gian làm việc",
+    "last_used_with_date": "Dùng lần cuối {{date}}",
+    "last_used_never": "Chưa dùng lần nào",
+    "disconnect": "Ngắt kết nối",
+    "disconnect_dialog": {
+      "title": "Ngắt kết nối client?",
+      "description": "{{name}} sẽ mất quyền truy cập Multica MCP ngay lập tức.",
+      "cancel": "Hủy",
+      "confirm": "Ngắt kết nối"
+    },
+    "toast_load_failed": "Không tải được client đã kết nối",
+    "toast_connect_failed": "Không kết nối được client",
+    "toast_disconnected": "Đã ngắt kết nối client",
+    "toast_disconnect_failed": "Không ngắt kết nối được client",
+    "connect_description": "Kết nối bằng MCP OAuth 2.1 tiêu chuẩn — đăng nhập qua trình duyệt ở lần dùng đầu, không cần dán key tĩnh.",
+    "oauth_badge": "OAuth 2.1 · Không cần key",
+    "oauth_hint": {
+      "claude": "Chạy /mcp sau khi thêm — trình duyệt sẽ mở Multica để ủy quyền.",
+      "codex": "Dán vào ~/.codex/config.toml và đăng nhập qua trình duyệt khi được nhắc.",
+      "cursor": "Bấm Add to Cursor hoặc thêm vào mcp.json, rồi đăng nhập qua trình duyệt.",
+      "claude_ai": "Dán URL này trong Claude.ai → Settings → Connectors → Add custom connector.",
+      "http": "Dùng URL này trong bất kỳ client MCP nào hỗ trợ khám phá OAuth 2.1.",
+      "json": "Hoạt động trong OpenCode, Windsurf, Cline, Cursor, Claude Desktop, và mọi client chấp nhận JSON mcpServers tiêu chuẩn."
+    },
+    "static_fallback_toggle": "Môi trường headless hoặc script? Dùng token tĩnh",
+    "static_fallback_note": "Tạo token Bearer tĩnh theo phạm vi không gian làm việc cho client không tương tác.",
+    "auth_type": {
+      "oauth": "OAuth 2.1",
+      "pat": "Token tĩnh"
+    },
+    "views": {
+      "connect": "Kết nối",
+      "logs": "Nhật ký"
+    },
+    "logs": {
+      "filter_label": "Lọc nhật ký MCP",
+      "filters": {
+        "all": "Tất cả",
+        "write": "Lượt ghi",
+        "failed": "Thất bại"
+      },
+      "client_filter_label": "Lọc theo client",
+      "all_clients": "Tất cả client",
+      "refresh": "Làm mới",
+      "retry": "Thử lại",
+      "load_more": "Tải thêm",
+      "empty": "Chưa có lượt gọi MCP bên ngoài nào được ghi trong không gian làm việc này.",
+      "load_failed": "Không tải được nhật ký MCP. Thử lại.",
+      "unknown_client": "MCP bên ngoài",
+      "focused_comment_notice": "Đang hiện nhật ký MCP cho bình luận #{{id}}",
+      "show_all": "Hiện tất cả",
+      "target_comment": "Bình luận",
+      "target_comment_suffix": "· Bình luận",
+      "kind": {
+        "read": "Đọc",
+        "write": "Ghi"
+      },
+      "status": {
+        "ok": "Thành công",
+        "error": "Thất bại",
+        "denied": "Bị từ chối"
+      },
+      "detail": {
+        "client": "Client & thông tin xác thực",
+        "status": "Trạng thái & thời lượng",
+        "target": "Mục tiêu",
+        "idempotency_key": "Khóa idempotency",
+        "error": "Lỗi",
+        "summary": "Tóm tắt",
+        "comment_summary": "Trích đoạn bình luận",
+        "caller": "Người gọi"
+      },
+      "tools": {
+        "list_workspaces": "Liệt kê không gian làm việc",
+        "search": "Tìm kiếm",
+        "get_project_context": "Lấy ngữ cảnh dự án",
+        "list_issues": "Liệt kê công việc",
+        "get_issue": "Lấy công việc",
+        "list_docs": "Liệt kê tài liệu",
+        "get_doc": "Lấy tài liệu",
+        "list_agents_and_squads": "Liệt kê agent & squad",
+        "create_issue": "Tạo công việc",
+        "update_issue": "Cập nhật công việc",
+        "add_comment": "Thêm bình luận",
+        "create_doc": "Tạo tài liệu",
+        "edit_doc": "Sửa tài liệu",
+        "resources_read": "Đọc resource",
+        "resources_list": "Liệt kê resource"
+      },
+      "duration_ms": "{{ms}}ms",
+      "scope_label": "Phạm vi nhật ký",
+      "scope_me": "Của tôi",
+      "scope_workspace": "Không gian làm việc"
+    },
+    "endpoint_title": "Endpoint máy chủ MCP",
+    "endpoint_label": "URL máy chủ MCP từ xa",
+    "endpoint_badge": "Streamable HTTP · OAuth 2.1 · Không cần key",
+    "endpoint_hint": "Dán URL này vào bất kỳ client MCP tiêu chuẩn nào (OpenCode, Claude Code, Codex, Cursor, Claude.ai, Windsurf, Cline, hoặc harness tùy chỉnh) để ủy quyền trong trình duyệt.",
+    "quick_setup_title": "Thiết lập nhanh client"
   }
 }

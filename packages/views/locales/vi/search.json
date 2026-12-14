@@ -16,13 +16,13 @@
     "autopilots": "Autopilots",
     "chats": "Trò chuyện",
     "skills": "Skills",
+    "docs": "Tài liệu",
     "cancelled": "Đã hủy",
     "recent": "Gần đây",
     "workspaces": "Không gian làm việc",
     "new": "Mới",
     "best_match": "Khớp nhất",
-    "actions": "Hành động",
-    "docs": "Tài liệu"
+    "actions": "Hành động"
   },
   "context": {
     "current_issue": "Công việc hiện tại",
@@ -148,7 +148,10 @@
     "agent": "Agent",
     "autopilot": "Autopilot",
     "squad": "Squad",
-    "member": "Thành viên"
+    "member": "Thành viên",
+    "doc": "Tài liệu",
+    "chat": "Trò chuyện",
+    "view": "Chế độ xem"
   },
   "footer": {
     "navigate": "Điều hướng",
