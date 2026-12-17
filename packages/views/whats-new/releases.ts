@@ -93,6 +93,10 @@ export const WHATS_NEW_RELEASES: CompleteWhatsNewRelease[] = [
             title: "Выберите тариф для пространства",
             body: "В Multica Cloud владельцы и администраторы могут в разделе «Настройки → Оплата» бесплатно попробовать Business 14 дней, повысить тариф или купить дополнительные запуски автоматизации. Агенты и среды выполнения не ограничены ни на одном тарифе.",
           },
+          vi: {
+            title: "Chọn gói cho không gian làm việc của bạn",
+            body: "Trên Multica Cloud, chủ sở hữu và quản trị viên có thể mở Cài đặt → Thanh toán để dùng thử Business miễn phí 14 ngày, nâng cấp, hoặc mua thêm lượt chạy autopilot. Agent và runtime không giới hạn ở mọi gói.",
+          },
           "pt-BR": {
             title: "Escolha o plano do seu espaço",
             body: "No Multica Cloud, proprietários e administradores podem abrir Configurações → Faturamento para testar o Business grátis por 14 dias, fazer upgrade ou comprar mais execuções de automação. Agentes e runtimes são ilimitados em todos os planos.",
@@ -134,6 +138,10 @@ export const WHATS_NEW_RELEASES: CompleteWhatsNewRelease[] = [
           ru: {
             title: "Вход в CLI без браузера",
             body: "В SSH-сессии, контейнере или на облачной машине запустите multica login --remote. Откройте ссылку на любом устройстве, нажмите «Авторизовать» и вставьте код в терминал.",
+          },
+          vi: {
+            title: "Đăng nhập CLI không cần trình duyệt",
+            body: "Trong phiên SSH, container hoặc máy đám mây, hãy chạy multica login --remote. Mở liên kết trên bất kỳ thiết bị nào, bấm Ủy quyền, rồi dán mã vào terminal.",
           },
           "pt-BR": {
             title: "Entre na CLI sem navegador",
@@ -184,6 +192,10 @@ export const WHATS_NEW_RELEASES: CompleteWhatsNewRelease[] = [
           ru: {
             title: "Пусть агент выбирает следующий шаг",
             body: "В разделе «Настройки → Рабочие процессы» откройте этап, переданный агенту, и для «Следующий шаг» выберите «По инструкциям». В поле «Что нужно сделать на этом этапе» укажите, куда отправить задачу; чтобы сослаться на шаг, введите #.",
+          },
+          vi: {
+            title: "Để agent chọn bước tiếp theo của workflow",
+            body: "Trong Cài đặt → Quy trình, mở một bước được bàn giao cho agent và đặt Bước tiếp theo thành Theo hướng dẫn. Trong mục Bước này làm gì, hãy nói công việc nên đi đâu; gõ # để tham chiếu một bước.",
           },
           "pt-BR": {
             title: "Deixe os agentes escolherem a próxima etapa",

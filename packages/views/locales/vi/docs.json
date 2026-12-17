@@ -68,6 +68,7 @@
     "save_failed": "Chưa lưu · Thử lại",
     "retry": "Thử lại",
     "conflict": "Đã được {{name}} cập nhật. Bản nháp của bạn vẫn được giữ. Tải lại để tiếp tục.",
+    "solo_long": "Tài liệu trên {{max}} ký tự không hỗ trợ chỉnh sửa trực tiếp cùng nhau. Bạn vẫn có thể chỉnh sửa và lưu.",
     "too_long": "Tài liệu tối đa {{max}} ký tự; tài liệu này có {{actual}} ký tự. Thay đổi sẽ không được lưu cho đến khi bạn rút ngắn lại.",
     "too_long_uncounted": "Tài liệu tối đa {{max}} ký tự. Thay đổi sẽ không được lưu cho đến khi bạn rút ngắn tài liệu này.",
     "reload": "Tải lại bản mới nhất",
@@ -117,7 +118,8 @@
     "errors": {
       "save": "Không đăng được bình luận",
       "delete": "Không xóa được bình luận",
-      "resolve": "Không cập nhật được bình luận"
+      "resolve": "Không cập nhật được bình luận",
+      "quote_limit": "Chọn tối đa {{count}} ký tự mỗi lần."
     },
     "run_waiting_retry": "Đang chờ thử lại"
   },

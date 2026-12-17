@@ -121,7 +121,8 @@
     "app_action_result": "Kết quả thao tác ứng dụng",
     "doc_comment": "Bình luận mới trên tài liệu",
     "doc_mentioned": "Được nhắc đến trong tài liệu",
-    "blockers_done": "Các công việc đang chờ đã xong"
+    "blockers_done": "Các công việc đang chờ đã xong",
+    "issue_snoozed": "Nhắc tạm ẩn"
   },
   "labels": {
     "set_status_to": "Đặt trạng thái thành",
@@ -182,7 +183,8 @@
     "filters_load_failed": "Không tải được bộ lọc",
     "delete_failed": "Không xóa được thông báo. Thử lại.",
     "unsubscribe_archive_failed": "Không bỏ theo dõi được",
-    "undo_unsubscribe_failed": "Không hoàn tác được"
+    "undo_unsubscribe_failed": "Không hoàn tác được",
+    "quick_create_recovery_failed": "Không khôi phục được các tệp đính kèm gốc. Hãy thử lại."
   },
   "delete_dialog": {
     "title": "Xóa thông báo?",
@@ -232,7 +234,9 @@
     "failed": "Không tạm ẩn được",
     "unsnooze_failed": "Không hiện lại được",
     "view_empty": "Không có gì đang tạm ẩn",
-    "view_empty_description": "Tạm ẩn một công việc trong Hộp thư đến, nó sẽ chờ ở đây cho tới lúc trở lại."
+    "view_empty_description": "Tạm ẩn một công việc trong Hộp thư đến, nó sẽ chờ ở đây cho tới lúc trở lại.",
+    "cancel": "Hủy tạm ẩn",
+    "toast_cancelled": "Đã hủy tạm ẩn"
   },
   "auto_archive_prompt": {
     "title": "Lưu trữ thông báo khi bạn đã xử lý xong",

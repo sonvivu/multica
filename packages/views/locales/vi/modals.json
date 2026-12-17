@@ -196,6 +196,8 @@
       "addon_description": "Mua thêm lượt chạy để khôi phục các lần chạy autopilot trong tháng này, hoặc chờ hạn mức được đặt lại.",
       "contact_addon_description": "Nhờ chủ sở hữu hoặc quản trị viên của không gian làm việc mua thêm lượt chạy, hoặc chờ hạn mức được đặt lại.",
       "contact_addon_or_upgrade_description": "Nhờ chủ sở hữu hoặc quản trị viên của không gian làm việc mua thêm lượt chạy hoặc nâng cấp gói, hoặc chờ hạn mức được đặt lại.",
+      "trial_description": "Đăng ký sẽ khởi động lại hạn mức của tháng này, nên các lượt chạy autopilot tiếp tục ngay. Hoặc chờ hạn mức được đặt lại.",
+      "contact_trial_description": "Hãy nhờ chủ sở hữu hoặc quản trị viên không gian làm việc đăng ký — việc đó khởi động lại hạn mức của tháng này. Hoặc chờ hạn mức được đặt lại.",
       "addon_action": "Mua thêm lượt chạy",
       "upgrade_business_action": "Nâng cấp lên Business"
     },

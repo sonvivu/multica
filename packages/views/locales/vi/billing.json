@@ -38,7 +38,8 @@
       "continue_to_stripe": "Tiếp tục tới Stripe",
       "check_status": "Kiểm tra trạng thái",
       "billing_and_invoices": "Thanh toán & hóa đơn",
-      "compare_plans": "So sánh các gói"
+      "compare_plans": "So sánh các gói",
+      "compare_all_plans": "So sánh tất cả các gói"
     },
     "errors": {
       "action_title": "Thao tác thanh toán thất bại",
@@ -111,19 +112,19 @@
       "unit_price_year_monthly": "{{price}} mỗi ghế người dùng / tháng, thanh toán theo năm",
       "unit_price_year": "{{price}} mỗi ghế người dùng / năm",
       "launch_discount_badge": "Giảm {{percent}}%",
-      "launch_discount_first_year": "Giảm {{percent}}% năm đầu tiên khi bạn đăng ký trước {{date}}",
-      "launch_discount_yearly": "Giảm {{percent}}% khi bạn đăng ký trước {{date}}",
+      "launch_discount_first_year": "{{discount}} năm đầu tiên khi bạn đăng ký trước {{date}}",
+      "launch_discount_yearly": "{{discount}} khi bạn đăng ký trước {{date}}",
       "price_at_checkout": "Số thành viên là người đang hoạt động và lời mời đang chờ được đếm tại lúc thanh toán. Stripe hiển thị giá mỗi ghế và tổng số tiền cuối cùng trước khi bạn thanh toán.",
       "recommended": "Được khuyên dùng",
       "features": {
         "pro_members": "Không giới hạn thành viên",
-        "pro_guests": "Tối đa 5 khách mỗi thành viên",
         "pro_autopilots": "1.000 lượt chạy tự động hóa mỗi thành viên mỗi tháng",
         "pro_app_calls": "500 lượt gọi app mỗi thành viên mỗi tháng",
         "pro_storage": "10 GB dung lượng đính kèm mỗi thành viên",
         "pro_dashboard": "90 ngày lịch sử dashboard",
         "business_everything": "Mọi thứ trong Pro",
         "business_access": "Dự án riêng tư và quyền truy cập theo thành viên",
+        "business_guests": "Tối đa 50 khách miễn phí",
         "business_apps": "Tài khoản app của nhóm",
         "business_autopilots": "3.000 lượt chạy tự động hóa mỗi thành viên mỗi tháng",
         "business_app_calls": "1.500 lượt gọi app mỗi thành viên mỗi tháng",
@@ -236,7 +237,7 @@
     },
     "plan_change": {
       "upgrade_description": "Có hiệu lực ngay. Phần chênh lệch của kỳ thanh toán còn lại sẽ được tính ngay.",
-      "downgrade_description": "Có hiệu lực ngay. Phần chênh lệch chưa dùng được trừ vào hóa đơn tiếp theo. Cài đặt Business đã cấu hình vẫn hoạt động nhưng chỉ được đọc.",
+      "downgrade_description": "Có hiệu lực ngay. Phần chênh lệch chưa dùng được trừ vào hóa đơn tiếp theo. Cài đặt Business đã cấu hình vẫn hoạt động; bạn vẫn xóa được khỏi chúng, nhưng thêm mới cần Business.",
       "seats": "Ghế",
       "charge_today": "Tính hôm nay",
       "credit": "Trừ vào hóa đơn tiếp theo",
@@ -292,7 +293,7 @@
     "go_to_app": "Đi tới Multica"
   },
   "paid_feature": {
-    "read_only": "Chỉ đọc. Nâng cấp để chỉnh sửa.",
+    "read_only": "Bạn vẫn xóa được, nhưng thêm mới cần nâng cấp.",
     "unavailable": "Không nằm trong gói của không gian làm việc này.",
     "view_plans": "Xem các gói",
     "locked_error": "Tính năng này không nằm trong gói của không gian làm việc. Các cài đặt hiện có vẫn hoạt động; nâng cấp để thêm mới.",
@@ -343,7 +344,7 @@
       "description": "{{workspace}} giờ dùng gói Miễn phí. Không có gì bị xóa.",
       "description_without_name": "Không gian làm việc này giờ dùng gói Miễn phí. Không có gì bị xóa.",
       "kept": "Thành viên, dự án và cài đặt bạn đã có vẫn giữ nguyên.",
-      "private_projects": "Dự án riêng tư vẫn riêng tư. Danh sách truy cập của chúng chỉ được đọc cho tới khi bạn nâng cấp.",
+      "private_projects": "Dự án riêng tư vẫn riêng tư. Bạn vẫn xóa người hoặc chuyển thành công khai được; thêm người cần nâng cấp.",
       "autopilot": "Tự động hóa có {{limit}} lượt chạy mỗi tháng; tháng này đã dùng {{used}}.",
       "autopilot_paused": "Tự động hóa có {{limit}} lượt chạy mỗi tháng và tháng này đã dùng {{used}}, nên chúng tạm dừng tới {{date}}.",
       "keep_free": "Tiếp tục dùng Miễn phí",
@@ -365,14 +366,14 @@
     },
     "features": {
       "title": "Tính năng Business trong bản dùng thử của bạn",
-      "description": "Khi hết dùng thử, không có gì bị xóa hay tắt; bạn chỉ không thêm được nữa.",
+      "description": "Khi hết dùng thử, không có gì bị xóa hay tắt — cài đặt hiện có vẫn hoạt động và vẫn xóa được, nhưng bạn không thêm mới được.",
       "private_projects": {
         "name": "Dự án riêng tư",
-        "after": "Vẫn riêng tư sau dùng thử. Danh sách truy cập của chúng trở thành chỉ đọc."
+        "after": "Vẫn riêng tư sau dùng thử. Bạn có thể xóa người nhưng không thêm được."
       },
       "guests": {
         "name": "Khách",
-        "after": "Khách hiện có vẫn giữ quyền truy cập sau dùng thử. Khách mới cần Pro hoặc Business."
+        "after": "Khách hiện có vẫn giữ quyền truy cập sau dùng thử. Khách mới cần Business."
       },
       "toggle": "Điều gì xảy ra sau thời gian dùng thử?"
     }
@@ -387,8 +388,8 @@
     "unchanged_body": "Không gian làm việc này vẫn hoạt động như trước.",
     "enforced_title": "Giới hạn của gói Miễn phí được áp dụng",
     "enforced_body": "Vượt giới hạn thì nâng cấp để thêm nữa.",
-    "discount_title_first_year": "Giảm {{percent}}% năm đầu tiên",
-    "discount_title_yearly": "Giảm {{percent}}%",
+    "discount_title_first_year": "{{discount}} năm đầu tiên",
+    "discount_title_yearly": "{{discount}}",
     "discount_body": "Với gói theo năm, trước {{date}}.",
     "view_plans": "Xem các gói",
     "later": "Để sau",
@@ -405,7 +406,9 @@
     "copy_title": "Không tạo được công việc con: không sao chép được tệp đính kèm gốc",
     "admin_body": "Bộ nhớ tệp đính kèm đã đầy ({{used}} / {{limit}}). Các tệp đính kèm hiện có không bị ảnh hưởng.",
     "admin_body_no_figures": "Bộ nhớ tệp đính kèm đã đầy. Các tệp đính kèm hiện có không bị ảnh hưởng.",
-    "member_body": "Bộ nhớ tệp đính kèm đã đầy. Nhờ quản trị viên nâng cấp gói, hoặc xóa các tệp đính kèm không còn cần.",
+    "business_seats": "Mỗi ghế trả phí cộng thêm {{storage}}. Ghế không ai dùng sẽ không được gia hạn, nên phần dung lượng thêm đó sẽ kết thúc khi gia hạn.",
+    "pro_seats": "Bạn cũng có thể thêm ghế thay vào đó: mỗi ghế trả phí cộng thêm {{storage}}, và ghế không ai dùng sẽ không được gia hạn.",
+    "member_body": "Dung lượng tệp đính kèm đã đầy. Hãy nhờ quản trị viên cấp thêm dung lượng.",
     "dismiss": "Bỏ qua"
   },
   "autopilot_addon": {
