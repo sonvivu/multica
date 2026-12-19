@@ -136,14 +136,19 @@
     "group_current": "Trang hiện tại",
     "group_recent": "Đã xem gần đây",
     "group_search": "Kết quả tìm kiếm",
-    "group_cancelled": "Đã hủy"
+    "group_cancelled": "Đã hủy",
+    "tab_all": "Tất cả",
+    "tab_people": "Mọi người",
+    "tab_objects": "Công việc & Tài liệu"
   },
   "slash_command": {
     "no_skills_configured": "Chưa cấu hình skill nào",
     "no_results": "Không có skill phù hợp",
     "commands": {
       "note": "Thêm ghi chú — sẽ không kích hoạt agent nào"
-    }
+    },
+    "group_quick_actions": "Thao tác nhanh",
+    "group_commands": "Lệnh"
   },
   "code_block": {
     "html_preview": "Xem trước HTML",
@@ -326,5 +331,10 @@
     "created_from_doc": "Đã tạo từ tài liệu {{doc}}.",
     "create_failed": "Không tạo được công việc. Hãy thử lại.",
     "create_failed_with_reason": "Không tạo được công việc: {{reason}}"
+  },
+  "skill_picker": {
+    "group_enabled": "Đã bật trên agent",
+    "group_workspace": "Skill của không gian làm việc (cho lượt chạy này, nếu cả hai bên đều có quyền truy cập)",
+    "group_workspace_reference": "Skill của không gian làm việc (chỉ tham chiếu)"
   }
 }

@@ -88,7 +88,19 @@
     "toast_failed": "Thao tác thất bại",
     "create_will_start": "{{name}} sẽ bắt đầu làm việc ngay sau khi tạo.",
     "create_will_start_squad": "Trưởng nhóm của {{name}} sẽ xem xét và bắt đầu phân công công việc ngay sau khi tạo.",
-    "create_parked": "Đã giao — sẽ không bắt đầu làm việc khi ở Tồn đọng."
+    "create_parked": "Đã giao — sẽ không bắt đầu làm việc khi ở Tồn đọng.",
+    "title_assign_parked": "Công việc đang ở trạng thái {{status}}",
+    "assign_parked_single": "Giao công việc này cho {{name}}. Agent vẫn tạm dừng khi công việc ở trạng thái {{status}}.",
+    "keep_parked": "Giao ở trạng thái {{status}}",
+    "move_todo_and_start": "Chuyển sang Cần làm & bắt đầu",
+    "title_assign_batch_parked": "Các công việc đang ở trạng thái tạm giữ",
+    "assign_batch_all_parked": "Tất cả {{count}} công việc đã chọn đều đang ở trạng thái tạm giữ. Giao cho {{name}} sẽ không khiến chúng tự động bắt đầu.",
+    "keep_batch_parked": "Giao & vẫn tạm giữ",
+    "assign_batch_mixed": "Giao {{count}} công việc cho {{name}}. Trong đó {{parkedCount}} công việc đang ở trạng thái tạm giữ và sẽ không tự động bắt đầu.",
+    "promote_batch_parked_checkbox": "Đồng thời chuyển {{parkedCount}} công việc đang tạm giữ đó sang Cần làm & bắt đầu",
+    "confirm_assign_and_move": "Giao & chuyển sang Cần làm",
+    "create_parked_status": "Đã giao cho {{name}}, nhưng {{status}} là trạng thái tạm giữ và sẽ không tự động bắt đầu.",
+    "switch_to_todo": "Chuyển sang Cần làm"
   },
   "create_squad": {
     "title": "Tạo Squad",
@@ -265,7 +277,11 @@
       "error_daemon_version": "CLI của daemon của agent này ({{current}}) thấp hơn mức yêu cầu {{min}}. Hãy nâng cấp daemon để dùng Tạo bằng agent.",
       "error_unknown": "Không gửi được. Hãy thử lại.",
       "sub_issue_of": "Công việc con của {{identifier}}"
-    }
+    },
+    "submit_parked": "Tạo & tạm giữ",
+    "toast_created_parked": "Đã tạo công việc (đang tạm dừng ở {{status}})",
+    "toast_move_todo_and_start": "Chuyển sang Cần làm & bắt đầu",
+    "toast_created_suppressed": "Đã tạo công việc (chưa bắt đầu)"
   },
   "mark_duplicate": {
     "title": "Đánh dấu trùng lặp",

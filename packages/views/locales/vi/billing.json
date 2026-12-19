@@ -310,6 +310,10 @@
       "runtime_member_sharing": {
         "title": "Chia sẻ runtime với thành viên cụ thể là tính năng Business",
         "description": "\"Riêng tư\" và \"Công khai\" vẫn khả dụng trên mọi gói."
+      },
+      "skill_access_members": {
+        "title": "Giới hạn người được xem skill là tính năng Business",
+        "description": "\"Mọi người\" vẫn có ở mọi gói."
       }
     }
   },

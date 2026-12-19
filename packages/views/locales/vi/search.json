@@ -41,6 +41,7 @@
     "new_autopilot": "Autopilot mới",
     "chat_with_agent": "Trò chuyện với một agent",
     "change_theme": "Đổi giao diện...",
+    "cycle_page_width": "Chuyển đổi độ rộng trang",
     "send_feedback": "Gửi phản hồi",
     "copy_issue_link": "Sao chép liên kết công việc",
     "copy_identifier": "Sao chép định danh ({{identifier}})",
@@ -89,7 +90,8 @@
     "archive": "Lưu trữ",
     "mark_unread": "Đánh dấu chưa đọc",
     "mark_all_read": "Đánh dấu tất cả đã đọc",
-    "archive_all_read": "Lưu trữ tất cả mục đã đọc"
+    "archive_all_read": "Lưu trữ tất cả mục đã đọc",
+    "mark_done_archive": "Đánh dấu đã xong & lưu trữ"
   },
   "chat": {
     "link_project": "Liên kết tới dự án...",

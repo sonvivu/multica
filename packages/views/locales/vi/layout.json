@@ -41,6 +41,7 @@
     "changelog": "Nhật ký thay đổi",
     "discord": "Discord",
     "star_on_github": "Star trên GitHub",
+    "starred_on_github": "Đã gắn sao trên GitHub",
     "feedback": "Phản hồi",
     "server_version": "Phiên bản máy chủ {{version}}"
   },
@@ -71,7 +72,16 @@
     "star": "Star",
     "star_label": "Star Multica trên GitHub",
     "later": "Để sau",
-    "close": "Đóng"
+    "close": "Đóng",
+    "title_agents_other": "Các agent của bạn đã hoàn thành {{count}} task",
+    "body_direct": "Nếu Multica hữu ích, một lần nhấp sẽ gắn sao trên GitHub và giúp các nhóm khác tìm thấy nó.",
+    "body_fallback": "gh trên máy không thể hoàn tất việc gắn sao. Bạn có thể mở GitHub trực tiếp thay vào đó.",
+    "starring": "Đang gắn sao...",
+    "open_github": "Mở GitHub",
+    "dont_ask_again": "Đừng hỏi lại",
+    "starred_title": "Cảm ơn bạn đã gắn sao cho Multica",
+    "starred_body": "Đã gắn sao trên GitHub qua CLI gh trên máy.",
+    "dismiss_failed": "Không thể lưu tùy chọn của bạn. Vui lòng thử lại."
   },
   "workspace_loader": {
     "loading_workspace": "Đang tải không gian làm việc…",

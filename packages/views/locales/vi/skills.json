@@ -49,7 +49,8 @@
     "source_runtime_unknown": "Từ một runtime",
     "source_clawhub": "Từ ClawHub",
     "source_skills_sh": "Từ Skills.sh",
-    "source_github": "Từ GitHub"
+    "source_github": "Từ GitHub",
+    "restricted_tooltip": "Chỉ thành viên cụ thể mới có thể xem"
   },
   "actions": {
     "row_menu": "Thao tác",
@@ -120,6 +121,10 @@
       "title": "Không tìm thấy skill",
       "fallback": "Skill này có thể đã bị xóa hoặc bạn không còn quyền truy cập.",
       "back": "Quay lại Skills"
+    },
+    "no_access": {
+      "title": "Bạn không có quyền truy cập skill này",
+      "hint": "Hãy nhờ người tạo hoặc quản trị viên của không gian làm việc thêm bạn vào."
     },
     "toast_saved": "Đã lưu skill",
     "toast_save_failed": "Không lưu được skill",
@@ -236,6 +241,26 @@
       "add_description": "Thêm mô tả",
       "version": "Phiên bản",
       "no_versions": "Chưa có phiên bản nào"
+    },
+    "access": {
+      "title": "Quyền truy cập",
+      "group_label": "Ai có thể xem skill này",
+      "choice": {
+        "workspace": "Mọi người",
+        "members": "Thành viên cụ thể"
+      },
+      "label": {
+        "workspace": "Mọi người trong không gian làm việc",
+        "members": "Thành viên cụ thể"
+      },
+      "picker_title": "Ai có thể xem",
+      "members_empty": "Chỉ người tạo và quản trị viên",
+      "members_count_other": "{{count}} thành viên",
+      "edit": "Chỉnh sửa",
+      "members_note": "Người tạo và quản trị viên của không gian làm việc luôn có thể xem. Các agent vẫn tiếp tục dùng được.",
+      "toast_updated": "Đã đặt quyền truy cập thành {{access}}",
+      "toast_failed": "Không cập nhật được quyền truy cập",
+      "toast_disabled": "Giới hạn người có thể xem skill không khả dụng trên máy chủ này."
     }
   },
   "create": {

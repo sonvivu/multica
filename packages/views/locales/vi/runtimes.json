@@ -626,10 +626,10 @@
   },
   "rate_limits": {
     "title": "Giới hạn",
-    "caption": "CLI báo cáo trong lúc task đang chạy",
+    "caption": "Thu thập từ CLI khi chạy và khi kiểm tra định kỳ",
     "updated": "Cập nhật {{ago}}",
     "empty_title": "Chưa có dữ liệu giới hạn",
-    "empty_hint": "Sẽ ghi lại lần tới khi runtime này chạy task. Tài khoản dùng API key không có giới hạn gói.",
+    "empty_hint": "Được ghi tự động khi runtime này báo giới hạn gói. Tài khoản dùng API key không có giới hạn gói.",
     "window_session": "Phiên",
     "window_session_hours": "Phiên {{hours}} giờ",
     "window_weekly": "Theo tuần",
@@ -655,6 +655,21 @@
     "credits_none": "Không có",
     "duration_minutes": "{{minutes}}p",
     "duration_hours": "{{hours}}g {{minutes}}p",
-    "duration_days": "{{days}}n {{hours}}g"
+    "duration_days": "{{days}}n {{hours}}g",
+    "window_monthly": "Hàng tháng",
+    "short_monthly": "Tháng",
+    "remaining": "Còn {{pct}}%",
+    "remaining_short": "Còn {{pct}}%",
+    "reset_short": "Đặt lại",
+    "bar_trigger": "Hạn mức",
+    "bar_aria": "Hạn mức runtime còn lại",
+    "bar_provider_remaining": "{{provider}} còn {{pct}}%",
+    "bar_provider_limited": "Hạn mức {{provider}}",
+    "tab_my_online": "Trực tuyến của tôi",
+    "tab_others": "Khác",
+    "group_my_offline": "Runtime ngoại tuyến của tôi",
+    "group_shared": "Đã chia sẻ với không gian làm việc",
+    "empty_my_online": "Không có runtime cá nhân nào đang trực tuyến",
+    "manage_runtimes": "Quản lý runtime"
   }
 }

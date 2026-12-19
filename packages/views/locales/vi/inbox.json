@@ -40,7 +40,8 @@
     "unarchive": "Hủy lưu trữ",
     "open_in_new_tab": "Mở trong tab mới",
     "delete": "Xóa",
-    "unsubscribe_archive": "Bỏ theo dõi & lưu trữ"
+    "unsubscribe_archive": "Bỏ theo dõi & lưu trữ",
+    "mark_done_archive": "Đánh dấu hoàn thành & lưu trữ"
   },
   "list": {
     "loading_selection": "Đang tải thông báo…",
@@ -87,7 +88,8 @@
     "autopilot_quota_portal_action": "Quản lý thanh toán",
     "autopilot_quota_contact_upgrade": "Nhờ chủ sở hữu hoặc quản trị viên của không gian làm việc nâng cấp gói.",
     "autopilot_quota_contact_addon": "Nhờ chủ sở hữu hoặc quản trị viên của không gian làm việc mua thêm lượt chạy.",
-    "autopilot_quota_contact_addon_or_upgrade": "Nhờ chủ sở hữu hoặc quản trị viên của không gian làm việc mua thêm lượt chạy hoặc nâng cấp gói."
+    "autopilot_quota_contact_addon_or_upgrade": "Nhờ chủ sở hữu hoặc quản trị viên của không gian làm việc mua thêm lượt chạy hoặc nâng cấp gói.",
+    "mark_done": "Hoàn thành"
   },
   "types": {
     "issue_assigned": "Đã giao",
@@ -116,6 +118,7 @@
     "autopilot_quota_exceeded": "Đã đạt giới hạn số lần chạy autopilot",
     "app_tool_calls_quota_exceeded": "Đã đạt giới hạn lượt gọi app",
     "app_action_requested": "Cần bạn xác nhận",
+    "agent_question": "Đang chờ câu trả lời của bạn",
     "app_action_reminder": "Sắp hết hạn xác nhận",
     "app_connect_requested": "Kết nối một ứng dụng",
     "app_action_result": "Kết quả thao tác ứng dụng",
@@ -149,7 +152,10 @@
     "unsubscribed_archived": "Đã bỏ theo dõi và lưu trữ",
     "unsubscribed_archived_subtree": "Đã bỏ theo dõi công việc này và các công việc con của nó",
     "unsubscribed_hint": "Các cập nhật của nó sẽ không tới Hộp thư đến của bạn nữa. Lượt nhắc @mention vẫn tới.",
-    "undo": "Hoàn tác"
+    "undo": "Hoàn tác",
+    "done_archived": "Đã đánh dấu {{label}} là hoàn thành và đã lưu trữ",
+    "done_archived_undo_hint": "Hoàn tác sẽ khôi phục trạng thái thành {{status}} và đưa về Hộp thư đến",
+    "done_archived_partial_undo_hint": "Hoàn tác sẽ khôi phục trạng thái thành {{status}}"
   },
   "kept": {
     "archived": "Đã lưu trữ",
@@ -184,7 +190,11 @@
     "delete_failed": "Không xóa được thông báo. Thử lại.",
     "unsubscribe_archive_failed": "Không bỏ theo dõi được",
     "undo_unsubscribe_failed": "Không hoàn tác được",
-    "quick_create_recovery_failed": "Không khôi phục được các tệp đính kèm gốc. Hãy thử lại."
+    "quick_create_recovery_failed": "Không khôi phục được các tệp đính kèm gốc. Hãy thử lại.",
+    "done_archive_failed": "Không thể đánh dấu hoàn thành",
+    "undo_done_archive_failed": "Hoàn tác thất bại",
+    "undo_done_conflict": "Công việc này đã thay đổi ở nơi khác — đã làm mới theo trạng thái mới nhất",
+    "done_archived_partial": "Đã đánh dấu {{label}} là hoàn thành, nhưng lưu trữ thất bại"
   },
   "delete_dialog": {
     "title": "Xóa thông báo?",
@@ -211,11 +221,11 @@
     "menu_title": "Tạm ẩn tới…",
     "unsnooze": "Hiện lại ngay",
     "change_time": "Đổi thời gian",
-    "hours_1": "1 giờ",
-    "hours_3": "3 giờ",
-    "days_1": "1 ngày",
-    "days_3": "3 ngày",
-    "weeks_1": "1 tuần",
+    "hours_1": "Sau 1 giờ",
+    "hours_3": "Sau 3 giờ",
+    "today": "Hôm nay",
+    "tomorrow": "Ngày mai",
+    "next_week": "Tuần sau",
     "pick_time": "Chọn ngày và giờ…",
     "picker_title": "Chọn ngày và giờ",
     "picker_back": "Quay lại",
@@ -259,6 +269,7 @@
     "filtered_title": "Đã xử lý hết với bộ lọc này",
     "filtered_remaining_other": "{{count}} thông báo khác trong hộp thư đến của bạn",
     "clear_and_continue": "Xóa bộ lọc và tiếp tục",
-    "undo_item": "Hoàn tác {{label}}"
+    "undo_item": "Hoàn tác {{label}}",
+    "just_done_archived": "Đã đánh dấu {{label}} là hoàn thành và đã lưu trữ"
   }
 }

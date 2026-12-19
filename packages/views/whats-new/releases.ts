@@ -92,6 +92,10 @@ export const WHATS_NEW_RELEASES: CompleteWhatsNewRelease[] = [
             title: "Отвечайте на вопросы агентов в один клик",
             body: "Когда агенту нужно ваше решение, он задаёт вопрос карточкой в задаче, и она приходит во «Входящие». Выберите вариант или напишите свой ответ и нажмите «Отправить ответ» — агент продолжит работу.",
           },
+          vi: {
+            title: "Trả lời câu hỏi của agent chỉ với một cú bấm",
+            body: "Khi agent cần bạn quyết định, nó hỏi ngay trên công việc bằng thẻ câu hỏi, thẻ này cũng vào Hộp thư đến của bạn. Chọn một phương án hoặc tự viết câu trả lời, rồi bấm Gửi câu trả lời và agent tiếp tục làm.",
+          },
           "pt-BR": {
             title: "Responda às perguntas dos agentes com um clique",
             body: "Quando um agente precisa de uma decisão, ele publica um cartão de pergunta na tarefa, que também chega à sua caixa de entrada. Escolha uma opção ou escreva sua resposta e clique em Enviar resposta para o agente continuar.",
@@ -134,6 +138,10 @@ export const WHATS_NEW_RELEASES: CompleteWhatsNewRelease[] = [
           ru: {
             title: "Выберите статусы с автозапуском агентов",
             body: "Владельцы и администраторы могут в разделе «Настройки → Рабочие процессы» отключить «Автозапуск» для статуса в «Библиотеке статусов». Агенты, назначенные на задачи в этом статусе, ждут, пока задача не перейдёт в другой статус.",
+          },
+          vi: {
+            title: "Chọn trạng thái nào sẽ khởi động agent",
+            body: "Chủ sở hữu và quản trị viên có thể mở Cài đặt → Workflow và tắt Tự khởi động cho một trạng thái trong thư viện trạng thái. Agent được giao công việc ở trạng thái đó sẽ tạm dừng cho tới khi công việc chuyển sang trạng thái khác.",
           },
           "pt-BR": {
             title: "Escolha quais status iniciam agentes",
@@ -178,6 +186,10 @@ export const WHATS_NEW_RELEASES: CompleteWhatsNewRelease[] = [
             title: "Введите $, чтобы использовать навык",
             body: "В чате или комментарии к задаче введите $ и выберите навык. Навык пространства, которого нет у агента, подключается только к этому запуску, если доступ есть у обеих сторон.",
           },
+          vi: {
+            title: "Gõ $ để dùng skill",
+            body: "Trong Trò chuyện hoặc bình luận công việc, gõ $ và chọn một skill. Skill của không gian làm việc mà agent chưa có sẽ được thêm chỉ cho lần chạy đó, nếu cả hai bên đều có quyền truy cập.",
+          },
           "pt-BR": {
             title: "Digite $ para usar uma skill",
             body: "No chat ou em um comentário de tarefa, digite $ e escolha uma skill. Uma skill do espaço que o agente não tem é adicionada só para essa execução, se ambos tiverem acesso.",
@@ -220,6 +232,10 @@ export const WHATS_NEW_RELEASES: CompleteWhatsNewRelease[] = [
           ru: {
             title: "Вкладки в меню @",
             body: "Введите @ и переключайтесь между вкладками «Все», «Участники» и «Задачи и доки» вверху меню или клавишами ← и →, пока ничего не введено. Чтобы выбрать навык, введите $.",
+          },
+          vi: {
+            title: "Tab trong menu @",
+            body: "Gõ @ và chuyển giữa Tất cả, Mọi người và Công việc & Tài liệu ở đầu menu, hoặc dùng ← và → trước khi gõ. Muốn chọn skill, hãy gõ $ thay vào đó.",
           },
           "pt-BR": {
             title: "Abas no menu @",

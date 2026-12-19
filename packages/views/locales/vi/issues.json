@@ -607,6 +607,10 @@
     "agents_group": "Agent",
     "archive_tooltip": "Lưu trữ",
     "quick_jump_label": "Điều hướng nhanh",
+    "scroll_to_top": "Lên đầu",
+    "scroll_to_bottom": "Xuống cuối",
+    "already_at_top": "Đã ở đầu",
+    "already_at_bottom": "Đã ở cuối",
     "description_nav_label": "Mô tả công việc",
     "sub_issues_nav_progress": "Đã hoàn thành {{done}}/{{total}}",
     "thread_nav_label": "Đi tới luồng bình luận",
@@ -790,6 +794,26 @@
     "replied_preview": "đã trả lời: {{preview}}"
   },
   "comment": {
+    "question": {
+      "multiple_hint": "Chọn một hoặc nhiều.",
+      "other": "Khác",
+      "other_placeholder": "Viết câu trả lời của bạn",
+      "recommended": "Khuyên dùng",
+      "continues": "{{name}} sẽ tiếp tục khi bạn trả lời",
+      "previous": "Quay lại",
+      "next": "Tiếp theo",
+      "submit": "Gửi câu trả lời",
+      "submit_failed": "Không gửi được câu trả lời. Hãy thử lại.",
+      "already_answered": "Câu hỏi này đã được trả lời.",
+      "saved_not_started": "Câu trả lời của bạn đã được lưu, nhưng {{name}} chưa khởi chạy. Hãy trả lời trong luồng để khởi chạy.",
+      "not_allowed": "Bạn không thể khởi chạy {{name}}, nên không thể trả lời câu hỏi này. Hãy nhờ người có quyền.",
+      "agent_unavailable": "{{name}} hiện không thể tiếp tục, nên câu trả lời chưa được lưu.",
+      "answered": "Đã trả lời",
+      "answered_by": "{{name}} đã trả lời",
+      "answered_question_of": "Đã trả lời câu hỏi của {{name}}",
+      "list_separator": ", ",
+      "header_chip": "Chờ trả lời · {{count}}"
+    },
     "add_reaction": "Thêm biểu cảm",
     "collapse_thread": "Thu gọn luồng",
     "expand_thread": "Mở rộng luồng",
@@ -1536,7 +1560,7 @@
       "progress": "{{done}}/{{total}} đã hoàn thành",
       "waiting_on": "đang chờ {{ids}}",
       "skip_title": "Bỏ qua khi",
-      "skip": "Công việc đang ở trạng thái tồn đọng; nó sẽ bắt kịp khi công việc rời khỏi trạng thái tồn đọng",
+      "skip": "Công việc đang ở trạng thái tạm giữ; nó sẽ bắt kịp khi công việc rời khỏi trạng thái đó",
       "source": "Quy tắc hệ thống · bật cho công việc có công việc con",
       "enable": "Bật cho công việc này",
       "toggle": "Đánh thức người được giao khi công việc con hoàn thành",
@@ -1554,7 +1578,7 @@
       "chip_notify": "Thông báo cho {{name}} khi mọi việc hoàn thành",
       "chip_assignee": "Đánh thức người được giao khi mọi việc hoàn thành",
       "chip_off": "Wakeup công việc con đang tắt",
-      "blocked_backlog": "Công việc đang ở trạng thái tồn đọng; tạm thời không có wakeup",
+      "blocked_backlog": "Công việc đang ở {{status}}; tạm thời không có wakeup",
       "blocked_none": "Không có agent được giao; không ai được đánh thức"
     },
     "cond": {
@@ -2183,7 +2207,7 @@
     "remove": "Gỡ {{identifier}}",
     "count": "Đang chờ {{count}} công việc",
     "hint": "Sau khi các công việc này xong, người được giao sẽ tự động bắt đầu hoặc nhận được thông báo.",
-    "hint_backlog": "Công việc này đang ở Backlog nên sẽ không tự bắt đầu khi các công việc kia xong. Nó bắt đầu khi rời khỏi Backlog.",
+    "hint_backlog": "Sẽ không tự khởi động khi đang ở {{status}}.",
     "picker_hint": "Chọn một công việc phải xong trước khi công việc này bắt đầu.",
     "restricted": "{{count}} điều kiện tiên quyết bị giới hạn",
     "ended": "Các công việc đang chờ đã xong",
@@ -2207,5 +2231,16 @@
     "project_updated": "Đã cập nhật dự án",
     "issue_moved": "Đã chuyển công việc",
     "issue_updated": "Đã cập nhật công việc"
+  },
+  "parked_status": {
+    "picker_hint": "Không tự chạy",
+    "heading_tooltip": "Trạng thái tạm gác: agent được gán sẽ tạm dừng tại đây cho đến khi chuyển sang trạng thái đang hoạt động.",
+    "paused_badge": "Đã tạm dừng",
+    "paused_tooltip": "{{name}} đang tạm dừng ở {{status}} — chuyển sang Cần làm để khởi chạy",
+    "banner_agent": "{{name}} đang tạm dừng · Công việc ở {{status}} không tự khởi chạy",
+    "banner_blocked": "{{name}} đang tạm dừng · Hãy gỡ các phụ thuộc đang chặn và chuyển khỏi {{status}} để khởi chạy",
+    "banner_unavailable": "{{name}} đang tạm dừng ở {{status}} (runtime không khả dụng)",
+    "banner_move_and_start": "Chuyển sang Cần làm & khởi chạy",
+    "banner_move_to_todo": "Chuyển sang Cần làm"
   }
 }

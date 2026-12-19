@@ -75,13 +75,24 @@
       "in_review": "Đã bàn giao, đang chờ người duyệt. Hoàn tất lượt chạy của autopilot.",
       "blocked": "Bị tắc vì phụ thuộc bên ngoài.",
       "done": "Đã hoàn thành.",
-      "cancelled": "Quyết định không làm."
+      "cancelled": "Quyết định không làm.",
+      "backlog_auto_start": "Chưa bắt đầu. Giao agent hoặc squad tại đây sẽ bắt đầu công việc ngay."
     },
     "pr_auto_complete_badge": "Đặt khi PR được merge",
     "built_in_locked": "Trạng thái tích hợp sẵn điều khiển hành vi hệ thống nên không thể chỉnh sửa hay lưu trữ. Bạn vẫn có thể sắp xếp lại chúng.",
     "builtin_badge": "Tích hợp sẵn",
     "workflow_usage_other": "{{count}} quy trình đang dùng",
-    "workflow_usage_none": "Không thuộc quy trình nào"
+    "workflow_usage_none": "Không thuộc quy trình nào",
+    "auto_start_column": "Tự khởi chạy",
+    "auto_start_label": "Tự khởi chạy agent",
+    "auto_start_on_hint": "Giao agent hoặc squad sẽ khởi chạy ngay một lượt chạy.",
+    "auto_start_off_hint": "Đang tạm dừng. Giao agent hoặc squad tại đây sẽ không tự khởi chạy lượt chạy.",
+    "auto_start_safety_note": "Thay đổi chỉ áp dụng cho các lần giao việc và chuyển trạng thái sau này. Công việc hiện có không bao giờ bị kích hoạt.",
+    "auto_start_locked_todo": "Trạng thái bắt đầu workflow mặc định; luôn tự khởi chạy.",
+    "auto_start_locked_builtin": "Trạng thái tích hợp sẵn giữ hành vi thực thi mặc định.",
+    "auto_start_locked_terminal": "Trạng thái kết thúc không bao giờ khởi chạy agent.",
+    "auto_start_toggle_aria": "Tự khởi chạy agent cho {{name}}",
+    "auto_start_update_failed": "Không cập nhật được cài đặt tự khởi chạy"
   },
   "quick_actions": {
     "title": "Thao tác nhanh",
@@ -352,9 +363,17 @@
     "layout": {
       "title": "Bố cục và trợ năng"
     },
+    "content_width": {
+      "title": "Chiều rộng trang",
+      "description": "Chiều rộng đọc trên các trang công việc, Tài liệu, Trò chuyện và trang chi tiết. Khung hẹp sẽ tự thu lại.",
+      "standard": "Tiêu chuẩn",
+      "wide": "Rộng",
+      "full": "Toàn bộ",
+      "switched_toast": "Chiều rộng trang: {{width}}"
+    },
     "density": {
       "title": "Mật độ",
-      "description": "Chiều cao hàng trong danh sách công việc, tìm kiếm và thanh bên, và khoảng cách trên bảng.",
+      "description": "Chiều cao hàng trong danh sách, tìm kiếm và thanh bên, cùng khoảng cách trên bảng và trang chi tiết.",
       "compact": "Gọn",
       "default": "Mặc định",
       "comfortable": "Thoải mái"
@@ -420,6 +439,10 @@
         "label": "Bật/tắt thanh bên phải",
         "description": "Khả dụng trên các trang có thanh bên phải."
       },
+      "cyclePageWidth": {
+        "label": "Chuyển chiều rộng trang",
+        "description": "Chuyển chiều rộng đọc giữa Tiêu chuẩn, Rộng và Toàn bộ trên các trang chi tiết."
+      },
       "toggleChat": {
         "label": "Bật/tắt cửa sổ trò chuyện",
         "description": "Mở hoặc đóng cửa sổ trò chuyện nổi. Khi mở, con trỏ sẽ tập trung vào ô nhập tin nhắn."
@@ -435,6 +458,10 @@
       "archiveInboxItem": {
         "label": "Lưu trữ thông báo",
         "description": "Lưu trữ thông báo hộp thư đến đang mở, hoặc khôi phục khi đang đọc mục lưu trữ."
+      },
+      "markDoneArchiveInboxItem": {
+        "label": "Đánh dấu hoàn thành & lưu trữ",
+        "description": "Đánh dấu công việc của thông báo Hộp thư đến đang mở là Hoàn thành và lưu trữ nó."
       },
       "unsubscribeArchiveInboxItem": {
         "label": "Hủy theo dõi & lưu trữ",
@@ -1588,6 +1615,12 @@
       "signin_again": "Đăng nhập lại",
       "external_description_before": "Daemon của thiết bị này chạy bên ngoài ứng dụng — ví dụ trong WSL2 — nên ứng dụng không thể khởi động hoặc dừng nó. Hãy khởi động hoặc dừng nó từ môi trường đó bằng",
       "external_description_after": ".",
+      "codex_hooks": "Kế thừa hook người dùng của Codex",
+      "codex_hooks_description": "Mọi lượt chạy Codex trên daemon này, kể cả yêu cầu từ thành viên khác, đều có thể kích hoạt các lệnh cục bộ đáng tin cậy. Script phải truy cập được trên máy này.",
+      "codex_hooks_pending": "Đã lưu. Khởi động lại daemon khi rảnh để áp dụng.",
+      "codex_hooks_override": "Được quản lý bằng biến môi trường",
+      "codex_hooks_external": "Cấu hình và khởi động lại daemon trên máy chủ của nó.",
+      "codex_hooks_unavailable": "Không có cài đặt này. Kiểm tra phiên bản và hồ sơ của daemon.",
       "auto_start_title": "Tự khởi động khi mở ứng dụng",
       "auto_start_description": "Tự động khởi động daemon khi mở Desktop.",
       "auto_stop_title": "Tự dừng khi thoát",
@@ -1621,6 +1654,7 @@
       "restarting": "Đang khởi động lại daemon",
       "restarting_description": "Các runtime sẽ trực tuyến lại sau vài giây.",
       "view_logs": "Xem nhật ký",
+      "start_local": "Khởi động daemon cục bộ",
       "managed_externally": "Được quản lý bên ngoài ứng dụng",
       "restart": "Khởi động lại",
       "stop": "Dừng",
